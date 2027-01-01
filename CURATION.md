@@ -147,3 +147,66 @@ experimental, chosen mod has fuller documentation.
 - After the changes: `node --check js/app.js`, JSON validation,
   screenshot-reference audit, and Chromium smoke tests (cards, weekly
   pick, modals, mods section, no broken images, no console errors).
+
+## Round 2 — Open-world research (2027-01-01)
+
+Systematic search for more AI-built, realistic, free open worlds
+(GitHub search across 93 repositories, plus the NeonGameWall
+Opus-5.6 curator list). Same funnel as round 1: AI-built evidence +
+genuine gameplay imagery inspected + free + license permits featuring
++ honest 16+ fit. The catalog operator confirmed the strict 16+ line
+for this round: peaceful sandboxes stay out even when they look good.
+
+**Added:** **Bogotown** (MIT) — real Bogotá from OpenStreetMap/open
+data; walk/drive/TransMilenio/fly, errands and jobs, police and
+on-foot combat options, multiplayer. NeonGameWall reports updates
+co-signed by Claude Opus 5.6; the repo ships AGENTS.md/CLAUDE.md
+agent guides. The repository `dist/` build was cloned, served and run
+locally (spawn on Calle 93A, Parque de la 93); the bundled screenshot
+is that local capture. Hosted bogo.town could not be reached from the
+research sandbox, so the entry is **Verify Build Link**.
+
+**Screened out in round 2:**
+
+- **Ocean Drive** (`StarKnightt/ocean-drive`, MIT, Cursor AI agents +
+  PROMPT.md) — strongest open-world visuals found (Miami Beach Art
+  Deco at sunrise; local Vite build run and rendered in Chromium;
+  repo `media/` shots inspected). Excluded only by the strict 16+
+  decision: the game is explicitly weapon-free ("no weapons, no
+  fighting"), i.e. family-friendly exploration. First candidate to
+  revisit if the age line is ever relaxed (e.g. separate section).
+- **Island** (`StarKnightt/island`, MIT, Cursor builder/critic
+  agents) — realistic WebGPU island, but no usable gameplay image:
+  repo ships only cinematic title cards, and the world (14-step
+  procedural load) crashes headless SwiftShader before gameplay,
+  including the `?test=1` screenshot mode.
+- **Emerald Bayou** (`Vheissu/emerald-bayou`, MIT) — Florida swamp
+  airboat jobs; decent screenshots, but AI evidence is limited to
+  image-generation prompts for textures (`assets/environment/prompts.md`);
+  no coding-agent provenance in README/commits. Also peaceful.
+- **Sofia City** (Alex Antonov, `sofiacity.pages.dev`) — GTA-style
+  Sofia with trams; visually strong and menu-credited to Raycast
+  Agents + Opus 5.6, but no public repository or license found.
+- **Volta** (`jcllobet/volta`, MIT) — Barcelona open world; no
+  AI-build provenance found (only agent deploy notes); imagery is
+  key art/interiors, no decisive ground-level gameplay.
+- **GTA-Times-Square** (`pattssun/GTA-Times-Square`) — wet-night NYC
+  looks realistic, but `CREDITS.md` states the MIT licence does not
+  cover the GTA VI campaign artwork or Port Authority title textures
+  (rights reserved / Rockstar), and no AI-build evidence was found.
+- **Leonida** (MIT, 757★), **Neon Mayhem**, **Dustfall**,
+  **gta7-depix**, **Costa Vista** (`hongyunlim-itech/gta7`, local
+  capture) — stylized low-poly/blocky on inspection.
+- **Ironfall** (`ec01lu/ironfall`) — polished menu, but no license
+  and the world start could not be reached headless (pointer lock);
+  no gameplay evidence.
+- **mini-open-world** (`vvanghelue`) — realistic Swiss terrain, but
+  no license and weak AI provenance.
+
+**Verification for round 2:** Bogotown `dist/` served locally and
+played to the HUD (Calle 93A spawn captured); Ocean Drive built with
+Vite and rendered locally (Collins Park spawn); Island attempted via
+normal load and `?test=1` mode (SwiftShader/WebGPU crash documented
+above); GTA7 Costa Vista and Ironfall run locally (visual/license
+rejects). After integration: JSON/screenshot audit and Chromium
+smoke test.

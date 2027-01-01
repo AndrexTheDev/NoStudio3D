@@ -99,4 +99,11 @@ repository link on the game card for project media.
   - Credit: StarKnightt / Operation Ironhold (MIT)
   - Upstream: https://github.com/StarKnightt/operation-ironhold/blob/main/screenshots/scope.jpg
 
-Total bundled screenshots: 13 (plus logo, favicon and social image).
+## Bogotown (`bogotown`)
+
+- `assets/screenshots/bogotown/1.webp` — On foot on Calle 93A by Parque de la 93, with mission HUD and minimap — local build capture
+  - Kind: gameplay · Source: local capture
+  - Credit: Julián Núñez / Bogotown (MIT); capture by NoStudio3D
+  - Upstream: https://github.com/juliannunezbarrero/bogotown
+
+Total bundled screenshots: 14 (plus logo, favicon and social image).

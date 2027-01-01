@@ -342,5 +342,44 @@
         "credit": "StarKnightt / Operation Ironhold (MIT)"
       }
     ]
+  },
+  {
+    "id": "bogotown",
+    "title": "Bogotown",
+    "tagline": "Real Bogotá as a free browser open world: walk, drive, ride the TransMilenio or fly, run errands and taxi jobs solo or with friends.",
+    "dimension": "3D",
+    "genre": "Open World",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude Opus 5.6 (updates co-signed, curator-reported); agent-guided repo (AGENTS.md/CLAUDE.md)",
+    "license": "MIT",
+    "status": "verify-build",
+    "added_date": "2027-01-01",
+    "play_url": "https://bogo.town",
+    "repo_url": "https://github.com/juliannunezbarrero/bogotown",
+    "controls": "WASD move · Shift run · Space jump · E enter vehicle · C camera · Click attack · G map",
+    "notes": "Free open-world recreation of Bogotá built from OpenStreetMap and Bogotá open data: explore on foot, drive, ride the TransMilenio or fly; errands, taxi and ambulance jobs, traffic police and on-foot combat options (fists/firearms), solo or multiplayer. MIT licensed. The author documents the hosted build at bogo.town, which was not reachable from the research sandbox, so this entry is labeled Verify Build Link; the repository's dist/ build was served and run locally for the screenshot (spawn on Calle 93A, Parque de la 93). NeonGameWall reports updates co-signed by Claude Opus 5.6; the repo ships AGENTS.md/CLAUDE.md agent guides.",
+    "tags": [
+      "open-world",
+      "browser",
+      "threejs",
+      "city",
+      "driving",
+      "multiplayer",
+      "claude"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/bogotown/1.webp",
+        "caption": "On foot on Calle 93A by Parque de la 93, with mission HUD and minimap — local build capture",
+        "source": "local capture",
+        "kind": "gameplay",
+        "source_url": "https://github.com/juliannunezbarrero/bogotown",
+        "credit": "Julián Núñez / Bogotown (MIT); capture by NoStudio3D"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
   }
 ]
