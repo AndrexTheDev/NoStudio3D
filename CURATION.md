@@ -210,3 +210,93 @@ normal load and `?test=1` mode (SwiftShader/WebGPU crash documented
 above); GTA7 Costa Vista and Ironfall run locally (visual/license
 rejects). After integration: JSON/screenshot audit and Chromium
 smoke test.
+
+## Round 3 — Open-world sweep continues (2027-01-01)
+
+Systematic pass over the remaining named candidates from the
+Joystumble open-world ranking (32 games), the NeonGameWall open-world
+guide (53 worlds) and the Opus-5.5/Fable-5.2 awesome lists. Same
+funnel and same strict 16+ line as round 2. **No new entries added** —
+every candidate failed at least one gate. The catalog remains at
+9 entries; Bogotown stays the only open world.
+
+**Strongest near-miss — Manhattan** (`Blendi`, source release via
+fork `jasonk87/Manhattan`, MIT © Blendi for original code/art):
+walkable real Manhattan (SoHo spawn verified locally with the
+bundled `node server.cjs` server; photo-textured Greene Street
+fronts, jobs/activities incl. taxi shift, drive/swing/fly/bike-share;
+AI build creator-reported as GPT-6.3 Astra). Excluded only by the
+age line: targeted code scans found no police/chase/combat systems
+(the `arrest`/`pursuit` hits are dock-brake and pathfinding terms),
+so it is a peaceful city sandbox like Ocean Drive. Together with
+Ocean Drive it is the first candidate class to revisit if a separate
+open-world section with honest lower guidance is ever opened.
+
+**Correction to round 2:** **Volta** (`jcllobet/volta`, MIT) *is*
+AI-built — NeonGameWall documents in-game credits naming AI agents
+for the landmarks and GitHub changes co-authored by Claude Opus 5.6.
+It stays excluded on content (bike/metro/pigeon exploration), not
+provenance.
+
+**Screened out in round 3:**
+
+- **Kigali Drive** (`Gervaissano/KDP-Kigali-Drive-Project-`, MIT) —
+  single-file Three.js r128 game with traffic/police per its meta
+  description, but zero AI-build evidence (2 upload commits, no
+  agent files/credits) and self-described "arcade style".
+- **LAAS** (`Braffolk/fable5-world-demo`, MIT, 750★) — 4×4 km
+  procedural WebGPU world built ~99% by Claude Fable 5 with a
+  screenshot-driven QA loop. Excluded: pure exploration (no 16+
+  content) and terrain textures are banded/streaky up close, i.e.
+  an impressive tech demo rather than photorealistic.
+- **Vackrooms** (`pablostanley/vackrooms`, MIT) — flat-shaded
+  low-poly backrooms interiors; fails the realistic-visuals bar.
+- **Arkenfall** (Leon Lin, Opus 5.5) — fantasy action OW; inspected
+  gameplay imagery is stylized/painterly, and no public repo found.
+- **Ride Tales** (Aurelien_Gz, Claude Code) — drive-anywhere-on-Earth
+  with quests incl. police chases; hosted only
+  (ridetales.lumaris.works), no repository/license found.
+- **Ruhrside** (Felix Rieseberg, Claude Code + Opus 5.6) — Mülheim
+  open world with driving/minigames; hosted only (ruhrside.com),
+  no repo, and content is peaceful (no police/combat systems found
+  in curator play notes).
+- **Bike Around NYC** (Anmol Tukrel, 100+ Opus 5.6 agents) —
+  Manhattan cycling; analysed as closed (no licence for the game
+  code) and peaceful.
+- **Bogotown-class hosted-only cities** — Teleoperator (SF police
+  chases), Sete Colinas (Lisbon), City Limit (Austin), Barcelona
+  Open City, The 6ix (Toronto), Taipei Rush, Meridian, Cape Town
+  Explorer, Nocturne, Krabbendijke: no public repositories found in
+  GitHub search, so no featuring license.
+- **Salty Seas, Undead & Unemployed, Earth (Modded), Muterin
+  Jakarta, Kudowa-Zdrój, Okayama Simulator, SF Racing** — no
+  repositories found; hosted-only.
+- **Harbor Heat** — curator-described "low-poly GTA-style"; fails
+  visuals. **Liberty City Online, GTA III/Vice City/Hit & Run/NFSU2
+  browser ports** — unofficial ports of commercial games, not
+  AI-built.
+- **Pelagos** (Fable 5.2 sailing, closed repo), **SKEIN** and
+  **Serpent's Sun** (Spawn-hosted fantasy combat, no repo),
+  **Coral City** (Perplexity Computer, no repo), **Shumer's New
+  York** (`somethingbig.ai`, no repo in `mshumer` account),
+  **Off Road Earth** (Digital Nature agency build, no AI claim) —
+  excluded on provenance/license access.
+- **Peaceful or stylized open worlds** — Ocean Drive class:
+  Ride Around SF (MIT repo found), Fly Around SG (MIT), Jerusalem
+  3D, Dartmouth in 3D, Stanford Simulator, UCSD, True Scale Earth,
+  God Quad, Boris Bikes, Miami OH Simulator, Amsterdam Schaatsen,
+  Gali Gali, Yatra: Kathmandu, Talewyn Harbor, Lagoon Tree Village,
+  Relax Fishing, COO (comic-book Toronto), Orrow, Auranthe,
+  Brushwild (pencil-drawn), Oakhaven, Veyrune, Ruinwood, Far Worlds,
+  SheruBhaiLife, WALLROAM, SKROT, Threejs-Punk Drive (neon),
+  VICE '86 (neon). Excluded by the strict 16+ line and/or visuals.
+- **Saltline** (Felix Rieseberg FPS) noted for a future shooter
+  round; not open world.
+
+**Verification for round 3:** Manhattan source edition served
+locally (`node server.cjs`) and captured on Greene Street, SoHo;
+LAAS and Vackrooms imagery inspected via repository screenshots;
+Arkenfall gameplay inspected via directory screenshots; Kigali Drive
+repository history inspected (2 commits, no co-authors); GitHub
+account/repository searches for every named candidate above. No
+catalog files changed this round.
