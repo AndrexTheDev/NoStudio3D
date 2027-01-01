@@ -431,6 +431,7 @@
     const sourceLabel = source === 'live'
       ? 'Local live capture'
       : source === 'local capture' ? 'Local capture'
+      : source === 'press screenshot' ? 'Press screenshot'
       : source === 'repository' ? 'Repository' : 'Illustration';
     const kinds = {
       gameplay: 'Gameplay', menu: 'Menu', scene: 'Scene preview', map: 'Map',

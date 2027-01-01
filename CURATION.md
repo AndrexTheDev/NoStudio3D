@@ -369,3 +369,109 @@ imagery viewed; licence files checked in every repo-backed
 candidate clone/API record; exact-title and creator-account
 GitHub searches for every hosted-only lead. No catalog files
 changed this round.
+
+## Round 5 — Open-world RPGs, new sources, free-to-play rule (2027-01-01)
+
+Criteria change (user-directed, 2027-01-01): open-world RPGs are
+added to scope; sources expand beyond GitHub/NeonGameWall to
+YouTube, Steam and the general web (itch.io, Spawn, AIGamer,
+vibegamer); the open-source licence requirement is replaced by a
+**free-to-play** rule — an official build the creator publishes
+for free (no purchase, no paid base game, no pirated assets/ROMs)
+may be listed even without an OSS licence, while provenance and
+visuals are still verified. Unchanged: realistic-looking 3D only;
+editorial 16+/18+ only (combat, weapons or horror must be present;
+peaceful exploration still excluded); evidenced AI-built
+provenance; small and honest over padded. Round-4 licence
+rejects were re-screened under the new rule. Result: **4 added**
+(catalog now 13 entries, 19 WebPs).
+
+**Added:**
+
+- **Saltline** (FPS/Shooter) — Felix Rieseberg's one-shot Claude
+  Fable 5.2 container-port FPS, free no-sign-in at the official
+  Claude artifact. Round-4 licence block lifted by the new rule;
+  visuals already verified against restoration-repo frames.
+  Mirror build served locally (menu verified; headless gameplay
+  capture timed out under software rendering, so the bundled
+  frame is the restoration repo's reload shot).
+- **Kayıtta** (FPS/Shooter) — Turkish body-cam SWAT game at its
+  official Vercel build; assets CC0/MIT, code unlicensed (now
+  acceptable). Clone served locally: Sanatorium spawn scene
+  captured (headless pointer-lock play blocked); second image is
+  the repo's official preview art, labeled as artwork.
+- **Aftershock** (FPS/Shooter) — Matt Shumer's Spawn-hosted
+  rocket-demolition FPS (GPT-6.3 Astra via Savi, creator-reported
+  one-shot origin, heavily iterated; 593k plays in six days).
+  Press frame viewed (BrowserGaming): detailed city, taxi and
+  M7 launcher. Hosted build unreachable from the sandbox, so
+  Verify Build Link.
+- **FOGLINE** (FPS/Shooter) — bench-portal body-cam trench horde
+  shooter (Claude Sonnet 5.5 per game.json; Three.js WebGL2,
+  procedural everything, between-waves gunsmith). The round-4
+  promising VibeFin frame is genuine gameplay; portal build at
+  bench-portal.pages.dev/games/fogline/ unreachable from the
+  sandbox (egress), so Verify Build Link.
+
+**Screened but not added:**
+
+- **World of ClaudeCraft** (MIT, official browser MMO with
+  classes/quests/dungeons) — repo screenshot inspected:
+  stylized low-poly WoW-like look → visuals fail.
+- **Grand Theft Allston** (free official browser GTA parody,
+  SMG attack, Boston from open data) — press screenshots viewed:
+  flat-shaded low-poly cars, blob trees and characters → visuals
+  fail. Live capture blocked by sandbox egress.
+- **Grand Theft Tractor** (free official browser build; guns,
+  sheriff star rating, 18+ venue per AIGamer) — press screenshot
+  viewed: flat-shaded cartoon tractor/barn/police car → visuals
+  fail.
+- **Age of Dragon** (Mike Houser's Claude Fable 5.2/Opus 5.5 +
+  Tripo 12×12 km open-world RPG) — no public playable build
+  released yet (vibegamer/explainx, Nov 2026); video-only so far.
+  First revisit candidate when a build ships.
+- **Rune Hunters** (Condz, Claude Opus 5.6 browser RPG) — closed
+  alpha with reviewed sign-ups; open beta tied to a paid Founder
+  Pass; described as "3D pixel" style → access + visuals fail.
+- **Yohon: Bound Souls** (free wuxia online RPG, Claude code) —
+  HTML5-canvas side-scroller → 2D fail. **Soul** (Asmongold's
+  Claude-built game) — 2D pixel open world → fail. **Aestra: The
+  Last Wish** (Tesana pixel-art action RPG) → 2D/visuals fail.
+- **Scandinavian Flick** (Claude Opus 5.6 rally game, free on
+  itch.io) — driving/racing class; the peaceful-driving exclusion
+  stands → out this round.
+- **Steam sweep:** Where Winds Meet (free open-world action RPG
+  with AI NPC chat — a NetEase studio game, not AI-built →
+  provenance fail), AI Roguelite ($14.99 text RPG → paid/2D),
+  Playworlds (text AI-GM RPG behind credit packs → not realistic
+  3D), Aniimo (cute creature-catcher → family/visual fail),
+  Danse Macabre (text RPG → 2D).
+- **GTA 6 PC fan-mod landscape** (YouTube/press): XXII's UE5
+  "GTA VI" clips have no public demo planned; TeaserPlay's UE5
+  remake is a video-only concept (DSOGaming); browser
+  "GTA 6 Demo" pages are unofficial toys shadowed by documented
+  fake-installer malware; GTA: Carcer City is free but requires
+  owning GTA: San Andreas → not free to play overall; C.L.T. is
+  a paid top-down sandbox → out. Nothing was simultaneously
+  free, standalone, AI-built and realistic.
+- **Round-4 remainder re-screened:** FRONTLINE, Neon Siege,
+  Rooftop Sniper, Neural Sight, DeepSea and CF Transport Ship
+  stay out (menu/UI-only evidence, no verified gameplay frame);
+  Transport Ship was already blocky; Chokepoint stays out
+  (all-rights-reserved, no verified frame or reachable build).
+- **AIGamer catalog chunks 0–1 scanned** (plus targeted detail
+  pages): remaining realistic candidates are paid (Hamburger
+  Hill, Slotbound full game, Blood of Rome, Basileia, C.L.T.) or
+  belong to already-excluded classes (peaceful open worlds such
+  as Orrow and Kudowa-Zdrój, pixel/2D roguelikes, mobile idle).
+
+**Verification for round 5:** Saltline mirror and Kayıtta clone
+served locally and run; restoration-repo and VibeFin frames
+viewed; CWOC repo screenshot, Allston/Tractor/Aftershock press
+frames viewed; bench-portal game.json and repo contents checked
+via the GitHub API; Steam store pages, YouTube coverage and
+AIGamer/vibegamer/explainx/DSOGaming reporting read for the
+no-build, gated and GTA-mod cases. Hosted-only builds
+(sebland.com, redneck.hertzmc.com, spawn.co, pages.dev) are not
+reachable from the research sandbox (ERR_CONNECTION_CLOSED) and
+are labeled Verify Build Link with press/repository frames.

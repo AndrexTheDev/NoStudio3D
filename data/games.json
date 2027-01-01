@@ -381,5 +381,168 @@
     ],
     "age_rating": "16+",
     "cost": "Free"
+  },
+  {
+    "id": "saltline",
+    "title": "Saltline",
+    "tagline": "One-prompt rain-soaked container-port FPS: cut three uplinks, fight past the Hound and reach the boat.",
+    "dimension": "3D",
+    "genre": "FPS/Shooter",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude Fable 5.2 (one-shot build by Felix Rieseberg; plus creator fixes)",
+    "license": "Free to play (official Claude artifact; no open-source licence published)",
+    "status": "verify-build",
+    "added_date": "2027-01-01",
+    "play_url": "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+    "repo_url": "https://github.com/realskyrin/fps3ademo-saltline",
+    "controls": "WASD move · Mouse look · LMB fire · RMB aim · R reload · E interact · touch supported",
+    "notes": "Free browser FPS on a rain-soaked container port at dusk: cut the three security uplinks and reach the boat against drones and the four-legged Hound robot. The official build runs as a no-sign-in Claude artifact in a single HTML page (source readable in page). Provenance (creator-reported): Felix Rieseberg used one-shot prompts with no human feedback to test Claude Fable 5.2; about 8 hours and ~$550 API for the first build, plus ~2 hours of creator fixes for the published version; models, textures and sounds generated from scratch in code (shaders). No open-source licence is published; listed under the catalog's free-to-play rule. Verification: single-file mirror served locally (title/menu verified; headless gameplay capture timed out under software rendering), so the screenshot comes from the realskyrin restoration repository.",
+    "tags": [
+      "fps",
+      "shooter",
+      "browser",
+      "threejs",
+      "robots",
+      "rain",
+      "claude"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/saltline/1.webp",
+        "caption": "Reloading the rifle inside the warehouse during the port assault (HOLD THE BERTH objective)",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/realskyrin/fps3ademo-saltline",
+        "credit": "Felix Rieseberg / Saltline, via the fps3ademo-saltline restoration repo"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
+  },
+  {
+    "id": "kayitta",
+    "title": "Kayıtta",
+    "tagline": "Turkish body-cam SWAT raids: camera under the door, kick it in, shout for surrender — then clear the rooms.",
+    "dimension": "3D",
+    "genre": "FPS/Shooter",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude Opus 5.6 (updates listed as co-authored; curator-reported)",
+    "license": "Free to play (assets CC0/MIT per LISANSLAR.md; no code licence published)",
+    "status": "verify-build",
+    "added_date": "2027-01-01",
+    "play_url": "https://kayitta.vercel.app/",
+    "repo_url": "https://github.com/buraclaude/kayitta",
+    "controls": "WASD move · Mouse look/fire · Interact: doors, door camera and kicks · Shout orders gunmen to surrender (see in-game controls)",
+    "notes": "Free Turkish body-cam SWAT shooter in the browser: five missions plus a daily mission across four locations (abandoned Sanatorium, underground Car park −2, the powerless Block 9 flat and the closed Söğütдере metro station). Slide a camera under doors, kick doors in, shout and some gunmen surrender; ricochet fire and night raids per the README. Assets are CC0/MIT per the repository's LISANSLAR.md; no licence covering the game code is published, so it is listed under the catalog's free-to-play rule via the official build. Verification: repository clone served and run locally (spawn scene captured; headless pointer-lock gameplay capture was blocked), second image is the repo's official preview frame.",
+    "tags": [
+      "fps",
+      "shooter",
+      "bodycam",
+      "swat",
+      "browser",
+      "threejs"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/kayitta/1.webp",
+        "caption": "Spawn view inside the abandoned Sanatorium mission area, body-cam framing — local build capture",
+        "source": "local capture",
+        "kind": "scene",
+        "source_url": "https://github.com/buraclaude/kayitta",
+        "credit": "Burak / Kayıtta; capture by NoStudio3D"
+      },
+      {
+        "src": "assets/screenshots/kayitta/2.webp",
+        "caption": "Official preview art: body-cam view facing a gunman in the Sanatorium",
+        "source": "repository",
+        "kind": "artwork",
+        "source_url": "https://github.com/buraclaude/kayitta",
+        "credit": "Burak / Kayıtta (repository assets/onizleme.jpg)"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
+  },
+  {
+    "id": "aftershock",
+    "title": "Aftershock",
+    "tagline": "First-person rocket demolition in a living city: grapple, winch and blast-test buildings with up to 10 players.",
+    "dimension": "3D",
+    "genre": "FPS/Shooter",
+    "runtime": "Browser Instant",
+    "engine": "Custom WebGL/WebGPU",
+    "hardware": "Mid-Range",
+    "ai_model": "GPT-6.3 Astra via Spawn's Savi builder (creator-reported one-shot origin, heavily iterated since)",
+    "license": "Free to play (official Spawn build; no open-source licence published)",
+    "status": "verify-build",
+    "added_date": "2027-01-01",
+    "play_url": "https://www.spawn.co/@mattshumer/aftershock",
+    "repo_url": "",
+    "controls": "WASD move · Mouse aim · Hold LMB fire · Right-click aim · Double-tap Space rocket jump · Enter stunts · 1 Rocket · P Portals · G Gravity · B Dozer · Alt Grapple · K Blast · R Replay",
+    "notes": "Free first-person demolition shooter on Spawn by Matt Shumer: take a city apart with a rocket launcher, cutter and torch; demolition rooms for up to 10 players, free-play heists (stealing a 1,281 kg safe, robbing a money train), a 64-mission Dead Air story campaign, a zombies tab and community maps. Shumer says GPT-6.3 Astra 'one-shotted' the first version on launch day (Dec 11, 2026) via Spawn's Savi builder; the game has changed a lot since (Spawn counter: 1,348 versions and 593,233 plays in six days). Solo free play starts without signing in. No open-source licence is published; listed under the free-to-play rule. Screenshot: press frame via BrowserGaming (hosted build not reachable from the research sandbox).",
+    "tags": [
+      "fps",
+      "shooter",
+      "destruction",
+      "browser",
+      "rockets",
+      "multiplayer",
+      "spawn"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/aftershock/1.webp",
+        "caption": "Rocket launcher aimed at the collapsed Meridian hotel block, yellow taxi in the foreground",
+        "source": "press screenshot",
+        "kind": "gameplay",
+        "source_url": "https://browsergaming.com/games/aftershock/",
+        "credit": "Matt Shumer / Aftershock; press screenshot via BrowserGaming"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
+  },
+  {
+    "id": "fogline",
+    "title": "FOGLINE",
+    "tagline": "Body-cam trench horde shooter: hold a rain-soaked, fog-bound line against infantry, drones and mortars.",
+    "dimension": "3D",
+    "genre": "FPS/Shooter",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude Sonnet 5.5 (per bench-portal game.json)",
+    "license": "Free to play (bench-portal build; no open-source licence published)",
+    "status": "verify-build",
+    "added_date": "2027-01-01",
+    "play_url": "https://bench-portal.pages.dev/games/fogline/",
+    "repo_url": "https://github.com/alesha-pro/bench-portal",
+    "controls": "Click to lock mouse · WASD move · Mouse fire/aim · R reload · 1–4 switch weapon · Tab gunsmith between waves",
+    "notes": "Free browser horde shooter from the bench-portal AI benchmark portal: hold a fog-bound trench arena in the rain against riflemen, rushers, armoured heavies, grenadiers, snipers, FPV/bomber drones and mortar strikes, at recruit, veteran or nightmare difficulty. Four weapons (KR-4 carbine, VX-9 SMG, SG-12 pump shotgun, DM-7 marksman rifle) with procedural reloads and a between-waves gunsmith (optics, suppressors, grips, lights, extended magazines). Body-cam look: fisheye, rain on lens, chromatic aberration, grain; every texture, model, animation and sound is procedural at load (Three.js/WebGL2 + GLSL). No open-source licence is published; listed under the free-to-play rule. The hosted portal build was not reachable from the research sandbox (network egress), so this is a Verify Build Link entry; the screenshot is the VibeFin-listed frame.",
+    "tags": [
+      "fps",
+      "shooter",
+      "bodycam",
+      "horde",
+      "browser",
+      "threejs",
+      "procedural"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/fogline/1.webp",
+        "caption": "Body-cam view with the KR-4 carbine, reloading at a brick wall in the rain and fog",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/VibeFin/awesome-opus-5.5-games",
+        "credit": "alesha-pro / bench-portal (FOGLINE); screenshot via the VibeFin list"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
   }
 ]

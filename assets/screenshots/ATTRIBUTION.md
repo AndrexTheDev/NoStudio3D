@@ -106,4 +106,36 @@ repository link on the game card for project media.
   - Credit: Julián Núñez / Bogotown (MIT); capture by NoStudio3D
   - Upstream: https://github.com/juliannunezbarrero/bogotown
 
-Total bundled screenshots: 14 (plus logo, favicon and social image).
+Total bundled screenshots: 19 (plus logo, favicon and social image).
+
+## Saltline (`saltline`)
+
+- `assets/screenshots/saltline/1.webp` — Reloading the rifle inside the warehouse during the port assault (HOLD THE BERTH objective)
+  - Kind: gameplay · Source: repository
+  - Credit: Felix Rieseberg / Saltline, via the fps3ademo-saltline restoration repo
+  - Upstream: https://github.com/realskyrin/fps3ademo-saltline (docs/screenshots/saltline-reload.png)
+
+## Kayıtta (`kayitta`)
+
+- `assets/screenshots/kayitta/1.webp` — Spawn view inside the abandoned Sanatorium mission area, body-cam framing — local build capture
+  - Kind: scene · Source: local capture
+  - Credit: Burak / Kayıtta; capture by NoStudio3D
+  - Upstream: https://github.com/buraclaude/kayitta
+- `assets/screenshots/kayitta/2.webp` — Official preview art: body-cam view facing a gunman in the Sanatorium
+  - Kind: artwork · Source: repository
+  - Credit: Burak / Kayıtta (repository assets/onizleme.jpg)
+  - Upstream: https://github.com/buraclaude/kayitta/blob/main/assets/onizleme.jpg
+
+## Aftershock (`aftershock`)
+
+- `assets/screenshots/aftershock/1.webp` — Rocket launcher aimed at the collapsed Meridian hotel block, yellow taxi in the foreground
+  - Kind: gameplay · Source: press screenshot
+  - Credit: Matt Shumer / Aftershock; press screenshot via BrowserGaming
+  - Upstream: https://browsergaming.com/games/aftershock/
+
+## FOGLINE (`fogline`)
+
+- `assets/screenshots/fogline/1.webp` — Body-cam view with the KR-4 carbine, reloading at a brick wall in the rain and fog
+  - Kind: gameplay · Source: repository
+  - Credit: alesha-pro / bench-portal (FOGLINE); screenshot via the VibeFin list
+  - Upstream: https://github.com/VibeFin/awesome-opus-5.5-games (screenshots/221-fogline-game.jpg)
