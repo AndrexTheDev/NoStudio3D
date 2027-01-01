@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NoStudio3D — Free Playable 3D AI Games from GitHub</title>
+  <meta name="description" content="NoStudio3D is a free, static catalog of playable 3D games and clearly labeled source/build projects built with AI — Unreal Engine, Unity, Godot, Three.js, Babylon.js, PlayCanvas, Bevy and more. Zero studios. Zero publishers.">
+  <!-- Replace the canonical URL and og:url with your real Cloudflare Pages domain before deploying. -->
+  <link rel="canonical" href="https://YOUR-DOMAIN.pages.dev/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#050505">
+  <meta name="author" content="AndrexTheDev (Green-Grid Studios)">
+  <meta name="contact" content="hippie.highho@gmail.com">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NoStudio3D">
+  <meta property="og:title" content="NoStudio3D — Free Playable 3D AI Games from GitHub">
+  <meta property="og:description" content="A hand-curated, zero-backend catalog of free 3D games built with AI. Unreal Engine, Unity, Godot, Three.js, Babylon.js, PlayCanvas and more.">
+  <meta property="og:url" content="https://YOUR-DOMAIN.pages.dev/">
+  <meta property="og:image" content="https://YOUR-DOMAIN.pages.dev/assets/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@AndrexTheDev">
+  <meta name="twitter:title" content="NoStudio3D — Free Playable 3D AI Games from GitHub">
+  <meta name="twitter:description" content="A hand-curated, zero-backend catalog of free 3D games built with AI. Zero studios. Zero publishers.">
+  <meta name="twitter:image" content="https://YOUR-DOMAIN.pages.dev/assets/og-cover.jpg">
+
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Structured data: WebSite + CollectionPage. app.js additionally injects an ItemList of VideoGame entries. -->
+  <script type="application/ld+json" id="jsonld-site">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://YOUR-DOMAIN.pages.dev/#website",
+        "url": "https://YOUR-DOMAIN.pages.dev/",
+        "name": "NoStudio3D",
+        "alternateName": "NoStudio3D — Free 3D AI-Built Games",
+        "description": "Free 3D AI-built games. Zero studios. Zero publishers. A static, hand-curated catalog of playable 3D games and clearly labeled source/build projects.",
+        "inLanguage": "en",
+        "publisher": {
+          "@type": "Organization",
+          "name": "AndrexTheDev",
+          "brand": { "@type": "Brand", "name": "Green-Grid Studios" },
+          "email": "hippie.highho@gmail.com"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://YOUR-DOMAIN.pages.dev/?q={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://YOUR-DOMAIN.pages.dev/#catalog",
+        "url": "https://YOUR-DOMAIN.pages.dev/",
+        "name": "NoStudio3D Game Catalog",
+        "isPartOf": { "@id": "https://YOUR-DOMAIN.pages.dev/#website" },
+        "inLanguage": "en",
+        "about": "3D games generated with AI, with clearly labeled hosted builds and source/build projects linked from this static catalog."
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to game catalog</a>
+
+  <!-- ============ STICKY HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="site-header__row">
+      <a class="brand" href="index.html" aria-label="NoStudio3D — home">
+        <img class="brand__logo" src="assets/logo.webp" alt="" width="52" height="52">
+        <span class="brand__text">
+          <span class="brand__name">NoStudio<em>3D</em></span>
+          <span class="brand__by">by AndrexTheDev · Green-Grid Studios</span>
+        </span>
+      </a>
+
+      <div class="search" role="search">
+        <label class="visually-hidden" for="searchInput">Search games</label>
+        <input type="search" id="searchInput" autocomplete="off" spellcheck="false"
+               placeholder="Search title, tagline, engine, AI model, tags…"
+               aria-describedby="searchHint">
+        <kbd class="search__kbd" id="searchHint" aria-hidden="true">/</kbd>
+      </div>
+
+      <div class="header-actions">
+        <a class="btn btn--ghost" href="#aiMods">AI Mods</a>
+        <button class="btn btn--ghost" type="button" data-modal-open="modalSubmit">
+          <span aria-hidden="true">＋</span> Submit / Add Game Note
+        </button>
+        <button class="btn btn--ghost" type="button" data-modal-open="modalDonate" aria-label="Donate to NoStudio3D">
+          <span aria-hidden="true">♥</span> Donate
+        </button>
+      </div>
+    </div>
+
+    <!-- ============ MULTI-FACET FILTER BAR ============ -->
+    <div class="filter-bar">
+      <form class="filter-bar__inner" id="facetForm" aria-label="Filter games">
+        <div class="facets">
+          <label class="facet">
+            <span class="facet__label">Genre</span>
+            <select id="fGenre">
+              <option value="">All genres</option>
+              <option value="FPS/Shooter">FPS/Shooter</option>
+              <option value="Sandbox &amp; Voxel">Sandbox &amp; Voxel</option>
+              <option value="Racing &amp; Vehicles">Racing &amp; Vehicles</option>
+              <option value="Action/RPG">Action/RPG</option>
+              <option value="Horror/Survival">Horror/Survival</option>
+              <option value="Simulation">Simulation</option>
+              <option value="Strategy/Puzzle">Strategy/Puzzle</option>
+              <option value="WebXR/AR">WebXR/AR</option>
+            </select>
+          </label>
+
+          <label class="facet">
+            <span class="facet__label">Runtime</span>
+            <select id="fRuntime">
+              <option value="">All runtimes</option>
+              <option value="Browser Instant">Browser Instant</option>
+              <option value="Single-File HTML">Single-File HTML</option>
+              <option value="Desktop Build">Desktop Build</option>
+              <option value="Mobile/AR">Mobile/AR</option>
+            </select>
+          </label>
+
+          <label class="facet">
+            <span class="facet__label">3D Engine</span>
+            <select id="fEngine">
+              <option value="">All engines</option>
+              <option value="Unreal Engine">Unreal Engine</option>
+              <option value="Unity">Unity</option>
+              <option value="Godot">Godot</option>
+              <option value="Three.js">Three.js</option>
+              <option value="Babylon.js">Babylon.js</option>
+              <option value="PlayCanvas">PlayCanvas</option>
+              <option value="Rust/Bevy">Rust/Bevy</option>
+              <option value="Custom WebGL/WebGPU">Custom WebGL/WebGPU</option>
+              <option value="Other 3D">Other 3D</option>
+            </select>
+          </label>
+
+          <label class="facet">
+            <span class="facet__label">Hardware Tier</span>
+            <select id="fHardware">
+              <option value="">All hardware</option>
+              <option value="Low-Spec / iGPU">Low-Spec / iGPU</option>
+              <option value="Mid-Range">Mid-Range</option>
+              <option value="Heavy / GPU">Heavy / GPU</option>
+            </select>
+          </label>
+
+          <label class="facet">
+            <span class="facet__label">AI Model / Pipeline</span>
+            <select id="fAi">
+              <option value="">All pipelines</option>
+              <!-- Populated from data/games.json by js/app.js -->
+            </select>
+          </label>
+
+          <label class="facet">
+            <span class="facet__label">Sort</span>
+            <select id="fSort">
+              <option value="newest">Newest</option>
+              <option value="az">A–Z</option>
+              <option value="engine">Engine</option>
+              <option value="hardware">Hardware-Friendly</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="filter-bar__meta">
+          <p class="result-count" id="resultCount" aria-live="polite">Loading catalog…</p>
+          <button class="btn btn--reset" type="button" id="resetBtn">
+            <span aria-hidden="true">⟲</span> Reset
+          </button>
+        </div>
+      </form>
+      <div class="chips" id="activeChips" hidden></div>
+    </div>
+  </header>
+
+  <!-- ============ AD SLOT: HEADER LEADERBOARD ============
+       Paste your ad network code (or a sponsored listing) inside this slot.
+       Empty slots stay hidden until real markup is inserted. -->
+  <div class="ad-slot ad-slot--header" id="adSlotHeader" role="complementary" aria-label="Advertisement"><!-- AD_SLOT_HEADER --></div>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <p class="hero__eyebrow">Curated catalog · 100% static · zero backend</p>
+      <h1 class="hero__title" id="heroTitle">
+        Free 3D AI-Built Games.<br>
+        <span class="hero__title-accent">Zero Studios. Zero Publishers.</span>
+      </h1>
+      <p class="hero__sub">
+        Every entry below is a real <strong>3D</strong> game project or build generated with AI tooling —
+        hand-filtered and linked by a human. Since the strict re-focus, only <strong>realistic-looking,
+        free games and demos with 16+ guidance</strong> are listed: no colorful kids games, no voxel
+        sandboxes, no party racers. Hosted PLAY links and local build requirements are shown clearly,
+        and a separate section below collects <a href="#aiMods">AI mods for existing games</a>.
+        The catalog itself needs no accounts or tracking and has no build step; external games have their own terms.
+      </p>
+      <ul class="hero__stats">
+        <li><strong id="statGames">–</strong><span>games cataloged</span></li>
+        <li><strong id="statEngines">–</strong><span>3D engines</span></li>
+        <li><strong>100%</strong><span>free games &amp; demos</span></li>
+      </ul>
+    </section>
+
+    <!-- A deterministic, local-only weekly spotlight. Rendered from data/games.json. -->
+    <section class="weekly" id="weeklyFeature" aria-label="Weekly spotlight" hidden>
+      <div id="weeklyFeatureBody"></div>
+    </section>
+
+    <!-- ============ CATALOG ============ -->
+    <section class="catalog" aria-label="Game catalog">
+      <p class="catalog__note">PLAY opens author-documented hosted builds; Source / Local Build and Verify Build Link entries open repository, site, release, or build instructions instead. External availability is not guaranteed. Images are labeled as repository captures, local live captures, menus, maps, charts, or illustrations. Ratings are private to this browser.</p>
+      <div class="grid" id="gameGrid">
+        <!-- Game cards are rendered here from data/games.json by js/app.js -->
+
+        <!-- ============ AD SLOT: MID GRID ============
+             js/app.js moves this slot into the card grid after the 6th card
+             whenever at least 8 games are visible. Empty slots stay hidden. -->
+        <div class="ad-slot ad-slot--mid" id="adSlotMid" hidden role="complementary" aria-label="Advertisement"><!-- AD_SLOT_MID_GRID --></div>
+      </div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <svg class="empty-state__icon" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="21" cy="21" r="13" fill="none" stroke="#fafafa" stroke-width="2.5"/>
+          <path d="m31 31 9 9" stroke="#fafafa" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M15 21h12" stroke="#d4d4d8" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        <h2 class="empty-state__title">No games match those filters</h2>
+        <p class="empty-state__text">Try a different search term or clear a facet.</p>
+        <button class="btn btn--play" type="button" id="emptyResetBtn">Reset all filters</button>
+      </div>
+
+      <noscript>
+        <p class="noscript-note">NoStudio3D renders its catalog with vanilla JavaScript.
+          <a href="data/games.json">View the raw catalog data (JSON)</a>.</p>
+      </noscript>
+    </section>
+
+    <!-- ============ AI MODS FOR EXISTING GAMES ============ -->
+    <section class="mods" id="aiMods" aria-labelledby="modsTitle">
+      <p class="legal__eyebrow">AI mods · for existing games</p>
+      <h2 class="mods__title" id="modsTitle">Talk to the game. Literally.</h2>
+      <p class="mods__intro">
+        Free mods that give commercial games AI-driven NPC dialogue — speak to anyone and hear a generated
+        reply in character. Every mod below was checked against its public project page. The <strong>mod
+        download is free</strong>, but the <strong>base game is required</strong> (usually paid), a Nexus
+        account may be needed, and optional cloud AI services can cost money — each card says so. These are
+        unofficial fan projects: modding is at your own risk, and online play can get you banned.
+      </p>
+      <div class="grid mods__grid" id="modsGrid">
+        <!-- AI mod cards are rendered here by js/app.js (AI_MODS). -->
+      </div>
+      <noscript>
+        <p class="noscript-note">The AI-mod cards need JavaScript. Project pages:
+          <a href="https://github.com/art-from-the-machine/Mantella">Mantella (GitHub)</a> ·
+          <a href="https://www.nexusmods.com/cyberpunk2077/mods/37732">AI NPC for Cyberpunk 2077 (Nexus)</a> ·
+          <a href="https://modrinth.com/mod/just-ai-villagers">Just AI Villagers (Modrinth)</a>.</p>
+      </noscript>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__brand">
+        <a class="brand brand--footer" href="index.html">
+          <img class="brand__logo" src="assets/logo.webp" alt="" width="52" height="52">
+          <span class="brand__text">
+            <span class="brand__name">NoStudio<em>3D</em></span>
+            <span class="brand__by">Free 3D AI-Built Games. Zero Studios. Zero Publishers.</span>
+          </span>
+        </a>
+        <p class="site-footer__contact">
+          Curated by <strong>AndrexTheDev</strong> (Green-Grid Studios) ·
+          <a href="mailto:hippie.highho@gmail.com">hippie.highho@gmail.com</a>
+        </p>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Legal and more">
+        <a href="disclaimer.html" data-modal-open="modalDisclaimer">Disclaimer</a>
+        <a href="terms.html" data-modal-open="modalTerms">Terms of Service</a>
+        <a href="privacy.html" data-modal-open="modalPrivacy">Privacy Policy</a>
+        <button class="linklike" type="button" data-modal-open="modalSubmit">Submit a game</button>
+        <button class="linklike" type="button" data-modal-open="modalDonate">Donate (BTC · SOL · ETH)</button>
+      </nav>
+
+      <p class="site-footer__note">
+        Static catalog — no accounts, no mandatory cookies, no KYC.
+        Games are hosted by their authors on external platforms; see the
+        <a href="disclaimer.html" data-modal-open="modalDisclaimer">disclaimer</a>.
+      </p>
+      <p class="site-footer__copy">© <span id="year">2027</span> NoStudio3D · AndrexTheDev · Content rights remain with each game's author.</p>
+    </div>
+  </footer>
+
+  <!-- ============ GAME DETAIL MODAL ============ -->
+  <div class="modal" id="modalGame" role="dialog" aria-modal="true" aria-labelledby="gameModalTitle" hidden>
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__panel modal__panel--game">
+      <button class="modal__close" type="button" data-modal-close aria-label="Close game details">×</button>
+      <div class="game-modal" id="gameModalBody"><!-- rendered by js/app.js --></div>
+    </div>
+  </div>
+
+  <!-- ============ LEGAL MODALS (accessible summaries; full text lives in the .html pages) ============ -->
+  <div class="modal" id="modalDisclaimer" role="dialog" aria-modal="true" aria-labelledby="modalDisclaimerTitle" hidden>
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__panel">
+      <button class="modal__close" type="button" data-modal-close aria-label="Close disclaimer">×</button>
+      <div class="legal">
+        <p class="legal__eyebrow">Legal · Summary</p>
+        <h2 id="modalDisclaimerTitle">Disclaimer</h2>
+        <p>All games listed on NoStudio3D are created and hosted by third parties. AndrexTheDev (Green-Grid Studios)
+          does <strong>not</strong> guarantee the uptime, performance, safety, legality or AI copyright/licensing
+          accuracy of any external repository, build or link.</p>
+        <p>Catalog entries are provided for discovery and convenience only. You are responsible for what you
+          download, run or play, and for complying with each author's license. Play at your own risk.</p>
+        <p>Found a broken, unsafe or mis-licensed entry? Report it to
+          <a href="mailto:hippie.highho@gmail.com">hippie.highho@gmail.com</a>.</p>
+        <a class="btn btn--ghost" href="disclaimer.html">Read the full disclaimer page →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="modalTerms" role="dialog" aria-modal="true" aria-labelledby="modalTermsTitle" hidden>
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__panel">
+      <button class="modal__close" type="button" data-modal-close aria-label="Close terms of service">×</button>
+      <div class="legal">
+        <p class="legal__eyebrow">Legal · Summary</p>
+        <h2 id="modalTermsTitle">Terms of Service</h2>
+        <p>By using NoStudio3D you agree to use it lawfully and to accept that the catalog is provided
+          <strong>“as is”, without warranty of any kind</strong>. You are responsible for every external link
+          you follow and every file you run from a listed repository.</p>
+        <p>Scraping, hotlinking assets, misrepresenting affiliation, or submitting unlawful content is not
+          acceptable. We may remove or amend entries at any time.</p>
+        <p>Copyright or DMCA/removal requests: <a href="mailto:hippie.highho@gmail.com">hippie.highho@gmail.com</a>.</p>
+        <a class="btn btn--ghost" href="terms.html">Read the full Terms of Service →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="modalPrivacy" role="dialog" aria-modal="true" aria-labelledby="modalPrivacyTitle" hidden>
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__panel">
+      <button class="modal__close" type="button" data-modal-close aria-label="Close privacy policy">×</button>
+      <div class="legal">
+        <p class="legal__eyebrow">Legal · Summary</p>
+        <h2 id="modalPrivacyTitle">Privacy Policy</h2>
+          <p>NoStudio3D is a static site: <strong>no accounts, no sign-up, no KYC, no mandatory cookies</strong>.
+          The hosting provider (for example Cloudflare Pages) may log standard server logs (IP address,
+          request path, user agent) for operation and security.</p>
+        <p>Your 1–5 star ratings are stored only in this browser’s <code>localStorage</code> under
+          <code>nostudio3d:ratings:v1</code>. They are not sent to NoStudio3D or included in the catalog’s
+          structured data. Use a rating’s Clear button or clear this site’s browser storage to remove them.</p>
+        <p>Third-party game hosts, repositories and ad networks have their own privacy policies and may set
+          their own cookies once you leave this site. We do not sell personal data.</p>
+        <p>Data questions or deletion requests: <a href="mailto:hippie.highho@gmail.com">hippie.highho@gmail.com</a>.</p>
+        <a class="btn btn--ghost" href="privacy.html">Read the full Privacy Policy →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ DONATE MODAL ============ -->
+  <div class="modal" id="modalDonate" role="dialog" aria-modal="true" aria-labelledby="modalDonateTitle" hidden>
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__panel modal__panel--narrow">
+      <button class="modal__close" type="button" data-modal-close aria-label="Close donation dialog">×</button>
+      <div class="donate">
+        <p class="legal__eyebrow">Support the catalog</p>
+        <h2 id="modalDonateTitle">Donate</h2>
+        <p class="donate__intro">NoStudio3D is free and has no ads requirement. If you want to help keep the
+          catalog online, the available donation options are shown below.</p>
+        <ul class="donate__list" id="donateList"><!-- rendered by js/app.js --></ul>
+        <p class="donate__fine">Addresses are operator-controlled in <code>js/app.js</code> (<code>SITE.donation</code>).
+          Always verify the address on this domain before sending.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ SUBMIT MODAL ============ -->
+  <div class="modal" id="modalSubmit" role="dialog" aria-modal="true" aria-labelledby="modalSubmitTitle" hidden>
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__panel modal__panel--narrow">
+      <button class="modal__close" type="button" data-modal-close aria-label="Close submission info">×</button>
+      <div class="submit">
+        <p class="legal__eyebrow">Add a game</p>
+        <h2 id="modalSubmitTitle">Submit / Add Game Note</h2>
+        <p>NoStudio3D is a hand-curated, zero-backend catalog: there is no upload form. To suggest a game,
+          send the details below to <a href="mailto:hippie.highho@gmail.com">hippie.highho@gmail.com</a>
+          (subject: <em>Game submission</em>) or open an issue on the catalog repository.</p>
+        <ul class="submit__list">
+          <li>Game title and a one-line tagline</li>
+          <li>Play URL and GitHub repository URL</li>
+          <li>Genre, runtime, 3D engine and hardware tier</li>
+          <li>AI model / pipeline used to build it</li>
+          <li>License and free-to-play notes</li>
+          <li>Controls and 2–3 screenshot ideas</li>
+        </ul>
+        <p class="submit__note"><strong>Strict scope:</strong> 3D games only. 2D-only games, prompt lists,
+          asset packs and non-playable stubs are not listed.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+# Screenshot attribution and image policy
+
+NoStudio3D bundles only a small, deliberately slim set of images. Every bundled
+screenshot is listed below with its source and credit. Images are stored as
+WebP, at most 960 px wide, quality 72 — visually near-lossless for cards and
+the detail view, but a fraction of the original file size.
+
+- `kind: gameplay` images are genuine captures from the named build or the
+  project repository. Menus, maps, key art and scene previews are never
+  captioned as gameplay; key art from the Riposte repository is not bundled
+  at all because the project NOTICE excludes its name/logo artwork.
+- `source: local capture` images were captured by NoStudio3D from a local
+  build of the MIT-licensed source and are credited as such.
+- Entries without bundled images (currently: Mimesis Clone, whose repository
+  contains no usable screenshots) use the built-in SVG preview fallback.
+
+## Site logo
+
+`assets/logo.webp`, `assets/favicon.png` and `assets/og-cover.jpg` are derived
+from the NoStudio3D logo supplied by the site operator (AndrexTheDev). The
+full-bleed black/white lightning-and-stone mark is used in the header, footer,
+favicon and social preview image on every page.
+
+## Claude of Duty (`claude-of-duty`)
+
+- `assets/screenshots/claude-of-duty/1.webp` — Military street during a team-deathmatch round — local browser capture
+  - Kind: gameplay · Source: local capture
+  - Credit: mshumer / Claude of Duty (MIT); capture by NoStudio3D
+  - Upstream: https://github.com/mshumer/Claude-of-Duty
+
+## Claude of Tanks (`claude-of-tanks`)
+
+- `assets/screenshots/claude-of-tanks/1.webp` — Battle HUD and tank combat view
+  - Kind: gameplay · Source: repository
+  - Credit: Kevin B. Liu
+  - Upstream: https://github.com/Kevin-Liu-01/Claude-of-Tanks/blob/main/public/media/ui-246/battle-hud-640.webp
+- `assets/screenshots/claude-of-tanks/2.webp` — Tank in desert battle
+  - Kind: gameplay · Source: repository
+  - Credit: Kevin B. Liu
+  - Upstream: https://github.com/Kevin-Liu-01/Claude-of-Tanks/blob/main/public/media/ui-246/battle-firing-640.webp
+- `assets/screenshots/claude-of-tanks/3.webp` — X-ray kill cam
+  - Kind: gameplay · Source: repository
+  - Credit: Kevin B. Liu
+  - Upstream: https://github.com/Kevin-Liu-01/Claude-of-Tanks/blob/main/public/media/ui-246/killcam-xray.webp
+
+## Mimesis Clone (`mimesis-clone`)
+
+No bundled images. The card uses the built-in SVG fallback; open the
+repository link on the game card for project media.
+
+## IDF v Hamas (`idf-v-hamas`)
+
+- `assets/screenshots/idf-v-hamas/1.webp` — Market Quarter fight
+  - Kind: gameplay · Source: repository
+  - Credit: rrcatto / IDF v Hamas
+  - Upstream: https://github.com/rrcatto/IDFvHamas/blob/main/docs/screenshots/market-quarter-fighter.jpg
+- `assets/screenshots/idf-v-hamas/2.webp` — Residential Boulevard gameplay
+  - Kind: gameplay · Source: repository
+  - Credit: rrcatto / IDF v Hamas
+  - Upstream: https://github.com/rrcatto/IDFvHamas/blob/main/docs/screenshots/residential-boulevard.jpg
+
+## Iron Tide Exclusion (`iron-tide-exclusion`)
+
+- `assets/screenshots/iron-tide-exclusion/1.webp` — Deep-sea combat gameplay capture
+  - Kind: gameplay · Source: repository
+  - Credit: niukewyw / Astra Games; CC BY 4.0 eligible original assets
+  - Upstream: https://github.com/niukewyw/astra-games/blob/main/media/iron-tide-exclusion/impact.jpg
+- `assets/screenshots/iron-tide-exclusion/2.webp` — Diving bell scene preview
+  - Kind: scene · Source: repository
+  - Credit: niukewyw / Astra Games; CC BY 4.0 eligible original assets
+  - Upstream: https://github.com/niukewyw/astra-games/blob/main/media/iron-tide-exclusion/diving-bell.jpg
+
+## Undertow (`undertow`)
+
+- `assets/screenshots/undertow/1.webp` — Mech combat beside the ferry
+  - Kind: gameplay · Source: repository
+  - Credit: niukewyw / Astra Games; CC BY 4.0 eligible original assets
+  - Upstream: https://github.com/niukewyw/astra-games/blob/main/media/undertow/ferry.jpg
+- `assets/screenshots/undertow/2.webp` — Volcanic storm encounter
+  - Kind: gameplay · Source: repository
+  - Credit: niukewyw / Astra Games; CC BY 4.0 eligible original assets
+  - Upstream: https://github.com/niukewyw/astra-games/blob/main/media/undertow/storm.jpg
+
+## Riposte: Frontline (`riposte-frontline`)
+
+- `assets/screenshots/riposte-frontline/1.webp` — Solo team-deathmatch spawn view on the Khamsin map — local build capture
+  - Kind: gameplay · Source: local capture
+  - Credit: BenDBSS / Riposte: Frontline (MIT source snapshot); capture by NoStudio3D
+  - Upstream: https://github.com/BenDBSS/Riposte-Frontline-Source
+
+## Operation Ironhold (`operation-ironhold`)
+
+- `assets/screenshots/operation-ironhold/1.webp` — Container-yard firefight with the M4 carbine
+  - Kind: gameplay · Source: repository
+  - Credit: StarKnightt / Operation Ironhold (MIT)
+  - Upstream: https://github.com/StarKnightt/operation-ironhold/blob/main/screenshots/gameplay.jpg
+- `assets/screenshots/operation-ironhold/2.webp` — SR-7 Longbow scope view during the same round
+  - Kind: gameplay · Source: repository
+  - Credit: StarKnightt / Operation Ironhold (MIT)
+  - Upstream: https://github.com/StarKnightt/operation-ironhold/blob/main/screenshots/scope.jpg
+
+Total bundled screenshots: 13 (plus logo, favicon and social image).

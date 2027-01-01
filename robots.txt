@@ -1,0 +1,6 @@
+# NoStudio3D — static catalog crawler rules
+# Replace the deployment domain with the public Cloudflare Pages or custom domain.
+User-agent: *
+Allow: /
+
+Sitemap: https://YOUR-DOMAIN.pages.dev/sitemap.xml

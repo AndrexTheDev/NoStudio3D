@@ -1,0 +1,346 @@
+[
+  {
+    "id": "claude-of-duty",
+    "title": "Claude of Duty",
+    "tagline": "A browser FPS built by a fleet of AI agents, with procedural 3D art and sound.",
+    "dimension": "3D",
+    "genre": "FPS/Shooter",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Fleet of AI agents (orchestrated)",
+    "license": "MIT",
+    "status": "repo-only",
+    "added_date": "2026-07-25",
+    "play_url": "",
+    "repo_url": "https://github.com/mshumer/Claude-of-Duty",
+    "controls": "WASD + Mouse · LMB fire · RMB aim · R reload · Shift sprint · Space jump",
+    "notes": "Free and open source (MIT). No hosted web build is linked; the repository provides npm/Vite instructions for a local browser build. All textures, meshes, animations and sounds are generated procedurally.",
+    "tags": [
+      "fps",
+      "shooter",
+      "threejs",
+      "claude",
+      "browser",
+      "multiplayer"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/claude-of-duty/1.webp",
+        "caption": "Military street during a team-deathmatch round — local browser capture",
+        "source": "local capture",
+        "kind": "gameplay",
+        "source_url": "https://github.com/mshumer/Claude-of-Duty",
+        "credit": "mshumer / Claude of Duty (MIT); capture by NoStudio3D"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
+  },
+  {
+    "id": "claude-of-tanks",
+    "title": "Claude of Tanks",
+    "tagline": "325 vehicles, 33 destructible battlefields and 16 modes of plate-level armored combat.",
+    "dimension": "3D",
+    "genre": "Action/RPG",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Multi-agent Claude/Codex pipeline",
+    "license": "MIT",
+    "status": "verified",
+    "added_date": "2026-07-29",
+    "play_url": "https://cot.kevinliu.studio",
+    "repo_url": "https://github.com/Kevin-Liu-01/Claude-of-Tanks",
+    "controls": "WASD drive · Mouse aim · Click fire · Shift zoom",
+    "notes": "Free to play in desktop or mobile browsers. MIT licensed. Built end-to-end by a multi-agent Claude/Codex pipeline with plate-level armor, ballistics, modules, spotting and physics.",
+    "tags": [
+      "tanks",
+      "vehicle-combat",
+      "ballistics",
+      "threejs",
+      "multi-agent",
+      "physics"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/claude-of-tanks/1.webp",
+        "caption": "Battle HUD and tank combat view",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/Kevin-Liu-01/Claude-of-Tanks/blob/main/public/media/ui-246/battle-hud-640.webp",
+        "credit": "Kevin B. Liu"
+      },
+      {
+        "src": "assets/screenshots/claude-of-tanks/2.webp",
+        "caption": "Tank in desert battle",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/Kevin-Liu-01/Claude-of-Tanks/blob/main/public/media/ui-246/battle-firing-640.webp",
+        "credit": "Kevin B. Liu"
+      },
+      {
+        "src": "assets/screenshots/claude-of-tanks/3.webp",
+        "caption": "X-ray kill cam",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/Kevin-Liu-01/Claude-of-Tanks/blob/main/public/media/ui-246/killcam-xray.webp",
+        "credit": "Kevin B. Liu"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
+  },
+  {
+    "id": "mimesis-clone",
+    "title": "Mimesis Clone",
+    "tagline": "First-person co-op horror where one player is an entity imitating a human.",
+    "dimension": "3D",
+    "genre": "Horror/Survival",
+    "runtime": "Desktop Build",
+    "engine": "Unity",
+    "hardware": "Mid-Range",
+    "ai_model": "Codex 5.3 + Hunyuan 3D",
+    "license": "MIT",
+    "status": "verify-build",
+    "added_date": "2026-04-01",
+    "play_url": "https://github.com/breineng/mimesis-ai-clone-unity/releases",
+    "repo_url": "https://github.com/breineng/mimesis-ai-clone-unity",
+    "controls": "WASD + Mouse · Proximity voice · E interact",
+    "notes": "Free desktop build on the Releases page (Windows). MIT licensed. Created with Codex 5.3 via a Unity MCP server; 3D models generated with Hunyuan. One player is a hostile imitation — no UI tells you who.",
+    "tags": [
+      "horror",
+      "co-op",
+      "social-deduction",
+      "unity",
+      "codex",
+      "voice-chat"
+    ],
+    "screenshots": [],
+    "age_rating": "18+",
+    "cost": "Free"
+  },
+  {
+    "id": "idf-v-hamas",
+    "title": "IDF v Hamas",
+    "tagline": "A single-player browser FPS with three war-damaged city districts and a ready-to-run static release.",
+    "dimension": "3D",
+    "genre": "FPS/Shooter",
+    "runtime": "Browser Instant",
+    "engine": "Babylon.js",
+    "hardware": "Mid-Range",
+    "ai_model": "GPT 6.1 Sol xhigh + Claude Opus 5.5 extra high (repository description)",
+    "license": "MIT source; CC0/CC BY assets",
+    "status": "verify-build",
+    "added_date": "2027-01-01",
+    "play_url": "https://github.com/rrcatto/IDFvHamas/releases/tag/v1.00",
+    "repo_url": "https://github.com/rrcatto/IDFvHamas",
+    "controls": "WASD + Mouse · Shift sprint · Ctrl crouch · Space jump · Q/E lean · LMB fire/stab/throw · RMB aim · R reload · 1-5 weapons · F supplies · Esc pause",
+    "notes": "Free single-player FPS; no hosted play URL is linked. Download the v1.00 ZIP (about 37.5 MB) and serve the extracted static files over HTTP(S); Node/npm are not needed to run the release. Desktop Chromium/Firefox with hardware acceleration is recommended. Contains fictional armed-combat content. The repository description credits GPT 6.1 Sol xhigh and Claude Opus 5.5 extra high; MIT covers source/original work, while third-party assets retain CC0/CC BY 3.0 and bundled notices.",
+    "tags": [
+      "fps",
+      "shooter",
+      "babylon",
+      "static-release",
+      "single-player",
+      "claude",
+      "war",
+      "browser"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/idf-v-hamas/1.webp",
+        "caption": "Market Quarter fight",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/rrcatto/IDFvHamas/blob/main/docs/screenshots/market-quarter-fighter.jpg",
+        "credit": "rrcatto / IDF v Hamas"
+      },
+      {
+        "src": "assets/screenshots/idf-v-hamas/2.webp",
+        "caption": "Residential Boulevard gameplay",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/rrcatto/IDFvHamas/blob/main/docs/screenshots/residential-boulevard.jpg",
+        "credit": "rrcatto / IDF v Hamas"
+      }
+    ],
+    "age_rating": "18+",
+    "cost": "Free"
+  },
+  {
+    "id": "iron-tide-exclusion",
+    "title": "Iron Tide Exclusion",
+    "tagline": "A single-player first-person deep-sea PvE shooter built with Unity 6.",
+    "dimension": "3D",
+    "genre": "FPS/Shooter",
+    "runtime": "Desktop Build",
+    "engine": "Unity",
+    "hardware": "Heavy / GPU",
+    "ai_model": "GPT-6.3 Astra",
+    "license": "MIT project code; CC BY 4.0 eligible original assets; separate Windows/runtime terms",
+    "status": "verify-build",
+    "added_date": "2027-01-01",
+    "play_url": "https://github.com/niukewyw/astra-games/releases/download/v1.0.0/Iron-Tide-Exclusion-Windows-x64.zip",
+    "repo_url": "https://github.com/niukewyw/astra-games",
+    "controls": "WASD + mouse · RMB aim/LMB fire · 1–3 weapons · X/G equipment · 5/T hammer or shield · Q/E pulse/interact",
+    "notes": "Verify Build Link: the GitHub v1.0.0 release metadata lists an 837 MiB Windows x64 ZIP, not a hosted browser play URL. Extract the complete archive and run IronTideExclusion.exe; Unity editor builds require the separate asset packs. Project code is MIT; eligible original assets are CC BY 4.0; Windows player terms, engine notices and third-party credits apply.",
+    "tags": [
+      "unity",
+      "fps",
+      "underwater",
+      "windows",
+      "astra-games"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/iron-tide-exclusion/1.webp",
+        "caption": "Deep-sea combat gameplay capture",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/niukewyw/astra-games/blob/main/media/iron-tide-exclusion/impact.jpg",
+        "credit": "niukewyw / Astra Games; CC BY 4.0 eligible original assets"
+      },
+      {
+        "src": "assets/screenshots/iron-tide-exclusion/2.webp",
+        "caption": "Diving bell scene preview",
+        "source": "repository",
+        "kind": "scene",
+        "source_url": "https://github.com/niukewyw/astra-games/blob/main/media/iron-tide-exclusion/diving-bell.jpg",
+        "credit": "niukewyw / Astra Games; CC BY 4.0 eligible original assets"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
+  },
+  {
+    "id": "undertow",
+    "title": "Undertow",
+    "tagline": "A single-player Unreal Engine mech combat game with local 1v1, 1v3 and 3v3 modes.",
+    "dimension": "3D",
+    "genre": "Action/RPG",
+    "runtime": "Desktop Build",
+    "engine": "Unreal Engine",
+    "hardware": "Heavy / GPU",
+    "ai_model": "GPT-6.3 Astra",
+    "license": "MIT project code; CC BY 4.0 eligible original assets; separate Windows/runtime terms",
+    "status": "verify-build",
+    "added_date": "2027-01-01",
+    "play_url": "https://github.com/niukewyw/astra-games/releases/download/v1.0.0/Undertow-Windows-x64.zip",
+    "repo_url": "https://github.com/niukewyw/astra-games",
+    "controls": "1–3 tether/melee/ranged · R targets · Space/Shift counter/recover · C/Z cockpit or overhead · Esc pause",
+    "notes": "Verify Build Link: the GitHub v1.0.0 release metadata lists a 631 MiB Windows x64 ZIP, not a hosted browser play URL. Extract the full archive and keep adjacent Engine and Undertow directories together. Project code is MIT; eligible original assets are CC BY 4.0; Windows player terms, Unreal Engine notices and third-party credits apply.",
+    "tags": [
+      "unreal",
+      "mech",
+      "combat",
+      "windows",
+      "astra-games"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/undertow/1.webp",
+        "caption": "Mech combat beside the ferry",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/niukewyw/astra-games/blob/main/media/undertow/ferry.jpg",
+        "credit": "niukewyw / Astra Games; CC BY 4.0 eligible original assets"
+      },
+      {
+        "src": "assets/screenshots/undertow/2.webp",
+        "caption": "Volcanic storm encounter",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/niukewyw/astra-games/blob/main/media/undertow/storm.jpg",
+        "credit": "niukewyw / Astra Games; CC BY 4.0 eligible original assets"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
+  },
+  {
+    "id": "riposte-frontline",
+    "title": "Riposte: Frontline",
+    "tagline": "Free browser tactical FPS vibe-coded with Claude Code — solo against bots, private lobbies and public matches for up to 8 players.",
+    "dimension": "3D",
+    "genre": "FPS/Shooter",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude Code (author-reported)",
+    "license": "MIT source snapshot; name/logo, music, soldier animations and some sounds excluded (NOTICE.md)",
+    "status": "verify-build",
+    "added_date": "2027-01-01",
+    "play_url": "https://www.playriposte.com",
+    "repo_url": "https://github.com/BenDBSS/Riposte-Frontline-Source",
+    "controls": "WASD + mouse · LMB fire · RMB aim · R reload · Shift sprint · Space jump · gamepad and touch supported",
+    "notes": "Free to play in desktop and mobile browsers. The author documents the hosted build, which was not reachable from the research sandbox, so this entry is labeled Verify Build Link rather than Verified. The public repository is an MIT snapshot (v5.6.0) of the game code; name/logo, music, soldier animations and some sounds are excluded by NOTICE.md. Textures and skies are CC0 (Poly Haven / ambientCG). The snapshot runs solo against bots offline; accounts and official online servers are not included.",
+    "tags": [
+      "fps",
+      "shooter",
+      "threejs",
+      "claude-code",
+      "browser",
+      "multiplayer",
+      "tactical"
+    ],
+    "age_rating": "16+",
+    "cost": "Free",
+    "screenshots": [
+      {
+        "src": "assets/screenshots/riposte-frontline/1.webp",
+        "caption": "Solo team-deathmatch spawn view on the Khamsin map — local build capture",
+        "source": "local capture",
+        "kind": "gameplay",
+        "source_url": "https://github.com/BenDBSS/Riposte-Frontline-Source",
+        "credit": "BenDBSS / Riposte: Frontline (MIT source snapshot); capture by NoStudio3D"
+      }
+    ]
+  },
+  {
+    "id": "operation-ironhold",
+    "title": "Operation Ironhold",
+    "tagline": "Single-file browser FPS built by an AI agent from five recorded prompts — clear ten hostiles in a container yard within three minutes.",
+    "dimension": "3D",
+    "genre": "FPS/Shooter",
+    "runtime": "Single-File HTML",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "AI agent (five recorded prompts, PROMPTS.md)",
+    "license": "MIT",
+    "status": "verify-build",
+    "added_date": "2027-01-01",
+    "play_url": "https://starknightt.github.io/operation-ironhold/",
+    "repo_url": "https://github.com/StarKnightt/operation-ironhold",
+    "controls": "WASD + mouse · LMB fire · RMB aim (toggle ADS) · R reload · Shift sprint · Ctrl crouch · Space jump / double-jump · 1-4 weapons · V fire mode · Esc pause",
+    "notes": "Free browser game in a single HTML file (about 290 KB) plus Three.js from a CDN; no build step and no external assets. The author documents a GitHub Pages play link that was not independently live-tested from the research sandbox, so the entry is labeled Verify Build Link. Local play requires serving the file over HTTP in a desktop browser with WebGL and pointer lock.",
+    "tags": [
+      "fps",
+      "shooter",
+      "threejs",
+      "single-file",
+      "browser",
+      "ai-agent"
+    ],
+    "age_rating": "16+",
+    "cost": "Free",
+    "screenshots": [
+      {
+        "src": "assets/screenshots/operation-ironhold/1.webp",
+        "caption": "Container-yard firefight with the M4 carbine",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/StarKnightt/operation-ironhold/blob/main/screenshots/gameplay.jpg",
+        "credit": "StarKnightt / Operation Ironhold (MIT)"
+      },
+      {
+        "src": "assets/screenshots/operation-ironhold/2.webp",
+        "caption": "SR-7 Longbow scope view during the same round",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/StarKnightt/operation-ironhold/blob/main/screenshots/scope.jpg",
+        "credit": "StarKnightt / Operation Ironhold (MIT)"
+      }
+    ]
+  }
+]
