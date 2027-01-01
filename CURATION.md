@@ -300,3 +300,72 @@ Arkenfall gameplay inspected via directory screenshots; Kigali Drive
 repository history inspected (2 commits, no co-authors); GitHub
 account/repository searches for every named candidate above. No
 catalog files changed this round.
+
+## Round 4 — Shooters sweep (2027-01-01)
+
+Sources swept: NeonGameWall Shooter genre list read in full
+(76 games); NGW Claude Opus 5.6 list checked through chunk 3;
+VibeFin `awesome-opus-5.5-games` (270 rows; 58 shooter hits
+keyword-parsed, 18 screenshots contact-sheeted and inspected).
+Result: **no additions** — the catalog stays at 9 entries. Every
+repo-backed candidate failed on licence or visuals; every
+hosted-only candidate had no public repository to license.
+
+- **Saltline — strongest visuals of the round; licence-unresolved.**
+  Felix Rieseberg's container-port FPS (Claude Fable 5.2, one-shot
+  prompts, claude.ai artifact; mirror screenshots inspected: rain
+  port, detailed rifle/reload) has no creator repository — the
+  `felixrieseberg` account lists none — and the mirrors
+  (`realskyrin/fps3ademo-saltline`: only font OFLs + three.js MIT in
+  `licenses/`; `Megasu/jimao-3a-game`: MIT declared by the mirror)
+  do not establish the creator's permission. First revisit
+  candidate if a creator repo with a licence appears.
+- **Kayıtta** (`buraclaude/kayitta`) — Turkish bodycam SWAT game,
+  Opus 5.6 co-authored commits, assets CC0/MIT per `LISANSLAR.md`,
+  but no licence covers the game code (the MIT text covers the
+  Rocketbox models only). Excluded until a code licence exists.
+- **No-licence repos:** FOGLINE/OVERRUN (`alesha-pro/bench-portal`;
+  FOGLINE's rain bodycam frame was the one promising VibeFin shot),
+  FRONTLINE (`TESTYEE-09/Opus5.5Cod`), Neon Siege & Rooftop Sniper
+  (`PromptEngineer48/claude-opus-5.5-games`), Neural Sight
+  (`monstercameron/Neural-Sight`), DeepSea (`daforce1984/deepsea`),
+  Transport Ship (`riba2534/claude-opus-5-5-demo`), CF Transport
+  Ship (`xiiyioozzz/opus55-3d-games`). **Chokepoint**
+  (`lgcarrier/chokepoint-game`) is all-rights-reserved.
+- **No public repo found** (exact-title and creator GitHub searches
+  empty/irrelevant): Thin Air, Half Breath, Fjord City (MrAndy —
+  Tripo-image models + ElevenLabs voices would also need asset
+  rights), Blackout District, BODY-CAM and BODY-CAM 2: BREACH
+  (Tesana/Rubzem — no GitHub user found), Aftershock, BIONEURAL,
+  Standing Rain, Dark Veil, Tidebreak 2040, Afterlight FPS,
+  Aphelion Station, OG Snipes, BLACK RAIN: Requiem, Dead Signal:
+  Tokyo Crossing, Ligne Morte, Quarantine, LAST LIGHT: MANHATTAN,
+  Last Watch, MAYDAY, FOUNDRY SHIFT, Underground Warfare 2, Cold
+  Bore, Corvin '56, Reykjavik Will Fall, Sanatorium, Special Ops:
+  Insurgent, Theater of Operations (`rockyfellr` account holds no
+  game repo), Bread and Bolts, Parallax, Ripped Apart, Hollow Wake,
+  HARROW (`tokengremlin` account is empty), Alien Breach.
+- **Ports/IP and duplicate class:** WebXash (Half-Life), Silent
+  Space Marine (Doom), CS 1.6 Combat Skirmish, webduke, Iron Wolf,
+  Three.js Descent, Q1K3, Halo CE browser port, Battlefield 1942,
+  Nazi Zombies: Portable, Resident Evil Outbreak port, Claude of
+  Duty: Vibe Slops II (Hijacked remake); Riposte: Frontline and
+  Undertow duplicate existing catalog entries.
+- **Visual/genre fails:** Nova Lancer (`tanuu5/nova-lancer`, MIT +
+  Claude Opus 5.5, but a low-poly cartoon Star Fox-style rail
+  shooter — repo hero image inspected), Voxel Frontline /
+  BLOCKFRONT / Voxel Rush / Call of Naija (voxel), Transport Ship
+  (blocky/bright), Last Beacon / OUT OF THE BOX / Hollowcore
+  (top-down), Freeze Out (snowball fights), Chicken Chaos (rubber
+  chickens), Cats vs. Dogs / DUSTUP (cartoon), Undead & Unemployed
+  (low-poly), Breakline (paintball), INKWAVE (Splatoon-style), and
+  the .io shooters (Shell Shockers, Kour.io, Venge.io, Deadshot.io,
+  Kirka.io, Narrow One, xFPS).
+
+**Verification for round 4:** VibeFin shooter screenshots
+contact-sheeted and viewed (menus/title cards never treated as
+gameplay); Saltline mirror screenshots and Nova Lancer repo
+imagery viewed; licence files checked in every repo-backed
+candidate clone/API record; exact-title and creator-account
+GitHub searches for every hosted-only lead. No catalog files
+changed this round.
