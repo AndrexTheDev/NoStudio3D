@@ -474,3 +474,16 @@ Provenance: README states “developed with Claude Code (Opus 5.6)”; clean sou
   - Kind: gameplay · Source: repository
   - Credit: AuguX32 / WHITEOUT; repository docs/images/gen.jpg
   - Upstream: https://github.com/AuguX32/WHITEOUT-Playtest/blob/main/docs/images/gen.jpg
+
+## Ashen Keep (`ashen-keep`)
+
+Provenance: README states “Built with Claude and three.js” (MIT code; scanned models/textures own terms). Screenshots from the repository's media frames; the earlier-version preview.webp carries a burned-in promotional slogan (“Claude built this shooter in one chat”) and was not used.
+
+- `assets/screenshots/ashen-keep/1.webp` — The Hollow Warden boss fight in the flaming Hall of Chains, Hellmouth launcher up
+  - Kind: gameplay · Source: repository
+  - Credit: 0xInsiderhq / Ashen Keep (MIT code); repository media/01_warden.jpg
+  - Upstream: https://github.com/0xInsiderhq/ashen-keep/blob/main/media/01_warden.jpg
+- `assets/screenshots/ashen-keep/2.webp` — Pyre shotgun up on a burning soldier in the labyrinth, objective running
+  - Kind: gameplay · Source: repository
+  - Credit: 0xInsiderhq / Ashen Keep (MIT code); repository media/03_labyrinth.jpg
+  - Upstream: https://github.com/0xInsiderhq/ashen-keep/blob/main/media/03_labyrinth.jpg
