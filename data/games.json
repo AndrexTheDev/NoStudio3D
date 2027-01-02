@@ -1822,5 +1822,107 @@
     ],
     "age_rating": "18+",
     "cost": "Free"
+  },
+  {
+    "id": "sandridge-fps",
+    "title": "Sandridge FPS",
+    "tagline": "A 5v5 bomb-defusal shooter in the browser: you and four bots against five, two sites in a desert town, first to 13 rounds.",
+    "tagline_de": "Ein 5v5-Entschärfungs-Shooter im Browser: Du und vier Bots gegen fünf, zwei Bombenplätze in einer Wüstenstadt, als Erste bei 13 Runden.",
+    "dimension": "3D",
+    "genre": "FPS/Shooter",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude Opus 5.6",
+    "license": "Apache-2.0 (code); game assets all rights reserved",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://michaelyu430.github.io/sandridge-fps/",
+    "repo_url": "https://github.com/MichaelYu430/sandridge-fps",
+    "controls": "WASD move · Mouse aim · LMB fire · RMB scope · R reload · Shift walk quietly · Ctrl crouch · Space jump · B buy · Hold E plant/defuse · 1–3 weapons · 5–7 grenades · Tab scores",
+    "controls_de": "WASD laufen · Maus zielen · LMB feuern · RMB Zielfernrohr · R nachladen · Shift leise schleichen · Strg ducken · Space springen · B kaufen · E halten legen/entschärfen · 1–3 Waffen · 5–7 Granaten · Tab Spielstand",
+    "notes": "Free to play in the browser (code Apache-2.0; original game assets, models, weapons and sounds are all-rights-reserved per the repo NOTICE — no affiliation with any publisher). A 5v5 bomb-defusal tactical shooter against bots: attackers plant at site A or B and defend the bomb for 40 seconds, defenders hold the two-minute clock or defuse (10 s by hand, 5 with a kit); a competitive economy with 34 guns buys gear each round, and there is a rifle-practice mode. One original ~100×96 m desert-town map; in-game text is in Chinese. Provenance verified in the commit history ('Co-Authored-By: Claude Opus 5.6'). The hosted build is author-documented and not live-tested from the research sandbox, so the link is marked verify-build. Screenshots: the repository's own frames — planting the C4 at site A (gameplay) and the mid lane of Sandridge (labeled scene).",
+    "notes_de": "Kostenlos im Browser spielbar (Code Apache-2.0; originale Spiel-Assets, Modelle, Waffen und Sounds sind laut NOTICE des Repos alle Rechte vorbehalten — keine Verbindung zu einem Publisher). Ein taktischer 5v5-Bombenentschärfungs-Shooter gegen Bots: Angreifer legen an Punkt A oder B und verteidigen die Bombe 40 Sekunden, Verteidiger halten die Zwei-Minuten-Uhr oder entschärfen (10 s von Hand, 5 mit Kit); eine Competitive-Ökonomie mit 34 Waffen kauft jede Runde Ausrüstung, plus ein Gewehr-Übungsmodus. Eine originale, etwa 100×96 m große Wüstenstadt-Karte; der Spieltext ist auf Chinesisch. Provenienz im Commitverlauf verifiziert („Co-Authored-By: Claude Opus 5.6“). Der gehostete Build ist vom Autor dokumentiert und aus der Sandbox nicht live getestet — daher Verify-Build-Link. Screenshots: eigene Frames des Repos — C4 am Punkt A legen (Gameplay) und die Mittelstraße von Sandridge (als Szene gekennzeichnet).",
+    "tags": [
+      "fps",
+      "tactical",
+      "defusal",
+      "threejs",
+      "claude",
+      "browser",
+      "bots",
+      "desert"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/sandridge-fps/1.webp",
+        "caption": "Planting the C4 at site A with the round clock running",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/MichaelYu430/sandridge-fps/blob/main/images/attack.jpg",
+        "credit": "MichaelYu430 / Sandridge FPS (Apache-2.0 code); repository images/attack.jpg"
+      },
+      {
+        "src": "assets/screenshots/sandridge-fps/2.webp",
+        "caption": "The mid lane of the desert town between the two sites",
+        "source": "repository",
+        "kind": "scene",
+        "source_url": "https://github.com/MichaelYu430/sandridge-fps/blob/main/images/hero.jpg",
+        "credit": "MichaelYu430 / Sandridge FPS (Apache-2.0 code); repository images/hero.jpg"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
+  },
+  {
+    "id": "dead-angle",
+    "title": "Dead Angle",
+    "tagline": "A slow, tense indoor tactical shooter: you never see the whole room — observation and listening over speed, across three buildings.",
+    "tagline_de": "Ein langsamer, spannungsgeladener Indoor-Taktik-Shooter: Du siehst nie den ganzen Raum — Beobachtung und Zuhören statt Tempo, in drei Gebäuden.",
+    "dimension": "3D",
+    "genre": "FPS/Shooter",
+    "runtime": "Desktop Build",
+    "engine": "Godot",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude Opus 5.6",
+    "license": "Free download; no open-source license stated",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://github.com/Blanc1230/dead-angle/releases/latest",
+    "repo_url": "https://github.com/Blanc1230/dead-angle",
+    "controls": "WASD move · Mouse look · Shift fast move · Ctrl crouch · Q/E lean · Space vault · LMB fire · RMB aim · R reload · F open door/interact (hold to push slowly) · G tactical gear · T flashlight · 1/2 weapons · Tab mission info",
+    "controls_de": "WASD laufen · Maus umsehen · Shift schnell bewegen · Strg ducken · Q/E lehnen · Space überwinden · LMB feuern · RMB zielen · R nachladen · F Tür öffnen/interagieren (halten = langsam aufdrücken) · G taktische Ausrüstung · T Taschenlampe · 1/2 Waffen · Tab Missionsinfo",
+    "notes": "Free download for Apple-silicon Macs (macOS 14+) and Windows 10/11 (64-bit, discrete GPU recommended); no open-source licence is stated, so it is listed under the catalog's free-to-play rule. A single-player, deliberately slow indoor tactical shooter in a realistic style: 'You never see the entire room' — three buildings, three mission types, five difficulties and five fictional weapons, with Traditional Chinese and English interfaces. Honest scope note from the author: this is an unfinished 0.9.0 preview — playable start to finish but still rough; the Windows build was checked only by simulation, not on a real Windows machine. Provenance verified in the commit history ('Co-Authored-By: Claude Opus 5.6'). The release builds are author-documented and not live-tested from the research sandbox, so the link is marked verify-build. Screenshots: the repository's own frames — rifle up outside the clinic entrance with the mission HUD (gameplay; in-game text in Traditional Chinese) and the residence living room at night (scene).",
+    "notes_de": "Kostenloser Download für Apple-Silicon-Macs (macOS 14+) und Windows 10/11 (64-Bit, separate GPU empfohlen); keine Open-Source-Lizenz angegeben, daher unter der Free-to-play-Regel gelistet. Ein bewusst langsamer Einzelspieler-Indoor-Taktik-Shooter in realistischem Stil: „You never see the entire room“ — drei Gebäude, drei Missionstypen, fünf Schwierigkeiten und fünf fiktive Waffen, mit Oberflächen auf Traditionellem Chinesisch und Englisch. Ehrlicher Hinweis des Autors: Das ist eine unfertige 0.9.0-Vorschau — von Anfang bis Ende spielbar, aber noch rau; der Windows-Build wurde nur per Simulation geprüft, nicht auf einem echten Windows-Rechner. Provenienz im Commitverlauf verifiziert („Co-Authored-By: Claude Opus 5.6“). Die Release-Builds sind vom Autor dokumentiert und aus der Sandbox nicht live getestet — daher Verify-Build-Link. Screenshots: eigene Frames des Repos — Gewehr bereit vor dem Klinik-Eingang mit Missions-HUD (Gameplay; Spieltext auf Traditionellem Chinesisch) und das Wohnzimmer der Residenz bei Nacht (Szene).",
+    "tags": [
+      "fps",
+      "tactical",
+      "indoor",
+      "godot",
+      "claude",
+      "desktop",
+      "slow-paced",
+      "cqb"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/dead-angle/1.webp",
+        "caption": "Rifle up outside the clinic entrance, objective on the HUD",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/Blanc1230/dead-angle/blob/main/docs/manual/img/hud.jpg",
+        "credit": "Blanc1230 / Dead Angle; repository docs/manual/img/hud.jpg"
+      },
+      {
+        "src": "assets/screenshots/dead-angle/2.webp",
+        "caption": "The residence living room after dark, fireplace lit",
+        "source": "repository",
+        "kind": "scene",
+        "source_url": "https://github.com/Blanc1230/dead-angle/blob/main/docs/screenshots/residence.jpg",
+        "credit": "Blanc1230 / Dead Angle; repository docs/screenshots/residence.jpg"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
   }
 ]

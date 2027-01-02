@@ -1142,3 +1142,54 @@ gameplay images). Closed on provenance: the-infinite-heist (offline
 scripted "AI director" is a game system, not code provenance),
 tiny-dungeon ("cursor" = mouse), and the zero-evidence batch.
 Catalog stays at 39 entries / 62 WebPs after Wave 1.
+
+
+## Round 16, Wave 2 (2027-01-02) — two survivors: Sandridge FPS, Dead Angle
+
+36 more candidates from the Round-15 fresh list probed (README +
+trailers, bodies verified); ~20 passed provenance. Every frame viewed.
+
+**Added (2):**
+
+- **Sandridge FPS** (MichaelYu430/sandridge-fps, Apache-2.0 code) —
+  Three.js 5v5 bomb-defusal shooter vs bots, first to 13, 34 guns,
+  one desert-town map, Chinese in-game text. Claude Opus 5.6 trailers
+  verified. `images/attack.jpg` (C4 plant at A) passed as gameplay;
+  `images/hero.jpg` (mid lane) labeled scene. Browser, verify-build, 16+.
+- **Dead Angle** (Blanc1230/dead-angle, free download, no licence
+  stated) — Godot slow indoor tactical shooter ("you never see the
+  entire room"), 0.9.0 preview honestly noted (Windows build checked by
+  simulation only), Traditional Chinese/English UI. Claude Opus 5.6
+  trailers verified. `docs/manual/img/hud.jpg` passed as gameplay;
+  `docs/screenshots/residence.jpg` labeled scene. Desktop, verify-build, 16+.
+
+Catalog now **41 entries / 66 WebPs**. 9 more survivors needed for 50.
+
+**Rejected on frames/style (provenance passed):** Speranza Zero
+(stylized mobile touch-UI look, chunky flat-shaded characters),
+Night Facet heist (all bundled images are cinematic film stills),
+Alpha Z (cel-outlined characters), Saltlight (2D top-down cartoon
+tactics), Horizonte Cero is Wave-1; Feeding Hours (six-panel trailer
+contact strip, near-black), Desert/Iron Vanguard (flat mission-select
+renders), Bedroom FPS (empty-room map still — map preview class),
+Cold Blaze (flat-shaded low-poly pines), STOP (abstract white/purple
+mannequin arenas), Hotel Nebelquell (pre-rendered 2D point-and-click
+room slides; doc image is a 4-panel dev comparison sheet), Gripen 5
+(titled share card), Dungeon Loop (tiny pixel text crawler),
+Lantern/Wetline RemakeBench runs (film stills + peaceful docking/
+rally sims; Wetline's game was only ever driven by the model's bot),
+Rat Heist/SFPS/Bodycam-Project/Promenade/The Hollow Pines (HTML)/
+Coriolis (engine calibration samples)/DeadBlock (textures only)/
+mini-fps-3/what-the-woods-keep (zero bundled gameplay images).
+
+**Closed on provenance:** Periapsis (runtime AI-voice API keys, not
+code provenance), Moonkey Heist ("cursor" + platform text), Border
+Command (management sim; Claude mention is about agent sessions, no
+clean code claim), and the zero-evidence batch of both waves.
+
+**Verification for Round 16:** provenance quoted from README text or
+verified commit bodies; every integrated frame viewed; builds
+author-documented and labeled Verify Build Link; audit refs == files
+clean. The December pool still yields ~1 survivor per 35 probes —
+the 50 target needs several more rounds at this rate, widening
+windows and terms each time.

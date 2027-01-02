@@ -394,3 +394,26 @@ Total bundled screenshots: 24 (plus logo, favicon and social image).
   - Kind: gameplay · Source: repository
   - Credit: 0xInsiderhq / Kilometer 9 (MIT code); repository media/03_tank.jpg
   - Upstream: https://github.com/0xInsiderhq/kilometer-9/blob/main/media/03_tank.jpg
+
+
+## Sandridge FPS (`sandridge-fps`)
+
+- `assets/screenshots/sandridge-fps/1.webp` — Planting the C4 at site A with the round clock running
+  - Kind: gameplay · Source: repository
+  - Credit: MichaelYu430 / Sandridge FPS (Apache-2.0 code); repository images/attack.jpg
+  - Upstream: https://github.com/MichaelYu430/sandridge-fps/blob/main/images/attack.jpg
+- `assets/screenshots/sandridge-fps/2.webp` — The mid lane of the desert town between the two sites
+  - Kind: scene · Source: repository
+  - Credit: MichaelYu430 / Sandridge FPS (Apache-2.0 code); repository images/hero.jpg
+  - Upstream: https://github.com/MichaelYu430/sandridge-fps/blob/main/images/hero.jpg
+
+## Dead Angle (`dead-angle`)
+
+- `assets/screenshots/dead-angle/1.webp` — Rifle up outside the clinic entrance, objective on the HUD
+  - Kind: gameplay · Source: repository
+  - Credit: Blanc1230 / Dead Angle; repository docs/manual/img/hud.jpg
+  - Upstream: https://github.com/Blanc1230/dead-angle/blob/main/docs/manual/img/hud.jpg
+- `assets/screenshots/dead-angle/2.webp` — The residence living room after dark, fireplace lit
+  - Kind: scene · Source: repository
+  - Credit: Blanc1230 / Dead Angle; repository docs/screenshots/residence.jpg
+  - Upstream: https://github.com/Blanc1230/dead-angle/blob/main/docs/screenshots/residence.jpg
