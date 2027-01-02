@@ -1203,3 +1203,14 @@ Catalogue: 41 → 46 entries (9 short of 50). 18 queries (November window + Dec/
 - **Provenienz-Geschlossen (kein Pass):** HTL2910/FPS-Zombie-Suong-Mu (Cursor), pdvrgaming/zombie-shooting (Cursor), junjoseph12 (AGENTS.md), Its2Pawan (Vibe-Coder-Nachname), mute-bell (ImageGen-Grafiken only), sowie 15 Null-Treffer (the-halcyon, blackline-2, dread98, LAST_STAND, riftbreakers, ironbyte kein README, outbreak (Google-AI-Studio nur in der Repo-Beschreibung), LAST-ZONE, deadzonegame, Vector, phobos („Astral“ nur Mapname), after-closing, stare-duel (CS2-Sport-Gloves), black-ice, Friendslop kein README.
 
 WebP insgesamt 74 (vorher 66; +8). R17-Reste im frischen Pool (~150) plus Dezember-Rest werden in späteren Runden weiter probiert.
+
+## Round 17 — Wave 2 (37 probed, 1 integrated)
+
+Catalogue: 46 → 47 entries (3 short of 50). Wave 2 probed the next November/January candidates plus the named December lead `0xInsiderhq/coconut-simulator`: **15 Provenienz-Pässe** — 12 trailer-verifiziert (Rift Arena + Seawall FPS = Claude Opus 5.5; ArenaStrike3D = Claude Fable 5; Zombie Defense = Claude Sonnet 5.5; Shadow Strike, Tankodilna, TankFight, browser-games, Dead Hours + opus-5.6-workflow = Claude Opus 5.6; Zombie Slayer 3D = Codebuff; Ashfall Arena = Freebuff) und 3 README-Pässe (Dawn Relay „Blood and Codex“, Ashen Keep, Coconut Simulator).
+
+- **INTEGRIERT (1):** Ashen Keep (`0xInsiderhq/ashen-keep`, MIT-Code, three.js; `01_warden.jpg` Bosskampf + `03_labyrinth.jpg` Schrotflinte → beide `gameplay`, Browser, 16+, verify-build; das `preview.webp` einer früheren Version trägt einen eingebrannten Werbeslogan und wurde nicht verwendet).
+- **ABGELEHNT nach Framesicht:** opus-5.6-workflow (Workflow-Repo; `last-light.jpg` kinematischer Unreal-Koffer-Render ohne HUD, kein spielbares Spiel im Repo) · browser-games/Pulsebreak (2D Neon-Vektor) · TankFight (2D-Top-down-Cartoon-Panzer) · Tankodilna (Modell-Render auf Grün) · Coconut Simulator (helle, flache Low-Poly-Mobile-Optik; der „realistic“-Shot ist ein schwarzer Gag-Screen) · Dawn Relay (echte HUD-Shots, aber Gate-Runner-Mechanik mit flacher Low-Poly-Landschaft = Mobile-Look) · Dead Hours (450 WebPs nur Karten-/Hintergrund-Gemälde, z. B. `img/bg/street.webp` Neon-Illustration).
+- **Null-Bild-Pässe:** Rift Arena, Zombie Slayer 3D, ArenaStrike3D, Shadow Strike, Ashfall Arena, Seawall FPS (keine Bilder im Repo), Zombie Defense (nur Icons).
+- **Provenienz-Geschlossen:** fareed010 (`.claude/`-Skillordner = Dev-Tooling), nethackfps2 (Codex = Ingame-Item; Cursor), brogue_3d (Cursor), deadlight-outpost (make.fun-Footer), Dungeon3D (Qwen nur in der Beschreibung), sowie die Null-Treffer (Woods Outside a Cabin, Night Watch, Tank Arena (Sparidae, kein README), Battle Tank Arena, The Deep Hearth, Popelyshche, Zombie Apocalypse/Damned/Deadnight ohne README, Neon Arena 3D, Sunset Outlaws, FPS Dustline, Hellsink, Eigengott, Last Siegman, Dead Signal, Last Stand).
+
+WebP insgesamt 76 (vorher 74; +2).

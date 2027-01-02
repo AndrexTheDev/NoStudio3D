@@ -2161,5 +2161,56 @@
     ],
     "age_rating": "18+",
     "cost": "Free"
+  },
+  {
+    "id": "ashen-keep",
+    "title": "Ashen Keep",
+    "tagline": "Wake in the cells under a lava fortress and fight out through the labyrinth — two bosses, ten weapons, one browser tab.",
+    "tagline_de": "Wache in den Zellen unter einer Lavafestung auf und kämpfe dich durchs Labyrinth — zwei Bosse, zehn Waffen, ein Browser-Tab.",
+    "dimension": "3D",
+    "genre": "FPS/Shooter",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude",
+    "license": "MIT code (models and textures have their own terms)",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://claude.ai/artifact/EFyS1ENAS41nJufLt2ANBu",
+    "repo_url": "https://github.com/0xInsiderhq/ashen-keep",
+    "controls": "WASD move · Space double jump · Shift dash · Mouse aim/fire · RMB zoom · 1–0 / wheel weapons · Q ember bomb · E fire a cannon · V first/third person · Esc pause · touch buttons on phones",
+    "controls_de": "WASD laufen · Space Doppelsprung · Shift Dash · Maus zielen/feuern · RMB zoomen · 1–0/Mausrad Waffen · Q Glutbombe · E Kanone feuern · V Ego-/Drittperson · Esc Pause · Touch-Buttons auf Handys",
+    "notes": "Free to play in the browser (MIT code; scanned models and textures keep their own terms): a night-fortress shooter in one browser tab — wake in the cells under the keep, escape the labyrinth past the Hall of Chains and the courtyard of lava, and break what guards the gate. Ten weapons to find, an ember bomb, fireable cannons, double jump and dash, first- or third-person view, and every sound made in code. Built with Claude and three.js per the README (the same author as Kilometer 9). The claude.ai artifact build is author-documented and not live-tested from the research sandbox, so the link is marked verify-build. Screenshots: the repository's own frames — the Hollow Warden boss fight with the Hellmouth launcher and a shotgun kill on a burning soldier in the labyrinth south court, both labeled gameplay (the earlier-version preview carries a burned-in promotional slogan and was not used).",
+    "notes_de": "Kostenlos im Browser spielbar (MIT-Code; gescannte Modelle und Texturen behalten ihre eigenen Bedingungen): ein Nachtfestungs-Shooter in einem Browser-Tab — wache in den Zellen unter der Festung auf, entkomme durchs Labyrinth an der Halle der Ketten und dem Lava-Hof vorbei und brich, was das Tor bewacht. Zehn Waffen zu finden, eine Glutbombe, abfeuerbare Kanonen, Doppelsprung und Dash, Ego- oder Drittperson-Ansicht, und jeder Sound im Code erzeugt. Gebaut mit Claude und three.js laut README (derselbe Autor wie Kilometer 9). Der claude.ai-Artefakt-Build ist vom Autor dokumentiert und aus der Sandbox nicht live getestet — daher Verify-Build-Link. Screenshots: die eigenen Frames des Repos — der Bossfight gegen den Hollow Warden mit dem Hellmouth-Werfer und ein Schrotflinten-Kill an einem brennenden Soldaten im Labyrinth-Südhof, beide als Gameplay gekennzeichnet (das Preview einer früheren Version trägt einen eingebrannten Werbeslogan und wurde nicht verwendet).",
+    "tags": [
+      "fps",
+      "threejs",
+      "claude",
+      "browser",
+      "bosses",
+      "lava",
+      "fortress",
+      "arena"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/ashen-keep/1.webp",
+        "caption": "The Hollow Warden boss fight in the flaming Hall of Chains, Hellmouth launcher up",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/0xInsiderhq/ashen-keep/blob/main/media/01_warden.jpg",
+        "credit": "0xInsiderhq / Ashen Keep (MIT code); repository media/01_warden.jpg"
+      },
+      {
+        "src": "assets/screenshots/ashen-keep/2.webp",
+        "caption": "Pyre shotgun up on a burning soldier in the labyrinth, objective running",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/0xInsiderhq/ashen-keep/blob/main/media/03_labyrinth.jpg",
+        "credit": "0xInsiderhq / Ashen Keep (MIT code); repository media/03_labyrinth.jpg"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
   }
 ]
