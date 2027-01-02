@@ -1124,3 +1124,21 @@ author-documented and labeled Verify Build Link; audit refs == files
 clean. The December window yielded 3 survivors from 32 probes — the
 same-day pool is exhausted at this keyword set; upcoming rounds keep
 widening (older windows, new terms) until 50.
+
+## Round 16, Wave 1 (2027-01-02) — 34 probed, zero survivors
+
+Continuing down the Round-15 fresh list (614): 34 more candidates
+probed; 11 passed provenance (README statements and/or verified
+Claude trailers — Horizonte Cero, Dust Moon Marshal, The Hollow Pines
+(HTML), Rat Heist, SFPS, Deathpledge, Promenade, The Understudy, the
+Opus-5.6 submarine eval, Bodycam-Project), and every frame viewed.
+All rejected: Horizonte Cero (abstract neon-geometry arena), Dust
+Moon Marshal (2D top-down icon shooter), The Understudy (halftone
+comic promo composites with banner text), the submarine eval
+(peaceful exploration; frames are pre-render "renders/final" shots),
+Deathpledge (menu screen, flat low-poly character), Rat Heist /
+SFPS / Bodycam-Project / Promenade / The Hollow Pines (zero bundled
+gameplay images). Closed on provenance: the-infinite-heist (offline
+scripted "AI director" is a game system, not code provenance),
+tiny-dungeon ("cursor" = mouse), and the zero-evidence batch.
+Catalog stays at 39 entries / 62 WebPs after Wave 1.
