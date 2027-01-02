@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>try{document.documentElement.lang=window.localStorage.getItem('nostudio3d:lang:v1')==='de'?'de':'en';}catch(e){}</script>
   <title>NoStudio3D — Free Playable 3D AI Games from GitHub</title>
   <meta name="description" content="NoStudio3D is a free, static catalog of playable 3D games and clearly labeled source/build projects built with AI — Unreal Engine, Unity, Godot, Three.js, Babylon.js, PlayCanvas, Bevy and more. Zero studios. Zero publishers.">
   <!-- Replace the canonical URL and og:url with your real Cloudflare Pages domain before deploying. -->
@@ -70,12 +71,12 @@
   </script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to game catalog</a>
+  <a class="skip-link" href="#main" data-i18n="skipLink">Skip to game catalog</a>
 
   <!-- ============ STICKY HEADER ============ -->
   <header class="site-header" id="top">
     <div class="site-header__row">
-      <a class="brand" href="index.html" aria-label="NoStudio3D — home">
+      <a class="brand" href="index.html" aria-label="NoStudio3D — home" data-i18n-aria="brandAria">
         <img class="brand__logo" src="assets/logo.webp" alt="" width="52" height="52">
         <span class="brand__text">
           <span class="brand__name">NoStudio<em>3D</em></span>
@@ -84,32 +85,36 @@
       </a>
 
       <div class="search" role="search">
-        <label class="visually-hidden" for="searchInput">Search games</label>
+        <label class="visually-hidden" for="searchInput" data-i18n="searchLabel">Search games</label>
         <input type="search" id="searchInput" autocomplete="off" spellcheck="false"
-               placeholder="Search title, tagline, engine, AI model, tags…"
+               placeholder="Search title, tagline, engine, AI model, tags…" data-i18n-ph="searchPh"
                aria-describedby="searchHint">
         <kbd class="search__kbd" id="searchHint" aria-hidden="true">/</kbd>
       </div>
 
       <div class="header-actions">
-        <a class="btn btn--ghost" href="#aiMods">AI Mods</a>
+        <div class="lang-switch" role="group" aria-label="Language / Sprache">
+          <button type="button" class="lang-switch__btn" data-lang-set="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-switch__btn" data-lang-set="de" aria-pressed="false">DE</button>
+        </div>
+        <a class="btn btn--ghost" href="#aiMods" data-i18n="navMods">AI Mods</a>
         <button class="btn btn--ghost" type="button" data-modal-open="modalSubmit">
-          <span aria-hidden="true">＋</span> Submit / Add Game Note
+          <span aria-hidden="true">＋</span> <span data-i18n="navSubmit">Submit / Add Game Note</span>
         </button>
-        <button class="btn btn--ghost" type="button" data-modal-open="modalDonate" aria-label="Donate to NoStudio3D">
-          <span aria-hidden="true">♥</span> Donate
+        <button class="btn btn--ghost" type="button" data-modal-open="modalDonate" aria-label="Donate to NoStudio3D" data-i18n-aria="donateAria">
+          <span aria-hidden="true">♥</span> <span data-i18n="navDonate">Donate</span>
         </button>
       </div>
     </div>
 
     <!-- ============ MULTI-FACET FILTER BAR ============ -->
     <div class="filter-bar">
-      <form class="filter-bar__inner" id="facetForm" aria-label="Filter games">
+      <form class="filter-bar__inner" id="facetForm" aria-label="Filter games" data-i18n-aria="filterAria">
         <div class="facets">
           <label class="facet">
-            <span class="facet__label">Genre</span>
+            <span class="facet__label" data-i18n="facetGenre">Genre</span>
             <select id="fGenre">
-              <option value="">All genres</option>
+              <option value="" data-i18n="optAllGenres">All genres</option>
               <option value="FPS/Shooter">FPS/Shooter</option>
             <option value="Third-Person Shooter">Third-Person Shooter</option>
               <option value="Fighting">Fighting</option>
@@ -125,9 +130,9 @@
           </label>
 
           <label class="facet">
-            <span class="facet__label">Runtime</span>
+            <span class="facet__label" data-i18n="facetRuntime">Runtime</span>
             <select id="fRuntime">
-              <option value="">All runtimes</option>
+              <option value="" data-i18n="optAllRuntimes">All runtimes</option>
               <option value="Browser Instant">Browser Instant</option>
               <option value="Single-File HTML">Single-File HTML</option>
               <option value="Desktop Build">Desktop Build</option>
@@ -136,9 +141,9 @@
           </label>
 
           <label class="facet">
-            <span class="facet__label">3D Engine</span>
+            <span class="facet__label" data-i18n="facetEngine">3D Engine</span>
             <select id="fEngine">
-              <option value="">All engines</option>
+              <option value="" data-i18n="optAllEngines">All engines</option>
               <option value="Unreal Engine">Unreal Engine</option>
               <option value="Unity">Unity</option>
               <option value="Godot">Godot</option>
@@ -152,9 +157,9 @@
           </label>
 
           <label class="facet">
-            <span class="facet__label">Hardware Tier</span>
+            <span class="facet__label" data-i18n="facetHardware">Hardware Tier</span>
             <select id="fHardware">
-              <option value="">All hardware</option>
+              <option value="" data-i18n="optAllHardware">All hardware</option>
               <option value="Low-Spec / iGPU">Low-Spec / iGPU</option>
               <option value="Mid-Range">Mid-Range</option>
               <option value="Heavy / GPU">Heavy / GPU</option>
@@ -162,20 +167,20 @@
           </label>
 
           <label class="facet">
-            <span class="facet__label">AI Model / Pipeline</span>
+            <span class="facet__label" data-i18n="facetAi">AI Model / Pipeline</span>
             <select id="fAi">
-              <option value="">All pipelines</option>
+              <option value="" data-i18n="allPipelines">All pipelines</option>
               <!-- Populated from data/games.json by js/app.js -->
             </select>
           </label>
 
           <label class="facet">
-            <span class="facet__label">Sort</span>
+            <span class="facet__label" data-i18n="facetSort">Sort</span>
             <select id="fSort">
-              <option value="newest">Newest</option>
-              <option value="az">A–Z</option>
-              <option value="engine">Engine</option>
-              <option value="hardware">Hardware-Friendly</option>
+              <option value="newest" data-i18n="sortNewest">Newest</option>
+              <option value="az" data-i18n="sortAz">A–Z</option>
+              <option value="engine" data-i18n="sortEngine">Engine</option>
+              <option value="hardware" data-i18n="sortHardware">Hardware-Friendly</option>
             </select>
           </label>
         </div>
@@ -183,7 +188,7 @@
         <div class="filter-bar__meta">
           <p class="result-count" id="resultCount" aria-live="polite">Loading catalog…</p>
           <button class="btn btn--reset" type="button" id="resetBtn">
-            <span aria-hidden="true">⟲</span> Reset
+            <span aria-hidden="true">⟲</span> <span data-i18n="resetBtn">Reset</span>
           </button>
         </div>
       </form>
@@ -194,17 +199,17 @@
   <!-- ============ AD SLOT: HEADER LEADERBOARD ============
        Paste your ad network code (or a sponsored listing) inside this slot.
        Empty slots stay hidden until real markup is inserted. -->
-  <div class="ad-slot ad-slot--header" id="adSlotHeader" role="complementary" aria-label="Advertisement"><!-- AD_SLOT_HEADER --></div>
+  <div class="ad-slot ad-slot--header" id="adSlotHeader" role="complementary" aria-label="Advertisement" data-i18n-aria="adAria"><!-- AD_SLOT_HEADER --></div>
 
   <main id="main">
     <!-- ============ HERO ============ -->
     <section class="hero" aria-labelledby="heroTitle">
-      <p class="hero__eyebrow">Curated catalog · 100% static · zero backend</p>
-      <h1 class="hero__title" id="heroTitle">
+      <p class="hero__eyebrow" data-i18n="heroEyebrow">Curated catalog · 100% static · zero backend</p>
+      <h1 class="hero__title" id="heroTitle" data-i18n-html="heroTitle">
         Free 3D AI-Built Games.<br>
         <span class="hero__title-accent">Zero Studios. Zero Publishers.</span>
       </h1>
-      <p class="hero__sub">
+      <p class="hero__sub" data-i18n-html="heroSub">
         Every entry below is a real <strong>3D</strong> game project or build generated with AI tooling —
         hand-filtered and linked by a human. Since the strict re-focus, only <strong>realistic-looking,
         free games and demos with 16+ guidance</strong> are listed: no colorful kids games, no voxel
@@ -213,27 +218,43 @@
         The catalog itself needs no accounts or tracking and has no build step; external games have their own terms.
       </p>
       <ul class="hero__stats">
-        <li><strong id="statGames">–</strong><span>games cataloged</span></li>
-        <li><strong id="statEngines">–</strong><span>3D engines</span></li>
-        <li><strong>100%</strong><span>free games &amp; demos</span></li>
+        <li><strong id="statGames">–</strong><span data-i18n="statGamesLabel">games cataloged</span></li>
+        <li><strong id="statEngines">–</strong><span data-i18n="statEnginesLabel">3D engines</span></li>
+        <li><strong>100%</strong><span data-i18n="statFreeLabel">free games &amp; demos</span></li>
+      </ul>
+    </section>
+
+    <!-- ============ MANIFESTO ============ -->
+    <section class="manifesto" aria-labelledby="manifestoTitle">
+      <p class="manifesto__eyebrow" data-i18n="manEyebrow">⚑ The Manifesto</p>
+      <h2 class="manifesto__title" id="manifestoTitle" data-i18n-html="manTitle">Nobody needs a studio to build a world anymore.<br><span class="manifesto__accent">The gate is open. Sail.</span></h2>
+      <div class="manifesto__body">
+        <p data-i18n="manP1">For fifty years, games lived behind walls: mega-studios, mega-budgets, and gatekeepers deciding who was allowed to dream in 3D. That era is finished.</p>
+        <p data-i18n="manP2">Today, one person with a frontier AI agent can ship a photorealistic world before breakfast — no publisher, no permission slip, no six-figure budget. The tools escaped the castle.</p>
+        <p data-i18n="manP3">NoStudio3D is the harbor where these outlaw worlds dock: free, hand-checked, playable now. The old studios had their century. This one belongs to everyone with a keyboard.</p>
+      </div>
+      <ul class="manifesto__chips">
+        <li data-i18n="manChip1">One person · one agent · one world</li>
+        <li data-i18n="manChip2">Free to play — no permission needed</li>
+        <li data-i18n="manChip3">The big-studio era is over</li>
       </ul>
     </section>
 
     <!-- A deterministic, local-only weekly spotlight. Rendered from data/games.json. -->
-    <section class="weekly" id="weeklyFeature" aria-label="Weekly spotlight" hidden>
+    <section class="weekly" id="weeklyFeature" aria-label="Weekly spotlight" data-i18n-aria="weeklyAria" hidden>
       <div id="weeklyFeatureBody"></div>
     </section>
 
     <!-- ============ CATALOG ============ -->
     <section class="catalog" aria-label="Game catalog">
-      <p class="catalog__note">PLAY opens author-documented hosted builds; Source / Local Build and Verify Build Link entries open repository, site, release, or build instructions instead. External availability is not guaranteed. Images are labeled as repository captures, local live captures, menus, maps, charts, or illustrations. Ratings are private to this browser.</p>
+      <p class="catalog__note" data-i18n="catalogNote">PLAY opens author-documented hosted builds; Source / Local Build and Verify Build Link entries open repository, site, release, or build instructions instead. External availability is not guaranteed. Images are labeled as repository captures, local live captures, menus, maps, charts, or illustrations. Ratings are private to this browser.</p>
       <div class="grid" id="gameGrid">
         <!-- Game cards are rendered here from data/games.json by js/app.js -->
 
         <!-- ============ AD SLOT: MID GRID ============
              js/app.js moves this slot into the card grid after the 6th card
              whenever at least 8 games are visible. Empty slots stay hidden. -->
-        <div class="ad-slot ad-slot--mid" id="adSlotMid" hidden role="complementary" aria-label="Advertisement"><!-- AD_SLOT_MID_GRID --></div>
+        <div class="ad-slot ad-slot--mid" id="adSlotMid" hidden role="complementary" aria-label="Advertisement" data-i18n-aria="adAria"><!-- AD_SLOT_MID_GRID --></div>
       </div>
 
       <div class="empty-state" id="emptyState" hidden>
@@ -242,22 +263,22 @@
           <path d="m31 31 9 9" stroke="#fafafa" stroke-width="2.5" stroke-linecap="round"/>
           <path d="M15 21h12" stroke="#d4d4d8" stroke-width="2.5" stroke-linecap="round"/>
         </svg>
-        <h2 class="empty-state__title">No games match those filters</h2>
-        <p class="empty-state__text">Try a different search term or clear a facet.</p>
-        <button class="btn btn--play" type="button" id="emptyResetBtn">Reset all filters</button>
+        <h2 class="empty-state__title" data-i18n="emptyTitle">No games match those filters</h2>
+        <p class="empty-state__text" data-i18n="emptyText">Try a different search term or clear a facet.</p>
+        <button class="btn btn--play" type="button" id="emptyResetBtn" data-i18n="emptyReset">Reset all filters</button>
       </div>
 
       <noscript>
-        <p class="noscript-note">NoStudio3D renders its catalog with vanilla JavaScript.
+        <p class="noscript-note" data-i18n-html="noscriptNote">NoStudio3D renders its catalog with vanilla JavaScript.
           <a href="data/games.json">View the raw catalog data (JSON)</a>.</p>
       </noscript>
     </section>
 
     <!-- ============ AI MODS FOR EXISTING GAMES ============ -->
     <section class="mods" id="aiMods" aria-labelledby="modsTitle">
-      <p class="legal__eyebrow">AI mods · for existing games</p>
-      <h2 class="mods__title" id="modsTitle">Talk to the game. Literally.</h2>
-      <p class="mods__intro">
+      <p class="legal__eyebrow" data-i18n="modsEyebrow">AI mods · for existing games</p>
+      <h2 class="mods__title" id="modsTitle" data-i18n="modsTitle">Talk to the game. Literally.</h2>
+      <p class="mods__intro" data-i18n-html="modsIntro">
         Free mods that give commercial games AI-driven NPC dialogue — speak to anyone and hear a generated
         reply in character. Every mod below was checked against its public project page. The <strong>mod
         download is free</strong>, but the <strong>base game is required</strong> (usually paid), a Nexus
@@ -268,7 +289,7 @@
         <!-- AI mod cards are rendered here by js/app.js (AI_MODS). -->
       </div>
       <noscript>
-        <p class="noscript-note">The AI-mod cards need JavaScript. Project pages:
+        <p class="noscript-note" data-i18n-html="modsNoscript">The AI-mod cards need JavaScript. Project pages:
           <a href="https://github.com/art-from-the-machine/Mantella">Mantella (GitHub)</a> ·
           <a href="https://www.nexusmods.com/cyberpunk2077/mods/37732">AI NPC for Cyberpunk 2077 (Nexus)</a> ·
           <a href="https://modrinth.com/mod/just-ai-villagers">Just AI Villagers (Modrinth)</a>.</p>
@@ -284,29 +305,29 @@
           <img class="brand__logo" src="assets/logo.webp" alt="" width="52" height="52">
           <span class="brand__text">
             <span class="brand__name">NoStudio<em>3D</em></span>
-            <span class="brand__by">Free 3D AI-Built Games. Zero Studios. Zero Publishers.</span>
+            <span class="brand__by" data-i18n="footerBrandBy">Free 3D AI-Built Games. Zero Studios. Zero Publishers.</span>
           </span>
         </a>
         <p class="site-footer__contact">
-          Curated by <strong>AndrexTheDev</strong> (Green-Grid Studios) ·
+          <span data-i18n="footerContactLead">Curated by</span> <strong>AndrexTheDev</strong> (Green-Grid Studios) ·
           <a href="mailto:hippie.highho@gmail.com">hippie.highho@gmail.com</a>
         </p>
       </div>
 
-      <nav class="site-footer__nav" aria-label="Legal and more">
-        <a href="disclaimer.html" data-modal-open="modalDisclaimer">Disclaimer</a>
-        <a href="terms.html" data-modal-open="modalTerms">Terms of Service</a>
-        <a href="privacy.html" data-modal-open="modalPrivacy">Privacy Policy</a>
-        <button class="linklike" type="button" data-modal-open="modalSubmit">Submit a game</button>
-        <button class="linklike" type="button" data-modal-open="modalDonate">Donate (BTC · SOL · ETH)</button>
+      <nav class="site-footer__nav" aria-label="Legal and more" data-i18n-aria="footerNavAria">
+        <a href="disclaimer.html" data-modal-open="modalDisclaimer" data-i18n="footerDisclaimer">Disclaimer</a>
+        <a href="terms.html" data-modal-open="modalTerms" data-i18n="footerTerms">Terms of Service</a>
+        <a href="privacy.html" data-modal-open="modalPrivacy" data-i18n="footerPrivacy">Privacy Policy</a>
+        <button class="linklike" type="button" data-modal-open="modalSubmit" data-i18n="footerSubmit">Submit a game</button>
+        <button class="linklike" type="button" data-modal-open="modalDonate" data-i18n="footerDonate">Donate (BTC · SOL · ETH)</button>
       </nav>
 
-      <p class="site-footer__note">
+      <p class="site-footer__note" data-i18n-html="footerNote">
         Static catalog — no accounts, no mandatory cookies, no KYC.
         Games are hosted by their authors on external platforms; see the
         <a href="disclaimer.html" data-modal-open="modalDisclaimer">disclaimer</a>.
       </p>
-      <p class="site-footer__copy">© <span id="year">2027</span> NoStudio3D · AndrexTheDev · Content rights remain with each game's author.</p>
+      <p class="site-footer__copy">© <span id="year">2027</span> NoStudio3D · AndrexTheDev · <span data-i18n="footerRights">Content rights remain with each game's author.</span></p>
     </div>
   </footer>
 
@@ -314,7 +335,7 @@
   <div class="modal" id="modalGame" role="dialog" aria-modal="true" aria-labelledby="gameModalTitle" hidden>
     <div class="modal__overlay" data-modal-close></div>
     <div class="modal__panel modal__panel--game">
-      <button class="modal__close" type="button" data-modal-close aria-label="Close game details">×</button>
+      <button class="modal__close" type="button" data-modal-close aria-label="Close game details" data-i18n-aria="closeGameAria">×</button>
       <div class="game-modal" id="gameModalBody"><!-- rendered by js/app.js --></div>
     </div>
   </div>
@@ -323,18 +344,18 @@
   <div class="modal" id="modalDisclaimer" role="dialog" aria-modal="true" aria-labelledby="modalDisclaimerTitle" hidden>
     <div class="modal__overlay" data-modal-close></div>
     <div class="modal__panel">
-      <button class="modal__close" type="button" data-modal-close aria-label="Close disclaimer">×</button>
+      <button class="modal__close" type="button" data-modal-close aria-label="Close disclaimer" data-i18n-aria="closeDisclaimerAria">×</button>
       <div class="legal">
-        <p class="legal__eyebrow">Legal · Summary</p>
-        <h2 id="modalDisclaimerTitle">Disclaimer</h2>
-        <p>All games listed on NoStudio3D are created and hosted by third parties. AndrexTheDev (Green-Grid Studios)
+        <p class="legal__eyebrow" data-i18n="legalEyebrow">Legal · Summary</p>
+        <h2 id="modalDisclaimerTitle" data-i18n="disclaimerTitle">Disclaimer</h2>
+        <p data-i18n-html="disclaimerP1">All games listed on NoStudio3D are created and hosted by third parties. AndrexTheDev (Green-Grid Studios)
           does <strong>not</strong> guarantee the uptime, performance, safety, legality or AI copyright/licensing
           accuracy of any external repository, build or link.</p>
-        <p>Catalog entries are provided for discovery and convenience only. You are responsible for what you
+        <p data-i18n="disclaimerP2">Catalog entries are provided for discovery and convenience only. You are responsible for what you
           download, run or play, and for complying with each author's license. Play at your own risk.</p>
-        <p>Found a broken, unsafe or mis-licensed entry? Report it to
+        <p data-i18n-html="disclaimerP3">Found a broken, unsafe or mis-licensed entry? Report it to
           <a href="mailto:hippie.highho@gmail.com">hippie.highho@gmail.com</a>.</p>
-        <a class="btn btn--ghost" href="disclaimer.html">Read the full disclaimer page →</a>
+        <a class="btn btn--ghost" href="disclaimer.html" data-i18n="disclaimerBtn">Read the full disclaimer page →</a>
       </div>
     </div>
   </div>
@@ -342,17 +363,17 @@
   <div class="modal" id="modalTerms" role="dialog" aria-modal="true" aria-labelledby="modalTermsTitle" hidden>
     <div class="modal__overlay" data-modal-close></div>
     <div class="modal__panel">
-      <button class="modal__close" type="button" data-modal-close aria-label="Close terms of service">×</button>
+      <button class="modal__close" type="button" data-modal-close aria-label="Close terms of service" data-i18n-aria="closeTermsAria">×</button>
       <div class="legal">
-        <p class="legal__eyebrow">Legal · Summary</p>
-        <h2 id="modalTermsTitle">Terms of Service</h2>
-        <p>By using NoStudio3D you agree to use it lawfully and to accept that the catalog is provided
+        <p class="legal__eyebrow" data-i18n="legalEyebrow">Legal · Summary</p>
+        <h2 id="modalTermsTitle" data-i18n="termsTitle">Terms of Service</h2>
+        <p data-i18n-html="termsP1">By using NoStudio3D you agree to use it lawfully and to accept that the catalog is provided
           <strong>“as is”, without warranty of any kind</strong>. You are responsible for every external link
           you follow and every file you run from a listed repository.</p>
-        <p>Scraping, hotlinking assets, misrepresenting affiliation, or submitting unlawful content is not
+        <p data-i18n="termsP2">Scraping, hotlinking assets, misrepresenting affiliation, or submitting unlawful content is not
           acceptable. We may remove or amend entries at any time.</p>
-        <p>Copyright or DMCA/removal requests: <a href="mailto:hippie.highho@gmail.com">hippie.highho@gmail.com</a>.</p>
-        <a class="btn btn--ghost" href="terms.html">Read the full Terms of Service →</a>
+        <p data-i18n-html="termsP3">Copyright or DMCA/removal requests: <a href="mailto:hippie.highho@gmail.com">hippie.highho@gmail.com</a>.</p>
+        <a class="btn btn--ghost" href="terms.html" data-i18n="termsBtn">Read the full Terms of Service →</a>
       </div>
     </div>
   </div>
@@ -360,20 +381,20 @@
   <div class="modal" id="modalPrivacy" role="dialog" aria-modal="true" aria-labelledby="modalPrivacyTitle" hidden>
     <div class="modal__overlay" data-modal-close></div>
     <div class="modal__panel">
-      <button class="modal__close" type="button" data-modal-close aria-label="Close privacy policy">×</button>
+      <button class="modal__close" type="button" data-modal-close aria-label="Close privacy policy" data-i18n-aria="closePrivacyAria">×</button>
       <div class="legal">
-        <p class="legal__eyebrow">Legal · Summary</p>
-        <h2 id="modalPrivacyTitle">Privacy Policy</h2>
-          <p>NoStudio3D is a static site: <strong>no accounts, no sign-up, no KYC, no mandatory cookies</strong>.
+        <p class="legal__eyebrow" data-i18n="legalEyebrow">Legal · Summary</p>
+        <h2 id="modalPrivacyTitle" data-i18n="privacyTitle">Privacy Policy</h2>
+          <p data-i18n-html="privacyP1">NoStudio3D is a static site: <strong>no accounts, no sign-up, no KYC, no mandatory cookies</strong>.
           The hosting provider (for example Cloudflare Pages) may log standard server logs (IP address,
           request path, user agent) for operation and security.</p>
-        <p>Your 1–5 star ratings are stored only in this browser’s <code>localStorage</code> under
+        <p data-i18n-html="privacyP2">Your 1–5 star ratings are stored only in this browser’s <code>localStorage</code> under
           <code>nostudio3d:ratings:v1</code>. They are not sent to NoStudio3D or included in the catalog’s
           structured data. Use a rating’s Clear button or clear this site’s browser storage to remove them.</p>
-        <p>Third-party game hosts, repositories and ad networks have their own privacy policies and may set
+        <p data-i18n="privacyP3">Third-party game hosts, repositories and ad networks have their own privacy policies and may set
           their own cookies once you leave this site. We do not sell personal data.</p>
-        <p>Data questions or deletion requests: <a href="mailto:hippie.highho@gmail.com">hippie.highho@gmail.com</a>.</p>
-        <a class="btn btn--ghost" href="privacy.html">Read the full Privacy Policy →</a>
+        <p data-i18n-html="privacyP4">Data questions or deletion requests: <a href="mailto:hippie.highho@gmail.com">hippie.highho@gmail.com</a>.</p>
+        <a class="btn btn--ghost" href="privacy.html" data-i18n="privacyBtn">Read the full Privacy Policy →</a>
       </div>
     </div>
   </div>
@@ -382,14 +403,14 @@
   <div class="modal" id="modalDonate" role="dialog" aria-modal="true" aria-labelledby="modalDonateTitle" hidden>
     <div class="modal__overlay" data-modal-close></div>
     <div class="modal__panel modal__panel--narrow">
-      <button class="modal__close" type="button" data-modal-close aria-label="Close donation dialog">×</button>
+      <button class="modal__close" type="button" data-modal-close aria-label="Close donation dialog" data-i18n-aria="closeDonateAria">×</button>
       <div class="donate">
-        <p class="legal__eyebrow">Support the catalog</p>
-        <h2 id="modalDonateTitle">Donate</h2>
-        <p class="donate__intro">NoStudio3D is free and has no ads requirement. If you want to help keep the
+        <p class="legal__eyebrow" data-i18n="donateEyebrow">Support the catalog</p>
+        <h2 id="modalDonateTitle" data-i18n="donateTitle">Donate</h2>
+        <p class="donate__intro" data-i18n="donateIntro">NoStudio3D is free and has no ads requirement. If you want to help keep the
           catalog online, the available donation options are shown below.</p>
         <ul class="donate__list" id="donateList"><!-- rendered by js/app.js --></ul>
-        <p class="donate__fine">Addresses are operator-controlled in <code>js/app.js</code> (<code>SITE.donation</code>).
+        <p class="donate__fine" data-i18n-html="donateFine">Addresses are operator-controlled in <code>js/app.js</code> (<code>SITE.donation</code>).
           Always verify the address on this domain before sending.</p>
       </div>
     </div>
@@ -399,22 +420,22 @@
   <div class="modal" id="modalSubmit" role="dialog" aria-modal="true" aria-labelledby="modalSubmitTitle" hidden>
     <div class="modal__overlay" data-modal-close></div>
     <div class="modal__panel modal__panel--narrow">
-      <button class="modal__close" type="button" data-modal-close aria-label="Close submission info">×</button>
+      <button class="modal__close" type="button" data-modal-close aria-label="Close submission info" data-i18n-aria="closeSubmitAria">×</button>
       <div class="submit">
-        <p class="legal__eyebrow">Add a game</p>
-        <h2 id="modalSubmitTitle">Submit / Add Game Note</h2>
-        <p>NoStudio3D is a hand-curated, zero-backend catalog: there is no upload form. To suggest a game,
+        <p class="legal__eyebrow" data-i18n="submitEyebrow">Add a game</p>
+        <h2 id="modalSubmitTitle" data-i18n="submitTitle">Submit / Add Game Note</h2>
+        <p data-i18n-html="submitP1">NoStudio3D is a hand-curated, zero-backend catalog: there is no upload form. To suggest a game,
           send the details below to <a href="mailto:hippie.highho@gmail.com">hippie.highho@gmail.com</a>
           (subject: <em>Game submission</em>) or open an issue on the catalog repository.</p>
         <ul class="submit__list">
-          <li>Game title and a one-line tagline</li>
-          <li>Play URL and GitHub repository URL</li>
-          <li>Genre, runtime, 3D engine and hardware tier</li>
-          <li>AI model / pipeline used to build it</li>
-          <li>License and free-to-play notes</li>
-          <li>Controls and 2–3 screenshot ideas</li>
+          <li data-i18n="submitLi1">Game title and a one-line tagline</li>
+          <li data-i18n="submitLi2">Play URL and GitHub repository URL</li>
+          <li data-i18n="submitLi3">Genre, runtime, 3D engine and hardware tier</li>
+          <li data-i18n="submitLi4">AI model / pipeline used to build it</li>
+          <li data-i18n="submitLi5">License and free-to-play notes</li>
+          <li data-i18n="submitLi6">Controls and 2–3 screenshot ideas</li>
         </ul>
-        <p class="submit__note"><strong>Strict scope:</strong> 3D games only. 2D-only games, prompt lists,
+        <p class="submit__note" data-i18n-html="submitNote"><strong>Strict scope:</strong> 3D games only. 2D-only games, prompt lists,
           asset packs and non-playable stubs are not listed.</p>
       </div>
     </div>

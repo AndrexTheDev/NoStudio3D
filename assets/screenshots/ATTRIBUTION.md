@@ -312,3 +312,32 @@ Total bundled screenshots: 24 (plus logo, favicon and social image).
   - Kind: scene · Source: repository
   - Credit: tdevanshu1-cell / Iron Legacy; repository site/img/hero.jpg
   - Upstream: https://github.com/tdevanshu1-cell/iron-legacy/blob/main/site/img/hero.jpg
+
+## Owlhoot (`owlhoot`)
+
+- `assets/screenshots/owlhoot/1.webp` — Through the windscreen: a family of three waiting at the lit bus shelter
+  - Kind: gameplay · Source: repository
+  - Credit: Aryan Shaw / Owlhoot; repository docs/shelter.jpg
+  - Upstream: https://github.com/Aryanshaw/owlhoot/blob/main/docs/shelter.jpg
+- `assets/screenshots/owlhoot/2.webp` — Lantern lights across the road ahead — and faces in the rear-view mirror
+  - Kind: gameplay · Source: repository
+  - Credit: Aryan Shaw / Owlhoot; repository docs/lanterns.jpg
+  - Upstream: https://github.com/Aryanshaw/owlhoot/blob/main/docs/lanterns.jpg
+
+## Warehouse Simulator (`warehouse-simulator`)
+
+- `assets/screenshots/warehouse-simulator/1.webp` — Forklift shift: lifting a pallet of cartons for Dock C
+  - Kind: gameplay · Source: repository
+  - Credit: marginsystems / Warehouse Simulator (MIT); repository evidence frame
+  - Upstream: https://github.com/marginsystems/warehouse-simulator/blob/main/evidence/forklift/shift.jpg
+- `assets/screenshots/warehouse-simulator/2.webp` — On foot: carrying a crate past Dock A toward Bay B
+  - Kind: gameplay · Source: repository
+  - Credit: marginsystems / Warehouse Simulator (MIT); repository evidence frame
+  - Upstream: https://github.com/marginsystems/warehouse-simulator/blob/main/evidence/shift.jpg
+
+## Caldera Run (`caldera-run`)
+
+- `assets/screenshots/caldera-run/1.webp` — CR-07 crossing a basalt ridge with its suspension extended
+  - Kind: scene · Source: repository
+  - Credit: marginsystems / Caldera Run (MIT); repository cover.jpg
+  - Upstream: https://github.com/marginsystems/caldera-run/blob/main/cover.jpg
