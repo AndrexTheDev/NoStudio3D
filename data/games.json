@@ -741,5 +741,240 @@
     ],
     "age_rating": "16+",
     "cost": "Free"
+  },
+  {
+    "id": "breakwater",
+    "title": "Breakwater",
+    "tagline": "Codex-built browser FPS on a Norwegian coast: five campaign maps, endless squads and night infected waves.",
+    "dimension": "3D",
+    "genre": "FPS/Shooter",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "OpenAI Codex",
+    "license": "MIT",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://lookme2012.github.io/Breakwater-FPS/",
+    "repo_url": "https://github.com/lookme2012/Breakwater-FPS",
+    "controls": "WASD + Mouse · LMB fire · RMB aim · Shift sprint · Space jump · C crouch/slide · R reload · G grenade",
+    "notes": "Free to play in the browser (MIT). The README (EN/ZH) states the game was built with Codex and Three.js: five campaign maps from a hydroelectric station to a quarantined signal station, plus endless armed-squad and night infected modes on every map. The hosted GitHub Pages build is author-documented and not live-tested from the research sandbox, so the build link is marked verify-build.",
+    "tags": [
+      "fps",
+      "shooter",
+      "threejs",
+      "codex",
+      "zombies",
+      "browser",
+      "campaign"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/breakwater/1.webp",
+        "caption": "Quarantine station gate beneath the Norwegian peaks, helicopter overhead",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/lookme2012/Breakwater-FPS/blob/main/docs/media/breakwater.jpg",
+        "credit": "lookme2012 / Breakwater (MIT); repository screenshot"
+      },
+      {
+        "src": "assets/screenshots/breakwater/2.webp",
+        "caption": "Grenade blast in the oil depot between the storage tanks",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/lookme2012/Breakwater-FPS/blob/main/docs/media/oil-yard.jpg",
+        "credit": "lookme2012 / Breakwater (MIT); repository screenshot"
+      },
+      {
+        "src": "assets/screenshots/breakwater/3.webp",
+        "caption": "Night infected mode: dockworker zombies close in on the wet yard",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/lookme2012/Breakwater-FPS/blob/main/docs/media/outbreak.jpg",
+        "credit": "lookme2012 / Breakwater (MIT); repository screenshot"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
+  },
+  {
+    "id": "malaga-z",
+    "title": "Málaga Z",
+    "tagline": "Open-world zombie survival across 2.4 km of real Málaga streets, built with Claude from OpenStreetMap data.",
+    "dimension": "3D",
+    "genre": "Open World",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude (Anthropic)",
+    "license": "Apache-2.0",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://ai-game-zombies-open-street-map-mal.vercel.app",
+    "repo_url": "https://github.com/Talito/ai-game-zombies-open-street-map-malaga",
+    "controls": "WASD walk · Shift run · Mouse look · LMB fire · RMB aim · E use/drive · F machete · R reload · M map · touch twin-stick",
+    "notes": "Free to play in the browser (Apache-2.0). The author describes building the game through a long conversation with Claude — one person describing and play-testing on a phone while the model wrote the code. About 2.4 × 1.4 km of central Málaga from OpenStreetMap data: drivable cars, buses and scooters, up to ~2,400 simulated people on desktop, waves of 100–200 infected, and civilians to rescue. A local clone was served during QA (title menu and intro rendered; the software-rendering capture stopped before gameplay), so the gameplay frames are repository screenshots and the hosted Vercel build is marked verify-build.",
+    "tags": [
+      "open-world",
+      "zombies",
+      "survival",
+      "third-person",
+      "threejs",
+      "claude",
+      "real-city",
+      "driving"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/malaga-z/1.webp",
+        "caption": "Night 1 in Calle Marqués de Larios: first infected wave inbound",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/Talito/ai-game-zombies-open-street-map-malaga/blob/main/docs/screenshots/street.jpg",
+        "credit": "Talito / Málaga Z (Apache-2.0); repository screenshot"
+      },
+      {
+        "src": "assets/screenshots/malaga-z/2.webp",
+        "caption": "Muelle Dos pergola and palm grove at dusk, cruise ship at the quay",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/Talito/ai-game-zombies-open-street-map-malaga/blob/main/docs/screenshots/pergola.jpg",
+        "credit": "Talito / Málaga Z (Apache-2.0); repository screenshot"
+      }
+    ],
+    "age_rating": "18+",
+    "cost": "Free"
+  },
+  {
+    "id": "booth-9",
+    "title": "BOOTH 9",
+    "tagline": "Photoreal night-shift tollbooth inspection horror: screen every car through the rain, trust no driver.",
+    "dimension": "3D",
+    "genre": "Horror/Survival",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude Code",
+    "license": "MIT",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://booth-9.openwebarcade.com",
+    "repo_url": "https://github.com/marginsystems/booth-9",
+    "controls": "Mouse/keyboard · 1 FLIR thermal · 2 rear cam · 3 plate cam · F floodlight · E talk · Q pass · C rules · G gate · X deny · Space shutter",
+    "notes": "Free to play in the browser (MIT). A Cycles-baked photorealistic first-person tollbooth horror: Blender-baked global illumination and 2048² lightmaps, live GPU thermal FLIR, CCTV and convex-mirror anomaly checks against a five-rule shift protocol. Commit history carries Claude Code authorship trailers. The hosted Open Web Arcade build is author-documented and not live-tested from the research sandbox, so the build link is marked verify-build.",
+    "tags": [
+      "horror",
+      "inspection",
+      "flir",
+      "cctv",
+      "night-shift",
+      "threejs",
+      "claude-code"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/booth-9/1.webp",
+        "caption": "Inside the booth: blast shutters sealed during a breach attempt",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/marginsystems/booth-9/blob/main/docs/shutter-breach.jpg",
+        "credit": "marginsystems / BOOTH 9 (MIT); repository screenshot"
+      },
+      {
+        "src": "assets/screenshots/booth-9/2.webp",
+        "caption": "Vehicle inspection through rain-streaked glass, mirror anomaly in the convex mirror",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/marginsystems/booth-9/blob/main/docs/plate-cam.jpg",
+        "credit": "marginsystems / BOOTH 9 (MIT); repository screenshot"
+      }
+    ],
+    "age_rating": "18+",
+    "cost": "Free"
+  },
+  {
+    "id": "stillfall",
+    "title": "Stillfall",
+    "tagline": "Time-stop FPS in a sealed town where every clock froze at 7:42 — walk between the bullets.",
+    "dimension": "3D",
+    "genre": "FPS/Shooter",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude Code",
+    "license": "MIT",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://openwebarcade.com/games/stillfall",
+    "repo_url": "https://github.com/marginsystems/stillfall",
+    "controls": "WASD + Mouse · Q stop time · 1–5 weapons · Shift sprint · R reload · C crouch · Space jump/skip bullet-cam",
+    "notes": "Free to play in the browser (MIT). Commit history carries 'Generated with Claude Code' trailers. Every round is a simulated projectile you can sidestep in stopped time; kills recharge the stop and stop chest clocks, first team to 40 kills wins, with a heavy Warden boss mid-match. Cycles-baked lighting per room. The README content line reads 'Contains gun violence, blood and flashing lights.' The hosted build is author-documented and not live-tested from the research sandbox, so the build link is marked verify-build.",
+    "tags": [
+      "fps",
+      "shooter",
+      "time-stop",
+      "threejs",
+      "claude-code",
+      "arena",
+      "sniper"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/stillfall/1.webp",
+        "caption": "Explosion frozen mid-blast in stopped time, AK raised at the fireball",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/marginsystems/stillfall/blob/main/cover.jpg",
+        "credit": "marginsystems / Stillfall (MIT); repository screenshot"
+      },
+      {
+        "src": "assets/screenshots/stillfall/2.webp",
+        "caption": "Holding time with the K-62 Longwatch: an enemy round hangs in the air",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/marginsystems/stillfall/blob/main/docs/stillfall.jpg",
+        "credit": "marginsystems / Stillfall (MIT); repository screenshot"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
+  },
+  {
+    "id": "rain-department",
+    "title": "Rain Department",
+    "tagline": "Bodycam horror short in a flooded records office — one cubicle has its own weather.",
+    "dimension": "3D",
+    "genre": "Horror/Survival",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude Code",
+    "license": "MIT",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://rain-department.openwebarcade.com",
+    "repo_url": "https://github.com/marginsystems/rain-department",
+    "controls": "WASD + Mouse · Shift run · N night vision · E answer/use · touch drag + USE/NV buttons",
+    "notes": "Free to play in the browser (MIT code; the arcade release's ElevenLabs voice effects and Mixamo crawler sit outside the MIT license per the README, and the public build keeps procedural audio). Commit history carries Claude-Session trailers; two Three.js light-probe grids baked from Blender Cycles. A short horror opening — answer the ringing phone at D7, then cross the flooded office by night vision. Contains lightning and a sudden scare. The hosted build is author-documented and not live-tested from the research sandbox, so the build link is marked verify-build.",
+    "tags": [
+      "horror",
+      "bodycam",
+      "flooded-office",
+      "short",
+      "threejs",
+      "claude-code"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/rain-department/1.webp",
+        "caption": "Cubicle D7 under indoor rain, bodycam view of the flooded records office",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/marginsystems/rain-department/blob/main/cover.jpg",
+        "credit": "marginsystems / Rain Department (MIT code); repository cover frame — the author states it is a frame from the game"
+      }
+    ],
+    "age_rating": "18+",
+    "cost": "Free"
   }
 ]

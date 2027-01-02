@@ -174,3 +174,59 @@ Total bundled screenshots: 24 (plus logo, favicon and social image).
   - Kind: scene · Source: repository
   - Credit: feweir / COLDFRAME (repository docs/pictures/farm.jpg)
   - Upstream: https://github.com/feweir/ColdFrame/blob/main/docs/pictures/farm.jpg
+
+
+## Breakwater (`breakwater`)
+
+- `assets/screenshots/breakwater/1.webp` — Quarantine station gate beneath the Norwegian peaks, helicopter overhead
+  - Kind: gameplay · Source: repository
+  - Credit: lookme2012 / Breakwater (MIT); repository docs/media/breakwater.jpg
+  - Upstream: https://github.com/lookme2012/Breakwater-FPS/blob/main/docs/media/breakwater.jpg
+- `assets/screenshots/breakwater/2.webp` — Grenade blast in the oil depot between the storage tanks
+  - Kind: gameplay · Source: repository
+  - Credit: lookme2012 / Breakwater (MIT); repository docs/media/oil-yard.jpg
+  - Upstream: https://github.com/lookme2012/Breakwater-FPS/blob/main/docs/media/oil-yard.jpg
+- `assets/screenshots/breakwater/3.webp` — Night infected mode: dockworker zombies close in on the wet yard
+  - Kind: gameplay · Source: repository
+  - Credit: lookme2012 / Breakwater (MIT); repository docs/media/outbreak.jpg
+  - Upstream: https://github.com/lookme2012/Breakwater-FPS/blob/main/docs/media/outbreak.jpg
+
+## Málaga Z (`malaga-z`)
+
+- `assets/screenshots/malaga-z/1.webp` — Night 1 in Calle Marqués de Larios: first infected wave inbound
+  - Kind: gameplay · Source: repository
+  - Credit: Talito / Málaga Z (Apache-2.0); repository docs/screenshots/street.jpg
+  - Upstream: https://github.com/Talito/ai-game-zombies-open-street-map-malaga/blob/main/docs/screenshots/street.jpg
+- `assets/screenshots/malaga-z/2.webp` — Muelle Dos pergola and palm grove at dusk, cruise ship at the quay
+  - Kind: gameplay · Source: repository
+  - Credit: Talito / Málaga Z (Apache-2.0); repository docs/screenshots/pergola.jpg
+  - Upstream: https://github.com/Talito/ai-game-zombies-open-street-map-malaga/blob/main/docs/screenshots/pergola.jpg
+
+## BOOTH 9 (`booth-9`)
+
+- `assets/screenshots/booth-9/1.webp` — Inside the booth: blast shutters sealed during a breach attempt
+  - Kind: gameplay · Source: repository
+  - Credit: marginsystems / BOOTH 9 (MIT); repository docs/shutter-breach.jpg
+  - Upstream: https://github.com/marginsystems/booth-9/blob/main/docs/shutter-breach.jpg
+- `assets/screenshots/booth-9/2.webp` — Vehicle inspection through rain-streaked glass, mirror anomaly in the convex mirror
+  - Kind: gameplay · Source: repository
+  - Credit: marginsystems / BOOTH 9 (MIT); repository docs/plate-cam.jpg
+  - Upstream: https://github.com/marginsystems/booth-9/blob/main/docs/plate-cam.jpg
+
+## Stillfall (`stillfall`)
+
+- `assets/screenshots/stillfall/1.webp` — Explosion frozen mid-blast in stopped time, AK raised at the fireball
+  - Kind: gameplay · Source: repository
+  - Credit: marginsystems / Stillfall (MIT); repository cover.jpg
+  - Upstream: https://github.com/marginsystems/stillfall/blob/main/cover.jpg
+- `assets/screenshots/stillfall/2.webp` — Holding time with the K-62 Longwatch: an enemy round hangs in the air
+  - Kind: gameplay · Source: repository
+  - Credit: marginsystems / Stillfall (MIT); repository docs/stillfall.jpg
+  - Upstream: https://github.com/marginsystems/stillfall/blob/main/docs/stillfall.jpg
+
+## Rain Department (`rain-department`)
+
+- `assets/screenshots/rain-department/1.webp` — Cubicle D7 under indoor rain, bodycam view of the flooded records office
+  - Kind: gameplay · Source: repository
+  - Credit: marginsystems / Rain Department (MIT code); repository cover.jpg — the author states the cover is a frame from the game
+  - Upstream: https://github.com/marginsystems/rain-department/blob/main/cover.jpg

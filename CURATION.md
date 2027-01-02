@@ -643,3 +643,77 @@ RIFT RUSH menu; AI provenance read in primary sources
 (developer blog, README/workflow docs, commit trailers).
 Hosted builds remain unreachable from the research sandbox and
 are labeled Verify Build Link or repo-only, never as played.
+
+
+## Round 8 (2027-01-02) — systematic primary-source sweep continues
+
+Same rules as Round 7: no AI-games aggregator lists. Discovery via
+GitHub API repository search (created ≥2026-06-01, plus fresh
+fps/horror/shooter waves sorted by updated), then primary-source
+evidence only — README provenance statements, commit-history
+authorship trailers (`Generated with Claude Code`,
+`Claude-Session:`, agent trailers), sparse clones, and frames
+viewed before any listing. Five entries added (23 total, 34 WebPs,
+all repository frames ≤960 px q72, traced in ATTRIBUTION.md):
+
+- **Breakwater** — README (EN/ZH) states it was built with Codex
+  and Three.js. Three repository frames viewed: quarantine-station
+  gate, oil-depot grenade blast, night infected mode — realistic.
+  GitHub Pages build is author-documented → verify-build.
+- **Málaga Z** — README: built through a long conversation with
+  Claude, the author play-testing on a phone while the model wrote
+  the code. ~2.4 × 1.4 km of real Málaga from OpenStreetMap data,
+  drivable vehicles, 100–200-infected waves. Repository street and
+  pergola frames viewed; a local clone was served during QA (title
+  menu and intro rendered, software-rendering capture stopped
+  before gameplay) → verify-build with repository frames. Fits the
+  strict open-world policy via weapons/waves like Bogotown.
+- **BOOTH 9** — Cycles-baked tollbooth inspection horror; commit
+  history carries Claude Code trailers. Shutter-breach and
+  plate-cam frames viewed — photoreal interiors.
+- **Stillfall** — time-stop FPS; commits carry "Generated with
+  Claude Code" trailers, Cycles-baked room lighting. Cover
+  (frozen explosion) and docs/stillfall (held-time sniper) frames
+  viewed — photoreal.
+- **Rain Department** — bodycam horror short; Claude-Session commit
+  trailers, Cycles light-probe grids. Cover frame viewed (author
+  states it is a frame from the game).
+
+**Screened and rejected this round (frames/builds viewed):**
+
+- **Operation Perimeter** — Claude-built 5v5 defusal; local
+  captures are flat blocky test-range geometry → visual fail.
+- **Tianjie 5** — entire game credited to Claude Code, but the
+  repository screenshot is chibi low-poly → visual fail.
+- **Ashworth Station** — og-image is voxel zombies → visual fail.
+- **Dead Signal** (bridge-mind) — Claude Opus 5.5 end-to-end,
+  MIT, built locally OK; deployed street frames are a dark flat
+  blockout city → visual fail.
+- **Nightfall** (spacr23) — Claude Opus 5.5 trailer; repository
+  monster frame is cartoon low-poly → visual fail.
+- **Astra Floor** — GPT-6 Astra/Antigravity claim in README;
+  local vinext build reached only the title menu over a flat grey
+  arena → no gameplay evidence.
+- **Corosolto** — Claude/Codex trailers; evidencias ADS board is a
+  bright sterile test range → visual fail.
+- **Warranty Void** (marginsystems) — Claude trailers and
+  Cycles-baked claims, but the viewed frames are very dark
+  comedy-horror (rubber-chicken gag weaponry) that do not carry a
+  realistic listing → out.
+
+**Deferred (unchanged rules — never judge from key art):**
+
+- **Graveyard Shift** (ethanplusai/zombies) — Claude Fable trailer,
+  local build OK, but capture stalls at effect-prep under software
+  rendering and its Playwright harness needs a browser binary
+  absent here (chromium-1254). Revisit with an executablePath
+  override before any verdict.
+- **RIFT RUSH** — still menu-only; the SwiftShader renderer dies
+  before match gameplay (checked again Round 7/8).
+- **Greytrace** — sterile-range heroes; no in-match frame yet.
+
+**Verification for round 8:** all ten bundled frames viewed;
+provenance read in READMEs and commit trailers; Málaga Z clone
+served locally (menu/intro only — labeled honestly in the entry);
+hosted builds remain unreachable from the research sandbox and are
+labeled Verify Build Link, never as played.
