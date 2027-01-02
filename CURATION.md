@@ -950,3 +950,49 @@ text and verified commit bodies; the one bundled frame viewed;
 hosted build author-documented and labeled Verify Build Link.
 The fresh pool was thinner than Round 11's — most same-day repos
 carry no provenance or no frames. Small and honest holds.
+
+## Round 13 (2027-01-02) — systematic sweep, zero survivors
+
+Fourteen searches (repos created ≥2027-01-02; FPS-browser,
+bodycam, mech and wave variants ≥2027-01-01) plus owner sweeps
+(marginsystems, darkstic, Aryanshaw — 78 repos, of which only
+Owlhoot was a game) → 108 fresh after dedupe against 1,182 seen.
+12 candidates probed (README + 15-commit trailer scan, bodies
+verified); five passed provenance and were clone-checked.
+
+**Deferred — provenance passes, frames unreachable (Git-LFS):**
+
+- IronTalon (bp-shirai/IronTalon-Public) — UE 5.9 cockpit mech
+  combat with two missions, nine "Co-Authored-By: Claude"
+  trailers. Every screenshot in Docs/Screenshots/ is a 131-byte
+  LFS pointer. Three fetch routes tried and dead: the contents
+  API returns the pointer, media.githubusercontent.com is
+  blocked (000), the LFS batch API answers 406/403, and the
+  git-lfs binary download redirects to a blocked host. Strongest
+  deferred candidate — revisit the moment an LFS route exists.
+  (The Toll from Round 12 is the same deferral class.)
+
+**Deferred — provenance passes, no frames in repo:** Mastiff VR
+(merged from `claude/project-thread-*` branches; the repo holds
+only texture/model assets, zero screenshots). March of the
+Machines (15 Claude Sonnet 5.6 trailers, "AI generated" in the
+description; only UE part assembly sheets exist — model sheets
+are not gameplay frames).
+
+**Rejected on visuals (provenance passed):** Mach Panic (Claude
+Opus 5.6 trailers ×9 — flat pastel low-poly island art).
+Mecha Echo (Claude co-author trailer — cover.jpg is anime
+Gundam-style key art, and key art is never gameplay).
+
+**Closed on provenance:** Room No. 13, Hadal, Slide Arena,
+Dino Bodycam Unity, Mayday, Clankdown, Celestial Commander
+("cursor" false positive). Skipped without probing: a Codex
+skill tool (not a game), pixel/top-down/empty stubs, a UE5
+marketing website, fan-IP repos.
+
+**Verification for round 13:** zero additions — the catalog
+stays at 35 entries / 54 WebPs, audit clean. Five provenance
+passes teach the same lesson as Rounds 10/12: in the fresh
+pool, frames are the scarce resource, and LFS pointers are
+not frames. The sweep itself stays systematic; the yield
+will come when same-day repos ship images outside LFS.
