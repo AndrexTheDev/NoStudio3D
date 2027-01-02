@@ -1618,5 +1618,56 @@
     ],
     "age_rating": "16+",
     "cost": "Free"
+  },
+  {
+    "id": "eob3dgodot",
+    "title": "EOB3dGodot",
+    "tagline": "Eye of the Beholder, rebuilt in real 3D: a party of four, grid steps, torches — and skeletons behind the iron door.",
+    "tagline_de": "Eye of the Beholder, in echtem 3D neu gebaut: eine Party aus vier Helden, Schrittgitter, Fackeln — und Skelette hinter der Eisentür.",
+    "dimension": "3D",
+    "genre": "First-Person Dungeon Crawler",
+    "runtime": "Desktop Build",
+    "engine": "Godot",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude Opus 5.6",
+    "license": "GPL-3.0 (code); art/models under separate licences",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://github.com/lelecanfora/EOB3dGodot/releases",
+    "repo_url": "https://github.com/lelecanfora/EOB3dGodot",
+    "controls": "WASD/arrows walk · Q/E turn · Mouse attack, take, throw, menus · Space use ahead · F pick up · I inventory · M map · R rest · F6/F9 save/load",
+    "controls_de": "WASD/Pfeile laufen · Q/E drehen · Maus angreifen, nehmen, werfen, Menüs · Space benutzen · F aufheben · I Inventar · M Karte · R rasten · F6/F9 speichern/laden",
+    "notes": "Free download for Windows, Linux and macOS (code GPL-3.0; pictures, models and sounds carry their own licences, some made with generative AI — see the repo's LICENSES.md). An open-source reimplementation inspired by Eye of the Beholder (1991), made anew in real 3D with Godot: grid steps and 90-degree turns, real-time fights, a party of four (two in front, two behind), levers, pits and traps, SRD 5.2.1 rules with 38 spells and abilities. Provenance verified in the commit history ('Co-Authored-By: Claude Opus 5.6' on the teaser commit). Honest scope note: the repository ships no original game files — levels 1-3 are built from your own GOG copy of the original if you own it, and a small built-in level of its own is included. The release builds are author-documented and not live-tested from the research sandbox, so the link is marked verify-build. Screenshots: the repository's own frames — skeletons stepping through the iron door (gameplay) and a torchlit corridor still (scene, first frame of the animated teaser).",
+    "notes_de": "Kostenloser Download für Windows, Linux und macOS (Code GPL-3.0; Bilder, Modelle und Sounds haben eigene Lizenzen, teils mit generativer KI hergestellt — siehe LICENSES.md des Repos). Eine Open-Source-Neuimplementierung inspiriert von Eye of the Beholder (1991), in echtem 3D mit Godot gebaut: Schrittgitter und 90-Grad-Drehungen, Echtzeitkämpfe, eine Party aus vier Helden (zwei vorne, zwei hinten), Hebel, Fallgruben und Fallen, SRD-5.2.1-Regeln mit 38 Zaubern und Fähigkeiten. Provenienz im Commitverlauf verifiziert („Co-Authored-By: Claude Opus 5.6“ im Teaser-Commit). Ehrlicher Hinweis zum Umfang: Das Repo enthält keine Originaldateien — die Level 1–3 entstehen aus deiner eigenen GOG-Kopie des Originals, falls vorhanden, und ein kleines eigenes eingebautes Level ist enthalten. Die Release-Builds sind vom Autor dokumentiert und aus der Research-Sandbox nicht live getestet — daher Verify-Build-Link. Screenshots: eigene Frames des Repos — Skelette durch die Eisentür (Gameplay) und ein fackelerleuchteter Korridor (Szene, erster Frame des animierten Teasers).",
+    "tags": [
+      "dungeon-crawler",
+      "first-person",
+      "party-rpg",
+      "godot",
+      "claude",
+      "skeletons",
+      "desktop",
+      "eye-of-the-beholder"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/eob3dgodot/1.webp",
+        "caption": "Skeletons step through the iron door while the party shields light up",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/lelecanfora/EOB3dGodot/blob/main/media/lever.webp",
+        "credit": "lelecanfora / EOB3dGodot (GPL-3.0 code); repository media/lever.webp"
+      },
+      {
+        "src": "assets/screenshots/eob3dgodot/2.webp",
+        "caption": "A torchlit corridor of wet red stone",
+        "source": "repository",
+        "kind": "scene",
+        "source_url": "https://github.com/lelecanfora/EOB3dGodot/blob/main/media/teaser.webp",
+        "credit": "lelecanfora / EOB3dGodot (GPL-3.0 code); repository media/teaser.webp (first frame)"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
   }
 ]

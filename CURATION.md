@@ -996,3 +996,68 @@ passes teach the same lesson as Rounds 10/12: in the fresh
 pool, frames are the scarce resource, and LFS pointers are
 not frames. The sweep itself stays systematic; the yield
 will come when same-day repos ship images outside LFS.
+
+
+## Round 14 (2027-01-02) — toward 50: 454 fresh, 78 probed, one survivor
+
+The user raised the target: continue systematic rounds until the catalog
+holds at least 50 games. Round 14 ran 32 searches (repos created
+≥2027-01-01; best-match variants for horror/shooter) plus owner sweeps
+(marginsystems, darkstic, web3-ai-game, santosharron, FerraroGage,
+tdevanshu1-cell) → 1,122 raw items → **454 fresh** after dedupe against
+1,290 seen. 78 candidates were probed (README + 15-commit trailer scan,
+bodies verified) across three waves; every provenance pass was
+clone-checked and every bundled frame viewed.
+
+**Added (1): EOB3dGodot** (lelecanfora/EOB3dGodot) — Godot first-person
+dungeon crawler rebuilding Eye of the Beholder (1991) in real 3D;
+"Co-Authored-By: Claude Opus 5.6" verified on the teaser commit.
+`media/lever.webp` (skeletons through the iron door, party HUD) passed
+as gameplay; `media/teaser.webp` frame 0 (torchlit red-stone corridor)
+labeled scene. Code GPL-3.0, art under separate licences (some pictures
+generated with AI per the repo's LICENSES.md). Honest scope note in the
+entry: the repo ships no original game files — levels 1–3 build from the
+player's own GOG copy, a small built-in level is included. Desktop
+build, verify-build, 16+. Catalog now **36 entries / 56 WebPs**.
+
+**Provenance passes rejected on frames/policy (Wave 1):** rum-and-ruin
+(pixel-art title card only), trinity-wars-race-the-candle (neon key art
+only), negative-hotel-vesper / scifi-shooter / SubSimGame /
+orango-the-hollow / kurtjr arena-shooter (zero bundled images),
+old-habits-boston (Godot splash only), dark-fantasy-dungeon-crawler
+(HUD spec sheet + addon assets), Onlina (Minecraft-like voxel city),
+AR-Combat-Arena (flat mobile boss-arena HUD frames), the-counting-night
+(font assets only, PS1 horror), made-with-claude/living-world (cute
+peaceful planet, no combat).
+
+**Wave 2:** Wickfall rejected — README provenance passes (Claude Code
+code, Gemini-generated source pictures cut/recoloured in-game), but the
+frames are top-down 2D sprites, not 3D. Untitled-Tank-Simulator-,
+bandshot, lanternspire-vs (pose sheets), deadframe, TUE (portraits/
+model images only), Rapaoly: no usable gameplay frames. EOB3dGodot is
+the Wave-2 survivor integrated above.
+
+**Wave 3 (30 probed):** provenance passes rejected — ArkTangent
+(README: "planned, written and programmed by Claude" + Opus 5.6
+trailers, but a 240×320 vertical bullet-hell — 2D), DungeonCrawlerClaudio
+(Claude code + Gemini illustrations, but a 2D map board), Davetheduck03/
+dungeon-crawler-ai (Claude trailer, zero images), kostyc/tank-wars-
+evolution-bench (four-model benchmark; macOS-only zips, zero bundled
+frames), Apkbuilder666/open-world-driving-game-in-ue5 (Saltline driving
+project — title collides with the catalog's Saltline FPS and its assets
+sit behind Git LFS; not a distinct honest entry here). gen-ascii-game
+closed (AI claims are keyword tags only), nearby-labs/steal-every-gem
+closed (Bloodshot media pipeline is not game-code provenance). All
+other Wave-3 candidates: no README evidence and no trailers.
+
+**Deferred (unchanged):** IronTalon and The Toll — LFS retest failed
+again (batch API 403 "Resource not accessible by integration" even with
+an authenticated token); revisit only if an LFS route or a non-LFS frame
+appears.
+
+**Verification for round 14:** provenance quoted from README text or
+verified commit bodies; every integrated frame viewed; hosted/desktop
+builds author-documented and labeled Verify Build Link; JSON refs ==
+files audit clean after integration. The pattern of Rounds 12–13
+holds: provenance is now common, honestly viewable 3D frames are the
+scarce resource. 14 more survivors needed for the 50 target.

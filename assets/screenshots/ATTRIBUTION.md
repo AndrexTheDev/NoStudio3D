@@ -348,3 +348,15 @@ Total bundled screenshots: 24 (plus logo, favicon and social image).
   - Kind: scene · Source: repository
   - Credit: marginsystems / Mech Uprising (MIT); repository public/duel/still.webp
   - Upstream: https://github.com/marginsystems/mech-uprising/blob/main/public/duel/still.webp
+
+
+## EOB3dGodot (`eob3dgodot`)
+
+- `assets/screenshots/eob3dgodot/1.webp` — Skeletons step through the iron door while the party shields light up
+  - Kind: gameplay · Source: repository
+  - Credit: lelecanfora / EOB3dGodot (GPL-3.0 code); repository media/lever.webp
+  - Upstream: https://github.com/lelecanfora/EOB3dGodot/blob/main/media/lever.webp
+- `assets/screenshots/eob3dgodot/2.webp` — A torchlit corridor of wet red stone
+  - Kind: scene · Source: repository
+  - Credit: lelecanfora / EOB3dGodot (GPL-3.0 code); repository media/teaser.webp (first frame of the animated teaser)
+  - Upstream: https://github.com/lelecanfora/EOB3dGodot/blob/main/media/teaser.webp
