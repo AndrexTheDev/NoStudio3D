@@ -106,7 +106,7 @@ repository link on the game card for project media.
   - Credit: Julián Núñez / Bogotown (MIT); capture by NoStudio3D
   - Upstream: https://github.com/juliannunezbarrero/bogotown
 
-Total bundled screenshots: 21 (plus logo, favicon and social image).
+Total bundled screenshots: 24 (plus logo, favicon and social image).
 
 ## Saltline (`saltline`)
 
@@ -153,3 +153,24 @@ Total bundled screenshots: 21 (plus logo, favicon and social image).
   - Kind: gameplay · Source: press screenshot
   - Credit: Dude Games / SwordArt; PlayerTwo store still
   - Upstream: https://playertwo.plus/game/swordart
+
+## AI Parabellum (`ai-parabellum`)
+
+- `assets/screenshots/ai-parabellum/1.webp` — Fallen City: a mech under fire on a rain-soaked night street
+  - Kind: gameplay · Source: press screenshot
+  - Credit: VINISH / AI Parabellum (developer press frame)
+  - Upstream: https://vinish.dev/ai-parabellum-mech-war-browser-based-game
+
+## BREACHCAM (`breachcam`)
+
+- `assets/screenshots/breachcam/1.webp` — Warehouse hostage rescue through a body-camera lens: a masked operator returning fire
+  - Kind: gameplay · Source: repository
+  - Credit: maxdeg0 / BREACHCAM (repository docs/hero.jpg)
+  - Upstream: https://github.com/maxdeg0/breachcam/blob/main/docs/hero.jpg
+
+## COLDFRAME (`coldframe`)
+
+- `assets/screenshots/coldframe/1.webp` — Hollow Farm: the unfinished white house under scaffolding in the ray-traced body-camera view
+  - Kind: scene · Source: repository
+  - Credit: feweir / COLDFRAME (repository docs/pictures/farm.jpg)
+  - Upstream: https://github.com/feweir/ColdFrame/blob/main/docs/pictures/farm.jpg

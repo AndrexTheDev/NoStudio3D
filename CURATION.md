@@ -555,3 +555,91 @@ pages read for provenance, price and controls; Foundplay maker
 credits checked for Dead Headway. Hosted builds (vercel.app,
 playertwo.plus) remain unreachable from the research sandbox
 and are labeled Verify Build Link with press frames.
+
+## Round 7 (2027-01-02) — fresh primary sources, no aggregators
+
+Directive: expand systematically with much more games, but stop
+searching "AI games" aggregator/list sites — content must be
+fresh and sourced directly. Sources used this round: GitHub
+repo/API search (recent FPS / bodycam / tactical / open-world
+RPG repos created from mid-2026), direct repo clones and sparse
+clones (README provenance, screenshots, commit trailers),
+PlayerTwo storefront pages, the AI Parabellum developer blog
+(vinish.dev), and the Epic AI MegaJam 2026 itch.io entries page
+(2,768 entries; only the opening chunk was name-screened — no
+jam title completed verification this round, so the jam remains
+a deferred source, not a listing source).
+
+**Added (3):**
+
+- **AI Parabellum** (third-person mech shooter, browser) —
+  developer credits Claude Code (Opus 5.5) with all game code
+  (~2 days, none edited by hand); six missions plus Survival;
+  heat/hijack mechanic; Sketchfab CC BY models + Poly Haven
+  CC0. Free, no account. Press frame via vinish.dev passes the
+  realistic bar → Verify Build Link. New *Third-Person Shooter*
+  genre filter added.
+- **BREACHCAM** (tactical bodycam FPS, browser) — built step by
+  step with MiniMax-M4 (sponsored; 18-step workflow, prompts and
+  session recordings in repo; Tripo models credited). Solo
+  hostage campaign + TDM/co-op with AI bot backfill. Repo hero
+  frame passes. Repo-only: the README online link is a temporary
+  Cloudflare quick tunnel; local run is Node 22.12+ (npm ci /
+  build / start on :3001).
+- **COLDFRAME** (bodycam FPS, desktop) — from-scratch Rust
+  ray-traced engine (Metal on Apple Silicon, CUDA on
+  Windows/Linux), three maps, seven modes; README states most
+  code was written with the help of AI; MIT + attribution.
+  Repo Hollow Farm frame is photoreal path-traced → Repo-only
+  (build yourself; no hosted build), labeled scene preview.
+
+**Screened and rejected/deferred after viewing frames or
+evidence checks:**
+
+- **Nightfall: Dead City** — local menu backdrop is flat
+  low-poly buildings/trees; no AI-build claim found in repo.
+- **Highground** — bright procedural low-poly arena (repo
+  screenshots); hobby project, no AI claim.
+- **Fatal Contact** — Claude Code + MIT, but repo firefight
+  frame is a flat pastel blockout arena → visual fail.
+- **Starward** — ComfyUI/Claude-skill model pipeline claimed,
+  but space/titan/combat frames are faceted low-poly/stylized.
+- **FIDAA** — Claude co-author trailers present, but combat
+  frame is flat-shaded low-poly desert; medina frame is a
+  camera-inside-geometry capture → visual fail.
+- **FaceOff** — Claude/Codex co-author trailers + MIT, but
+  both docs screenshots are 95% loading screens; a local
+  tutorial capture shows an unfinished white pistol on a box
+  obstacle course → visual fail (real-match frame never
+  verified).
+- **FRAG** — neon wireframe/debug arena press shots → not
+  realistic. **BLACKSITE:XERO** — AI-model credits listed, but
+  gameplay frame is a flat dark target range → visual fail.
+- **Greytrace** — Claude Opus trailers + hosted prototype,
+  but only sterile menu-backdrop range renders were viewable
+  (no gameplay frame; 780 MB repo, hosted build unreachable
+  from sandbox) → deferred, not listed on menu art.
+- **RIFT RUSH** — Codex + Three.js explicit, but the repo
+  "gameplay.jpg" is character select, and local match loading
+  crashes the SwiftShader renderer before any gameplay frame
+  (menu only, twice) → deferred pending a real gameplay frame.
+- **MERIDIAN** — textured container-terminal frame is
+  borderline-realistic, but zero AI evidence (README and 100
+  commit trailers checked) → out on provenance.
+- **BODYCAM: BLACKOUT / Hardpoint Zero / NEO:ZERO / Dragon
+  Legend / Verdant Horizon** — no verifiable AI-build evidence
+  (Verdant is also a peaceful farming RPG); NEO:ZERO is anime
+  hero-shooter styling. Out.
+- **PlayerTwo aged/styled out:** Elderwake (Everyone),
+  Contrail/Dawn Patrol (13+), XMAS GLITCH (13+), BloodRoot
+  (lo-fi PS1-style horror, no AI credit). Starfall: Broken
+  Orbit slug not traced this round → deferred.
+
+**Verification for round 7:** frames viewed for AI Parabellum,
+BREACHCAM, COLDFRAME, Nightfall (local), Highground, Fatal
+Contact, Starward (3), FIDAA (2), FaceOff (docs + local
+tutorial), FRAG, BLACKSITE:XERO, Greytrace menu heroes and
+RIFT RUSH menu; AI provenance read in primary sources
+(developer blog, README/workflow docs, commit trailers).
+Hosted builds remain unreachable from the research sandbox and
+are labeled Verify Build Link or repo-only, never as played.

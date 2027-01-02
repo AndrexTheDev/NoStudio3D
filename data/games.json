@@ -622,5 +622,124 @@
     ],
     "age_rating": "18+",
     "cost": "Free"
+  },
+  {
+    "id": "ai-parabellum",
+    "title": "AI Parabellum",
+    "tagline": "Third-person mech war against the AI: overheat enemy machines, climb into their cockpits and turn their own weapons on their makers.",
+    "dimension": "3D",
+    "genre": "Third-Person Shooter",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude Code (Opus 5.5) wrote all game code in about two days (developer edited none); mech models via Sketchfab (CC BY), skies/textures Poly Haven (CC0)",
+    "license": "Free to play in browser (no install, no account)",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://aiparabellum.com/ai-parabellum-game/",
+    "repo_url": "https://github.com/devvinish/ai-parabellum-game",
+    "controls": "WASD walk · Shift run · mouse aim (click to lock pointer) · LMB/Space arm cannons · RMB/Q shoulder rockets · R reload · hold E to hijack an overheated mech · Esc pause · F fullscreen · M mute · keyboard and mouse required",
+    "notes": "Free third-person mech shooter that runs on the page with nothing to install and no account (about 60 MB of 3D loads on Play; keyboard and mouse required). You start in a resistance-captured striker mech and fight six missions — rain-soaked Fallen City, Desert Air Base, Frozen Dam, Container Port, Server Valley and the Core — plus an endless Survival mode in Fallen City. Guns run hot on both sides: an overheated AI mech locks up for a few seconds, and holding E climbs into its cockpit to take over its armour, weapons and rocket rack. The developer credits Claude Code (Opus 5.5) with writing all of the code in about two days; the free CC BY Sketchfab mech models and Poly Haven skies/textures are credited in the repo. The hosted build was not reachable from the research sandbox; the screenshot is a developer press frame.",
+    "tags": [
+      "mech",
+      "third-person",
+      "shooter",
+      "browser",
+      "threejs",
+      "hijack",
+      "missions",
+      "survival"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/ai-parabellum/1.webp",
+        "caption": "Fallen City: a mech under fire on a rain-soaked night street",
+        "source": "press screenshot",
+        "kind": "gameplay",
+        "source_url": "https://vinish.dev/ai-parabellum-mech-war-browser-based-game",
+        "credit": "VINISH / AI Parabellum"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
+  },
+  {
+    "id": "breachcam",
+    "title": "BREACHCAM",
+    "tagline": "Bodycam tactical FPS built step by step with MiniMax-M4: a 3-level solo hostage-rescue campaign plus online TDM and co-op with AI bot backfill.",
+    "dimension": "3D",
+    "genre": "FPS/Shooter",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "MiniMax-M4 — built step by step with MiniMax-M4 in an 18-step documented workflow (sponsored by MiniMax; prompts, summaries and session recordings in the repo); props include Tripo-generated 3D models",
+    "license": "Source-available, free to run locally (no licence file in repo; assets CC0/CC BY per CREDITS.md)",
+    "status": "repo-only",
+    "added_date": "2027-01-02",
+    "play_url": "",
+    "repo_url": "https://github.com/maxdeg0/breachcam",
+    "controls": "WASD + mouse (click to lock pointer) · PLAY MISSIONS for the solo campaign · MULTIPLAYER for quick match, open rooms and ?room=CODE invite links · desktop or mobile (landscape recommended on phones)",
+    "notes": "Real-time tactical bodycam FPS in the browser: a 3-level solo campaign (locate and secure the hostage), Team Deathmatch first to 20 and co-op Hostage Rescue multiplayer with quick match, open rooms and one-tap invite links; AI operator bots backfill empty slots and yield to humans, with spatial audio and a bodycam HUD (REC timestamp, ammo, objective). The README's online link is a temporary Cloudflare quick tunnel that may expire, so this entry is repo-only: run it locally with Node 22.12+ (npm ci, npm run build, npm start, then http://localhost:3001; the SQLite database is created automatically). Built step by step with MiniMax-M4 (sponsored; the repo keeps the workflow prompts, summaries and terminal recordings), with CC0 Poly Haven assets, CC BY FPS arms/weapons and Tripo-generated models credited in CREDITS.md. The screenshot is the repo hero frame.",
+    "tags": [
+      "bodycam",
+      "tactical",
+      "fps",
+      "multiplayer",
+      "hostage",
+      "bots",
+      "browser",
+      "threejs"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/breachcam/1.webp",
+        "caption": "Warehouse hostage rescue through a body-camera lens: a masked operator returning fire",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/maxdeg0/breachcam/blob/main/docs/hero.jpg",
+        "credit": "maxdeg0 / BREACHCAM"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
+  },
+  {
+    "id": "coldframe",
+    "title": "COLDFRAME",
+    "tagline": "From-scratch Rust ray-traced bodycam FPS on a custom engine (Metal/CUDA): three photoreal maps, seven modes, rooms for up to ten with bots.",
+    "dimension": "3D",
+    "genre": "FPS/Shooter",
+    "runtime": "Desktop Build",
+    "engine": "Other 3D",
+    "hardware": "Heavy / GPU",
+    "ai_model": "Most code written with the help of AI (per README); custom ray-tracing engine and game by feweir",
+    "license": "MIT plus attribution — free to use/change/publish with visible credit to feweir",
+    "status": "repo-only",
+    "added_date": "2027-01-02",
+    "play_url": "",
+    "repo_url": "https://github.com/feweir/ColdFrame",
+    "controls": "Mouse look · LMB fire · RMB aim · WASD walk · Shift run · C/Ctrl crouch/slide · Z prone · Space jump/climb · Q/E lean · 1-4 weapons, 5/6 drones, 7-0 grenades/knife · R reload/unjamm · N tablet · K buy kit · G voice · Esc menu — every key remappable, controllers supported. macOS: cargo run --release or build_app.sh; Windows/Linux: CUDA build (NVIDIA GTX 10+)",
+    "notes": "Independent bodycam FPS written from scratch in Rust with no game engine: real-time ray tracing on Apple Silicon (Metal) and Windows/Linux (CUDA), presented through a wide-angle body-camera lens. Three maps — Hollow Farm (a white house somebody stopped rebuilding), the Slipway (a boat hull in a plywood hall, day and night) and Clayworks (trenches around a ruined brickworks in fog) — and seven modes (Elimination, Team Match, Free for All, Hold the Point, Gun Ladder, Device and wave-based Outbreak), up to ten players per room with computer players filling empty places, plus a shooting range. Listed repo-only: there is no hosted instant-play build, so you build and run it yourself (cargo run --release; same-build LAN rooms, internet play via the repo's online-server doc). Most of the code was written with the help of AI, per the README; assets are CC0/CC BY/OFL with a manifest. The screenshot is the repo's Hollow Farm scene frame.",
+    "tags": [
+      "bodycam",
+      "raytracing",
+      "rust",
+      "tactical",
+      "multiplayer",
+      "desktop",
+      "gpu"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/coldframe/1.webp",
+        "caption": "Hollow Farm: the unfinished white house under scaffolding in the ray-traced body-camera view",
+        "source": "repository",
+        "kind": "scene",
+        "source_url": "https://github.com/feweir/ColdFrame/blob/main/docs/pictures/farm.jpg",
+        "credit": "feweir / COLDFRAME"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
   }
 ]
