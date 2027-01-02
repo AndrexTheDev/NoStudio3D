@@ -1669,5 +1669,158 @@
     ],
     "age_rating": "16+",
     "cost": "Free"
+  },
+  {
+    "id": "blood-dungeon-3d",
+    "title": "Blood Dungeon 3D",
+    "tagline": "A ray-traced first-person dungeon shooter where every level, monster and sound is made by code — find the rune, reach the portal, then face the Blood Lord.",
+    "tagline_de": "Ein ray-traced Ego-Dungeon-Shooter, bei dem Level, Monster und Sound komplett aus Code entstehen — finde die Rune, erreiche das Portal und stelle dich dann dem Blood Lord.",
+    "dimension": "3D",
+    "genre": "First-Person Dungeon Shooter",
+    "runtime": "Desktop Build",
+    "engine": "Other 3D",
+    "hardware": "Heavy / GPU",
+    "ai_model": "Claude Opus 5.6",
+    "license": "MIT",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://github.com/omd01/blood-dungeon-3d/releases/latest",
+    "repo_url": "https://github.com/omd01/blood-dungeon-3d",
+    "controls": "WASD move · Mouse look · LMB/Space fire · RMB aim · R reload · V gun strike · F flashlight · Shift/Ctrl run/crouch · 1–3/wheel weapons",
+    "controls_de": "WASD laufen · Maus umsehen · LMB/Space feuern · RMB zielen · R nachladen · V Gewehrschlag · F Taschenlampe · Shift/Strg laufen/duckend · 1–3/Mausrad Waffen",
+    "notes": "Free Windows download (MIT). A first-person dungeon shooter written in Blood for Windows: the GPU traces every pixel through solid 3D shapes with soft shadows and wet reflections, and every level, surface, monster and sound is made by code — no asset files, no libraries. Levels 1–4: find the rune, reach the portal; level 5: kill the Blood Lord. Headshots deal double damage, crouching lets you get closer before monsters notice, and explosive barrels chain. Provenance: the README states it was made 'using Claude Opus 5.6, an AI model by Anthropic, to write the code', and commit trailers verify 'Co-Authored-By: Claude Opus 5.6'. The release build needs 64-bit Windows with OpenGL 4.3 and is author-documented (tried on a Windows 11 RTX 3050), not live-tested from the research sandbox, so the link is marked verify-build. Screenshots: the repository's own pictures (ghouls attacking; two armoured brutes), labeled gameplay.",
+    "notes_de": "Kostenloser Windows-Download (MIT). Ein Ego-Dungeon-Shooter in Blood für Windows: Die GPU traced jeden Pixel durch solide 3D-Formen mit weichen Schatten und nassen Reflexionen, und jedes Level, jede Oberfläche, jedes Monster und jeder Sound entsteht aus Code — keine Asset-Dateien, keine Libraries. Level 1–4: Rune finden, Portal erreichen; Level 5: den Blood Lord töten. Kopfschüsse machen mehr als doppelten Schaden, Ducken bringt dich näher an Monster heran, bevor sie dich bemerken, und Explosionsfässer ketten. Provenienz: Die README sagt, das Spiel wurde „using Claude Opus 5.6, an AI model by Anthropic, to write the code“ gemacht, und Commit-Trailer verifizieren „Co-Authored-By: Claude Opus 5.6“. Der Release-Build braucht 64-Bit-Windows mit OpenGL 4.3, ist vom Autor dokumentiert (Windows 11, RTX 3050 getestet) und aus der Sandbox nicht live getestet — daher Verify-Build-Link. Screenshots: die eigenen Bilder des Repos (Ghule greifen an; zwei gepanzerte Brutes), als Gameplay gekennzeichnet.",
+    "tags": [
+      "dungeon-crawler",
+      "first-person",
+      "shooter",
+      "demons",
+      "ray-traced",
+      "claude",
+      "desktop",
+      "windows"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/blood-dungeon-3d/1.webp",
+        "caption": "Two ghouls attack in a torchlit dungeon corridor",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/omd01/blood-dungeon-3d/blob/main/pictures/ghouls.jpg",
+        "credit": "Om Dahale / Blood Dungeon 3D (MIT); repository pictures/ghouls.jpg"
+      },
+      {
+        "src": "assets/screenshots/blood-dungeon-3d/2.webp",
+        "caption": "Two armoured brutes with glowing eyes close in",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/omd01/blood-dungeon-3d/blob/main/pictures/brutes.jpg",
+        "credit": "Om Dahale / Blood Dungeon 3D (MIT); repository pictures/brutes.jpg"
+      }
+    ],
+    "age_rating": "18+",
+    "cost": "Free"
+  },
+  {
+    "id": "dernier-arret",
+    "title": "Dernier Arrêt",
+    "tagline": "A bodycam zombie shooter in an abandoned Paris métro station: hold the platforms, chain the combo, and keep pushing down Ligne 0.",
+    "tagline_de": "Ein Bodycam-Zombie-Shooter in einem verlassenen Pariser Métro-Bahnhof: Halte die Bahnsteige, halte die Combo am Leben und dringe immer weiter auf der Ligne 0 vor.",
+    "dimension": "3D",
+    "genre": "FPS/Shooter",
+    "runtime": "Browser Instant",
+    "engine": "Custom WebGL/WebGPU",
+    "hardware": "Heavy / GPU",
+    "ai_model": "Claude Opus 5.6 (Claude Code)",
+    "license": "MIT (code); assets under separate open licences",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://nearbycoder.github.io/dernier-arret/play.html",
+    "repo_url": "https://github.com/nearbycoder/dernier-arret",
+    "controls": "WASD (ZQSD) move · Shift sprint · LMB/RMB fire/aim · R reload/check · V/middle mouse melee · G grenade · F torch · Space jump/climb · C/Ctrl crouch · 1–4/wheel weapons · gamepad supported",
+    "controls_de": "WASD (ZQSD) laufen · Shift sprinten · LMB/RMB feuern/zielen · R nachladen/prüfen · V/Mittellklick Nahkampf · G Granate · F Taschenlampe · Space springen/klettern · C/Strg ducken · 1–4/Mausrad Waffen · Gamepad unterstützt",
+    "notes": "Free to play in the browser (code MIT; models, textures, sounds and fonts under their own open licences). A first-person zombie shooter set in Croix-Noire, an abandoned station on the invented Paris métro Ligne 0: hold the platforms, keep the combo alive (up to ×25), and get further down the line each run — every wave is a stop, every fifth an interchange where something bigger gets off. It runs on its own WebGPU engine written for this game (Blood compiled to WebAssembly, with a TypeScript twin version), needs desktop Chrome/Edge with WebGPU and roughly 2 GB free VRAM, and the first visit downloads about 510 MB. Provenance: the README states 'Made with Claude Code' and commit trailers verify Claude Opus 5.6 co-authorship. The hosted build is author-documented and not live-tested from the research sandbox (large download, WebGPU desktop requirement), so the link is marked verify-build. Screenshots: the repository's own frames — a triple kill at the Fontaine-Rouge platform, and the horde closing in through a red-lit service tunnel.",
+    "notes_de": "Kostenlos im Browser spielbar (Code MIT; Modelle, Texturen, Sounds und Fonts unter eigenen offenen Lizenzen). Ein Ego-Zombie-Shooter in Croix-Noire, einem verlassenen Bahnhof der erfundenen Pariser Métro-Ligne 0: Bahnsteige halten, die Combo am Leben halten (bis ×25) und bei jedem Lauf weiter die Linie hinabkommen — jede Welle ist ein Halt, jede fünfte ein Umsteigebahnhof, an dem etwas Größeres aussteigt. Das Spiel läuft auf einer eigenen, dafür geschriebenen WebGPU-Engine (Blood zu WebAssembly kompiliert, mit einer TypeScript-Zwillingsversion), braucht Desktop-Chrome/Edge mit WebGPU und rund 2 GB freies VRAM; der erste Besuch lädt etwa 510 MB. Provenienz: Die README sagt „Made with Claude Code“, Commit-Trailer verifizieren Claude Opus 5.6 als Co-Autor. Der gehostete Build ist vom Autor dokumentiert und aus der Sandbox nicht live getestet (großer Download, WebGPU-Desktop-Pflicht) — daher Verify-Build-Link. Screenshots: eigene Frames des Repos — ein Triple Kill am Bahnsteig Fontaine-Rouge und die Horde in einem rot beleuchteten Servicetunnel.",
+    "tags": [
+      "zombie",
+      "fps",
+      "bodycam",
+      "metro",
+      "webgpu",
+      "claude",
+      "browser",
+      "waves"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/dernier-arret/1.webp",
+        "caption": "Triple kill at Fontaine-Rouge station as the platform burns",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/nearbycoder/dernier-arret/blob/main/docs/media/shot1.jpg",
+        "credit": "nearbycoder / Dernier Arrêt (MIT code); repository docs/media/shot1.jpg"
+      },
+      {
+        "src": "assets/screenshots/dernier-arret/2.webp",
+        "caption": "The horde closes in through a red-lit service tunnel",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/nearbycoder/dernier-arret/blob/main/docs/media/shot2.jpg",
+        "credit": "nearbycoder / Dernier Arrêt (MIT code); repository docs/media/shot2.jpg"
+      }
+    ],
+    "age_rating": "18+",
+    "cost": "Free"
+  },
+  {
+    "id": "kilometer-9",
+    "title": "Kilometer 9",
+    "tagline": "Rain, fog and a bunker with something in a green tank: a 13-step survival-horror story with two endings, playable straight from a link.",
+    "tagline_de": "Regen, Nebel und ein Bunker mit etwas in einem grünen Tank: eine Survival-Horror-Geschichte in 13 Schritten mit zwei Enden, direkt per Link spielbar.",
+    "dimension": "3D",
+    "genre": "Horror/Survival",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude Opus 5.6",
+    "license": "MIT (code); models/sounds under separate terms",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://claude.ai/artifact/56neVsp854cyqm3eBRKUxm",
+    "repo_url": "https://github.com/0xInsiderhq/kilometer-9",
+    "controls": "WASD walk · Shift run · Space jump · Mouse look · Click use/throw bolt · 1–4/F bolts, pistol, detector, medkit, flashlight · R reload · E talk/take · touch supported",
+    "controls_de": "WASD laufen · Shift rennen · Space springen · Maus umsehen · Klick benutzen/Bolzen werfen · 1–4/F Bolzen, Pistole, Detektor, Medkit, Taschenlampe · R nachladen · E reden/nehmen · Touch unterstützt",
+    "notes": "Free to play in the browser (code MIT; models and sounds under their own terms). A first-person survival-horror story in 13 steps with two endings: rain, fog, a bunker and something in a green tank. Invisible traps in the air must be found by throwing bolts; the flashlight wakes monsters up; a pistol, detector and medkit keep you alive, and people you meet are talked to in face close-ups. Built with Claude Opus 5.6 and three.js per the README. The playable build is the author's Claude artifact, documented in the repository and not live-tested from the research sandbox (claude.ai is unreachable from here), so the link is marked verify-build. Screenshots: the repository's own frames — the rainy road approach (first frame of the animated preview) and the creature in the vault tank.",
+    "notes_de": "Kostenlos im Browser spielbar (Code MIT; Modelle und Sounds unter eigenen Bedingungen). Eine Ego-Survival-Horror-Geschichte in 13 Schritten mit zwei Enden: Regen, Nebel, ein Bunker und etwas in einem grünen Tank. Unsichtbare Fallen in der Luft musst du mit Bolzen finden; die Taschenlampe weckt Monster auf; Pistole, Detektor und Medkit halten dich am Leben, und Gespräche laufen in Gesichtsnahaufnahmen. Gebaut mit Claude Opus 5.6 und three.js laut README. Der spielbare Build ist das Claude-Artefakt des Autors, im Repo dokumentiert und aus der Sandbox nicht live getestet (claude.ai ist von hier nicht erreichbar) — daher Verify-Build-Link. Screenshots: eigene Frames des Repos — die regnerische Zufahrtsstraße (erster Frame der animierten Vorschau) und die Kreatur im Tresor-Tank.",
+    "tags": [
+      "horror",
+      "survival",
+      "first-person",
+      "threejs",
+      "claude",
+      "browser",
+      "bunker",
+      "rain"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/kilometer-9/1.webp",
+        "caption": "The rainy road to the bunker, bolt in hand",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/0xInsiderhq/kilometer-9/blob/main/media/preview.webp",
+        "credit": "0xInsiderhq / Kilometer 9 (MIT code); repository media/preview.webp (first frame)"
+      },
+      {
+        "src": "assets/screenshots/kilometer-9/2.webp",
+        "caption": "The thing in the green tank presses against the glass",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/0xInsiderhq/kilometer-9/blob/main/media/03_tank.jpg",
+        "credit": "0xInsiderhq / Kilometer 9 (MIT code); repository media/03_tank.jpg"
+      }
+    ],
+    "age_rating": "18+",
+    "cost": "Free"
   }
 ]

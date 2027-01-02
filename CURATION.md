@@ -1061,3 +1061,66 @@ builds author-documented and labeled Verify Build Link; JSON refs ==
 files audit clean after integration. The pattern of Rounds 12–13
 holds: provenance is now common, honestly viewable 3D frames are the
 scarce resource. 14 more survivors needed for the 50 target.
+
+
+## Round 15 (2027-01-02) — widening the window: December pool pays off
+
+Round 14's lesson (frames are scarce in the same-day pool) prompted a
+wider net: 22 searches sorted by creation date, several reaching back
+to mid-December 2026 (dungeon crawler, bodycam, mech combat, extraction,
+heist, fps horror, zombie survival, western), plus best-match variants
+and owner sweeps (lelecanfora, DabeerAzeez, BlueFluxo, whp199,
+marginsystems, darkstic, kostyc, santosharron) → 965 raw unique →
+**614 fresh** after dedupe against 1,862 seen. 32 candidates probed in
+Wave 1 (README + 15-commit trailers, bodies verified); 11 passed
+provenance, every frame viewed.
+
+**Added (3):**
+
+- **Blood Dungeon 3D** (omd01/blood-dungeon-3d, MIT) — Blood-engine
+  first-person dungeon shooter for Windows; every level/monster/sound
+  made by code, GPU ray-traced. README: "using Claude Opus 5.6 … to
+  write the code"; trailers verify. `pictures/ghouls.jpg` and
+  `pictures/brutes.jpg` viewed and passed as gameplay. Desktop build,
+  verify-build, 18+.
+- **Dernier Arrêt** (nearbycoder/dernier-arret, MIT code) — bodycam
+  zombie FPS on an invented Paris métro line, own WebGPU engine (Blood/
+  WASM + TypeScript twin). README "Made with Claude Code"; Claude Opus
+  5.6 trailers verified. `docs/media/shot1.jpg` and `shot2.jpg` viewed
+  and passed as gameplay. Browser, verify-build, 18+.
+- **Kilometer 9** (0xInsiderhq/kilometer-9, MIT code) — three.js
+  survival-horror story (13 steps, two endings), Claude artifact build.
+  README: "Built with Claude Opus 5.6 and three.js." `media/preview.webp`
+  frame 0 and `media/03_tank.jpg` viewed and passed as gameplay.
+  Browser, verify-build, 18+.
+
+Catalog now **39 entries / 62 WebPs**. 11 more survivors needed for 50.
+
+**Provenance passes rejected on frames/style:** Skyfall Frontier
+(cel/outlined orange shading), Neon Rush racing (flat neon vector
+city), Low Sun (pixelated/painterly rendering), Marea (four-panel
+photo-mode collage; also a no-combat open-world driving game),
+Bot Arena FPS (flat pastel block arena in spectator overview),
+Dead City (flat low-poly Quaternius models + title card frame),
+Breakwater Nine (only a cinematic social share image — key-art class),
+The Ash Bell (occult western with verified Claude trailers, but bundled
+images are AI-looking cutscene stills and a titled trailer poster with
+play button; the trailer itself could yield honest frames — deferred
+pending frame extraction, strongest Wave-1 deferral).
+
+**Closed on provenance:** Estação 9 (Claude Code named only as an option
+for whoever implements it), DeadFrequency (Gemini is a runtime horde-
+director API, not code provenance — the runtime-AI precedent), Last
+Train ("generated" = its own inline-build script), and the zero-evidence
+batch (thesurviveblackout, tusk-heist, deadshift, sarmasik, Passo77,
+hollow-pines, forest-zombie-survival-coop, dead-zone-zombie-fps,
+last-firing, makefun-dungeon-crawler, ZombieOutbreak-game,
+zombie-frontier-3d, mech-combat, survivalHorror-livedemo, museum-heist,
+neu-world-war-z, titan-mech-vr, titan-breakers-faultline).
+
+**Verification for round 15:** provenance quoted from README text or
+verified commit bodies; every integrated frame viewed; builds
+author-documented and labeled Verify Build Link; audit refs == files
+clean. The December window yielded 3 survivors from 32 probes — the
+same-day pool is exhausted at this keyword set; upcoming rounds keep
+widening (older windows, new terms) until 50.

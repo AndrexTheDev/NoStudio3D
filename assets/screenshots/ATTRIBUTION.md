@@ -360,3 +360,37 @@ Total bundled screenshots: 24 (plus logo, favicon and social image).
   - Kind: scene · Source: repository
   - Credit: lelecanfora / EOB3dGodot (GPL-3.0 code); repository media/teaser.webp (first frame of the animated teaser)
   - Upstream: https://github.com/lelecanfora/EOB3dGodot/blob/main/media/teaser.webp
+
+
+## Blood Dungeon 3D (`blood-dungeon-3d`)
+
+- `assets/screenshots/blood-dungeon-3d/1.webp` — Two ghouls attack in a torchlit dungeon corridor
+  - Kind: gameplay · Source: repository
+  - Credit: Om Dahale / Blood Dungeon 3D (MIT); repository pictures/ghouls.jpg
+  - Upstream: https://github.com/omd01/blood-dungeon-3d/blob/main/pictures/ghouls.jpg
+- `assets/screenshots/blood-dungeon-3d/2.webp` — Two armoured brutes with glowing eyes close in
+  - Kind: gameplay · Source: repository
+  - Credit: Om Dahale / Blood Dungeon 3D (MIT); repository pictures/brutes.jpg
+  - Upstream: https://github.com/omd01/blood-dungeon-3d/blob/main/pictures/brutes.jpg
+
+## Dernier Arrêt (`dernier-arret`)
+
+- `assets/screenshots/dernier-arret/1.webp` — Triple kill at Fontaine-Rouge station as the platform burns
+  - Kind: gameplay · Source: repository
+  - Credit: nearbycoder / Dernier Arrêt (MIT code); repository docs/media/shot1.jpg
+  - Upstream: https://github.com/nearbycoder/dernier-arret/blob/main/docs/media/shot1.jpg
+- `assets/screenshots/dernier-arret/2.webp` — The horde closes in through a red-lit service tunnel
+  - Kind: gameplay · Source: repository
+  - Credit: nearbycoder / Dernier Arrêt (MIT code); repository docs/media/shot2.jpg
+  - Upstream: https://github.com/nearbycoder/dernier-arret/blob/main/docs/media/shot2.jpg
+
+## Kilometer 9 (`kilometer-9`)
+
+- `assets/screenshots/kilometer-9/1.webp` — The rainy road to the bunker, bolt in hand
+  - Kind: gameplay · Source: repository
+  - Credit: 0xInsiderhq / Kilometer 9 (MIT code); repository media/preview.webp (first frame)
+  - Upstream: https://github.com/0xInsiderhq/kilometer-9/blob/main/media/preview.webp
+- `assets/screenshots/kilometer-9/2.webp` — The thing in the green tank presses against the glass
+  - Kind: gameplay · Source: repository
+  - Credit: 0xInsiderhq / Kilometer 9 (MIT code); repository media/03_tank.jpg
+  - Upstream: https://github.com/0xInsiderhq/kilometer-9/blob/main/media/03_tank.jpg
