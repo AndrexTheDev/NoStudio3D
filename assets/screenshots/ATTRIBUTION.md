@@ -417,3 +417,60 @@ Total bundled screenshots: 24 (plus logo, favicon and social image).
   - Kind: scene · Source: repository
   - Credit: Blanc1230 / Dead Angle; repository docs/screenshots/residence.jpg
   - Upstream: https://github.com/Blanc1230/dead-angle/blob/main/docs/screenshots/residence.jpg
+
+## Last Light District (`last-light-district`)
+
+Provenance: commit-history trailers “Co-Authored-By: Claude Opus 5.5”; models generated with Meshy, rigged on the Quaternius Universal Animation Library skeleton (third-party CC BY/CC0 terms kept by their authors).
+
+- `assets/screenshots/last-light-district/1.webp` — Third person: the Fighter scores a headshot on a zombie under a street light
+  - Kind: gameplay · Source: repository
+  - Credit: albertshkhyan / Last Light District; repository docs/media/gameplay.jpg
+  - Upstream: https://github.com/albertshkhyan/last-light-district/blob/main/docs/media/gameplay.jpg
+- `assets/screenshots/last-light-district/2.webp` — First person with the combat shotgun on the empty street
+  - Kind: gameplay · Source: repository
+  - Credit: albertshkhyan / Last Light District; repository docs/media/first-person.jpg
+  - Upstream: https://github.com/albertshkhyan/last-light-district/blob/main/docs/media/first-person.jpg
+
+## Operation Blackout (`operation-blackout`)
+
+Provenance: commit-history trailers “Co-Authored-By: Claude Opus 5.6”; carbine artwork generated with the built-in ImageGen tool (README). Scanned materials CC0 Poly Haven; vehicle CC BY Eric Chadwick/Darmstadt Graphics Group.
+
+- `assets/screenshots/operation-blackout/1.webp` — Bodycam corridor: an inspection drone hovers ahead of the carbine
+  - Kind: gameplay · Source: repository
+  - Credit: nearbycoder / Operation Blackout; repository public/press/hero.webp
+  - Upstream: https://github.com/nearbycoder/bodycam/blob/main/public/press/hero.webp
+- `assets/screenshots/operation-blackout/2.webp` — An inspection drone in the debris-strewn hallway
+  - Kind: scene · Source: repository
+  - Credit: nearbycoder / Operation Blackout; repository public/press/drone.webp
+  - Upstream: https://github.com/nearbycoder/bodycam/blob/main/public/press/drone.webp
+
+## One More Shift (`one-more-shift`)
+
+Provenance: README states “This is an AI-made prototype for playtesting. Earlier builds credited Astra 6.3”; current commit history verifies Claude Opus 5.6 co-authorship.
+
+- `assets/screenshots/one-more-shift/1.webp` — Firefight in the hall: rifle up between the vans, chain counter running
+  - Kind: gameplay · Source: repository
+  - Credit: weewooo / One More Shift; repository images/firefight.jpg
+  - Upstream: https://github.com/weewooo/one-more-shift/blob/main/images/firefight.jpg
+
+## Galactic Overrun (`galactic-overrun`)
+
+Provenance: README states the code was written with Claude Code in Godot Engine 4; commit-history trailers verify Claude Opus 5.6 co-authorship. All rights reserved (may play; Godot licence texts in repo).
+
+- `assets/screenshots/galactic-overrun/1.webp` — A Frontliner advances on the outer post under a burning sky
+  - Kind: gameplay · Source: repository
+  - Credit: samautogear-commits / Galactic Overrun; repository forge.jpg
+  - Upstream: https://github.com/samautogear-commits/space-wars-web/blob/main/forge.jpg
+
+## WHITEOUT (`whiteout`)
+
+Provenance: README states “developed with Claude Code (Opus 5.6)”; clean source snapshot of the Claude-built project, no license assigned.
+
+- `assets/screenshots/whiteout/1.webp` — The laboratory at 17:00, objectives and survival meters on the HUD (French)
+  - Kind: gameplay · Source: repository
+  - Credit: AuguX32 / WHITEOUT; repository docs/images/lab.jpg
+  - Upstream: https://github.com/AuguX32/WHITEOUT-Playtest/blob/main/docs/images/lab.jpg
+- `assets/screenshots/whiteout/2.webp` — The frost-covered machine room at −8 °C
+  - Kind: gameplay · Source: repository
+  - Credit: AuguX32 / WHITEOUT; repository docs/images/gen.jpg
+  - Upstream: https://github.com/AuguX32/WHITEOUT-Playtest/blob/main/docs/images/gen.jpg

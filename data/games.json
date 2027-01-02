@@ -1924,5 +1924,242 @@
     ],
     "age_rating": "16+",
     "cost": "Free"
+  },
+  {
+    "id": "last-light-district",
+    "title": "Last Light District",
+    "tagline": "The power is gone and the flashlight is all that's left: hold a rainy city district until dawn against waves of zombies.",
+    "tagline_de": "Der Strom ist weg und die Taschenlampe ist alles, was bleibt: Halte einen verregneten Stadtbezirk bis zum Morgengrauen gegen Zombie-Wellen.",
+    "dimension": "3D",
+    "genre": "Zombie Survival Shooter",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude Opus 5.5",
+    "license": "Free to play in the browser; no license stated",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://last-light-district.albertshkhyan.me/",
+    "repo_url": "https://github.com/albertshkhyan/last-light-district",
+    "controls": "WASD move · Mouse look · LMB shoot · Hold RMB aim · R reload · 1/2/3 or wheel switch weapon · Shift sprint · Space jump · F flashlight · V first/third person · Esc pause · touch controls on phones",
+    "controls_de": "WASD laufen · Maus umsehen · LMB schießen · RMB halten zielen · R nachladen · 1/2/3 oder Mausrad Waffe wechseln · Shift sprinten · Space springen · F Taschenlampe · V Ego-/Drittperson · Esc Pause · Touch-Steuerung auf Handys",
+    "notes": "Free to play in the browser, no download or install (models generated with Meshy and rigged on the Quaternius Universal Animation Library skeleton; third-party assets keep their own CC BY/CC0 terms). Pick one of four survivors (Engineer, Defender, Fighter, Scout) with different stats and passives, then hold a dark, rainy city block until dawn: headshots and leg/arm shots cripple zombies individually, weapons unlock by wave (9 mm sidearm, combat shotgun, assault rifle), and V switches between third and first person at any time. Provenance verified in the commit history ('Co-Authored-By: Claude Opus 5.5'). The hosted build is author-documented and not live-tested from the research sandbox, so the link is marked verify-build. Screenshots: the repository's own frames — a third-person headshot under a street light and first-person shotgun on the empty street, both labeled gameplay.",
+    "notes_de": "Kostenlos im Browser spielbar, kein Download nötig (Modelle mit Meshy erzeugt und auf dem Quaternius-Universal-Animation-Library-Skelett geriggt; Dritt-Assets behalten ihre CC-BY-/CC0-Bedingungen). Wähle einen von vier Überlebenden (Engineer, Defender, Fighter, Scout) mit eigenen Stats und Passiven und halte einen dunklen, verregneten Stadtblock bis zum Morgengrauen: Kopf-, Bein- und Armschüsse verletzen Zombies einzeln, Waffen schalten wellenweise frei (9-mm-Pistole, Kampfschrotflinte, Sturmgewehr), und V wechselt jederzeit zwischen Dritt- und Ego-Perspektive. Provenienz im Commitverlauf verifiziert („Co-Authored-By: Claude Opus 5.5“). Der gehostete Build ist vom Autor dokumentiert und aus der Sandbox nicht live getestet — daher Verify-Build-Link. Screenshots: eigene Frames des Repos — ein Kopfschuss in Drittperson unter einer Straßenlaterne und Ego-Schrotflinte auf leerer Straße, beide als Gameplay gekennzeichnet.",
+    "tags": [
+      "zombie",
+      "survival",
+      "third-person",
+      "threejs",
+      "claude",
+      "browser",
+      "waves",
+      "flashlight"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/last-light-district/1.webp",
+        "caption": "Third person: the Fighter scores a headshot on a zombie under a street light",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/albertshkhyan/last-light-district/blob/main/docs/media/gameplay.jpg",
+        "credit": "albertshkhyan / Last Light District; repository docs/media/gameplay.jpg"
+      },
+      {
+        "src": "assets/screenshots/last-light-district/2.webp",
+        "caption": "First person with the combat shotgun on the empty street",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/albertshkhyan/last-light-district/blob/main/docs/media/first-person.jpg",
+        "credit": "albertshkhyan / Last Light District; repository docs/media/first-person.jpg"
+      }
+    ],
+    "age_rating": "18+",
+    "cost": "Free"
+  },
+  {
+    "id": "operation-blackout",
+    "title": "Operation Blackout",
+    "tagline": "A bodycam shooter in a derelict industrial annex: disable inspection drones room by room, floor by floor, scanner in hand.",
+    "tagline_de": "Ein Bodycam-Shooter in einer verfallenen Industrieanlage: Deaktiviere Inspektions-Drohnen Raum für Raum, Stockwerk für Stockwerk, Scanner in der Hand.",
+    "dimension": "3D",
+    "genre": "FPS/Shooter",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude Opus 5.6",
+    "license": "Free to play in the browser; no license stated",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://nearbycoder.github.io/bodycam/play/",
+    "repo_url": "https://github.com/nearbycoder/bodycam",
+    "controls": "WASD move · Mouse/arrows look · LMB/Space fire · RMB focus aim · R reload · 1 pistol / 2 carbine · F tactical light · Q scan route to drone · Shift sprint · Tab floor plan · Esc pause · gamepad and touch supported",
+    "controls_de": "WASD laufen · Maus/Pfeile umsehen · LMB/Space feuern · RMB Fokus-Zielen · R nachladen · 1 Pistole / 2 Karabiner · F taktisches Licht · Q Route zur Drohne scannen · Shift sprinten · Tab Grundriss · Esc Pause · Gamepad und Touch unterstützt",
+    "notes": "Free to play in the browser (no license stated; architecture and material scans are CC0 Poly Haven, one CC BY vehicle). A single-player body-camera shooter by the Dernier Arrêt author, set in a derelict four-floor industrial annex: disable the inspection drones with a service pistol and compact carbine — a drone flashes before launching an energy orb, cover blocks shots both ways, and the scanner's floor plan routes you through doorways and stairs to the next signal. Scanned concrete and bitumen with a 512–4096 px texture slider. Provenance verified in the commit history ('Co-Authored-By: Claude Opus 5.6'); the carbine foreground artwork was generated with the built-in ImageGen tool per the README. The hosted build is author-documented and not live-tested from the research sandbox, so the link is marked verify-build. Screenshots: the repository's own press frames — the bodycam corridor face-to-face with a drone (gameplay) and a drone hovering in the debris hallway (scene).",
+    "notes_de": "Kostenlos im Browser spielbar (keine Lizenz angegeben; Architektur- und Material-Scans sind CC0 von Poly Haven, ein Fahrzeug CC BY). Ein Bodycam-Shooter für Einzelspieler vom Autor von Dernier Arrêt, angesiedelt in einer verfallenen, vierstöckigen Industrieanlage: Deaktiviere die Inspektions-Drohnen mit Dienstpistole und Kompaktkarabiner — eine Drohne blinkt vor einem Energie-Orb-Angriff, Deckung blockt Schüsse in beide Richtungen, und der Grundriss des Scanners führt dich durch Türen und Treppen zum nächsten Signal. Gescannter Beton und Bitumen mit 512–4096-px-Texturregler. Provenienz im Commitverlauf verifiziert („Co-Authored-By: Claude Opus 5.6“); das Karabiner-Vordergrund-Artwork wurde laut README mit dem eingebauten ImageGen erzeugt. Der gehostete Build ist vom Autor dokumentiert und aus der Sandbox nicht live getestet — daher Verify-Build-Link. Screenshots: die eigenen Press-Frames des Repos — der Bodycam-Korridor Auge in Auge mit einer Drohne (Gameplay) und eine Drohne über dem Trümmerflur (Szene).",
+    "tags": [
+      "bodycam",
+      "fps",
+      "drones",
+      "threejs",
+      "claude",
+      "browser",
+      "industrial"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/operation-blackout/1.webp",
+        "caption": "Bodycam corridor: an inspection drone hovers ahead of the carbine",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/nearbycoder/bodycam/blob/main/public/press/hero.webp",
+        "credit": "nearbycoder / Operation Blackout; repository public/press/hero.webp"
+      },
+      {
+        "src": "assets/screenshots/operation-blackout/2.webp",
+        "caption": "An inspection drone in the debris-strewn hallway",
+        "source": "repository",
+        "kind": "scene",
+        "source_url": "https://github.com/nearbycoder/bodycam/blob/main/public/press/drone.webp",
+        "credit": "nearbycoder / Operation Blackout; repository public/press/drone.webp"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
+  },
+  {
+    "id": "one-more-shift",
+    "title": "One More Shift",
+    "tagline": "Swing onto a factory gallery, slide through the firefight, or hook an enemy in and kick him into a press — an AI-made FPS prototype for playtesting.",
+    "tagline_de": "Schwing dich auf die Fabrikgalerie, rutsche durchs Feuergefecht oder zieh einen Gegner heran und tritt ihn in eine Presse — ein KI-gemachter FPS-Prototyp zum Playtest.",
+    "dimension": "3D",
+    "genre": "FPS/Shooter",
+    "runtime": "Desktop Build",
+    "engine": "Godot",
+    "hardware": "Heavy / GPU",
+    "ai_model": "Astra 6.3 (earlier builds) / Claude Opus 5.6 (commit trailers)",
+    "license": "Free Windows download; no open-source license stated",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://github.com/weewooo/one-more-shift/releases/download/v0.5.1/OneMoreShift-Setup.exe",
+    "repo_url": "https://github.com/weewooo/one-more-shift",
+    "controls": "WASD + mouse movement shooter (full scheme taught in the in-game Training) · grapple hook: tap to pull an enemy in, hold to lift/steer, release to throw · solo offline or 1v1 online with a friend",
+    "controls_de": "WASD + Maus (Bewegungs-Shooter; volles Schema im ingame-Training) · Enterhaken: tippen zieht Gegner heran, halten hebt/steuert, loslassen wirft · solo offline oder 1v1 online mit einem Freund",
+    "notes": "Free Windows playtest installer (v0.5.1; Windows 10/11 x64 with a Vulkan-capable GPU; solo modes work offline). An AI-made FPS prototype for playtesting — the README states plainly: 'This is an AI-made prototype for playtesting. Earlier builds credited Astra 6.3. Expect bugs and changes between versions', and the current commit history verifies Claude Opus 5.6 co-authorship. Modes: Push (endless run through halls and yards with a grapple hook — pull enemies in, throw them into presses), Roaming (first open world), Zombie rounds at Calder Freight with perks and a every-tenth-round boss, Training, and 1v1 revolver duels. The installer is author-documented (with a published SHA-256) and not live-tested from the research sandbox, so the link is marked verify-build. Screenshot: the repository's own firefight frame in the parking hall, labeled gameplay.",
+    "notes_de": "Kostenloser Windows-Playtest-Installer (v0.5.1; Windows 10/11 x64 mit Vulkan-fähiger GPU; Solo-Modi offline spielbar). Ein KI-gemachter FPS-Prototyp zum Playtesten — die README sagt klar: „This is an AI-made prototype for playtesting. Earlier builds credited Astra 6.3. Expect bugs and changes between versions“, und die aktuelle Commit-Historie verifiziert Claude Opus 5.6 als Co-Autor. Modi: Push (Endloslauf durch Hallen und Höfe mit Enterhaken — Gegner heranziehen, in Pressen werfen), Roaming (erste offene Welt), Zombie-Runden an der Calder Freight mit Perks und jedem zehnten Runden-Boss, Training und 1v1-Revolverduelle. Der Installer ist vom Autor dokumentiert (mit veröffentlichtem SHA-256) und aus der Sandbox nicht live getestet — daher Verify-Build-Link. Screenshot: der eigene Feuergefecht-Frame des Repos in der Parkhalle, als Gameplay gekennzeichnet.",
+    "tags": [
+      "fps",
+      "godot",
+      "grapple",
+      "zombie",
+      "claude",
+      "desktop",
+      "prototype",
+      "playtest"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/one-more-shift/1.webp",
+        "caption": "Firefight in the hall: rifle up between the vans, chain counter running",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/weewooo/one-more-shift/blob/main/images/firefight.jpg",
+        "credit": "weewooo / One More Shift; repository images/firefight.jpg"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
+  },
+  {
+    "id": "galactic-overrun",
+    "title": "Galactic Overrun",
+    "tagline": "Free 3D battles in the browser on an alien world: hold the outer post against waves of fresh soldiers under a burning sky.",
+    "tagline_de": "Kostenlose 3D-Kämpfe im Browser auf einer fremden Welt: Halte den Außenposten gegen Wellen frischer Soldaten unter brennendem Himmel.",
+    "dimension": "3D",
+    "genre": "Third-Person Shooter",
+    "runtime": "Browser Instant",
+    "engine": "Godot",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude Opus 5.6 (Claude Code)",
+    "license": "All rights reserved (may play; Godot engine licences included)",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://samautogear-commits.github.io/get-a-game/",
+    "repo_url": "https://github.com/samautogear-commits/space-wars-web",
+    "controls": "Browser shooter with keyboard/mouse/touch (see the in-game help on the play page)",
+    "controls_de": "Browser-Shooter mit Tastatur/Maus/Touch (siehe ingame-Hilfe auf der Play-Seite)",
+    "notes": "Free to play in the browser (all rights reserved; you may play it — engine licence texts ship in the repo). The browser version of Galactic Overrun: free 3D battles on an alien battlefield, holding an outer post against waves of attackers. The README states 'the code was written with the AI tool Claude Code, in the Godot Engine 4', and the commit history verifies Claude Opus 5.6 co-authorship. The hosted build (Godot Web export behind the author's games portal) is author-documented and not live-tested from the research sandbox, so the link is marked verify-build. Screenshot: the repository's own gameplay frame — a Frontliner advancing on the outer post under a red sky, labeled gameplay.",
+    "notes_de": "Kostenlos im Browser spielbar (alle Rechte vorbehalten; Spielen erlaubt — Engine-Lizenztexte liegen im Repo). Die Browser-Version von Galactic Overrun: kostenlose 3D-Kämpfe auf einem fremden Schlachtfeld, bei denen du einen Außenposten gegen Angreifer-Wellen hältst. Die README sagt: „the code was written with the AI tool Claude Code, in the Godot Engine 4“, und die Commit-Historie verifiziert Claude Opus 5.6 als Co-Autor. Der gehostete Build (Godot-Web-Export hinter dem Spieleportal des Autors) ist vom Autor dokumentiert und aus der Sandbox nicht live getestet — daher Verify-Build-Link. Screenshot: der eigene Gameplay-Frame des Repos — ein Frontliner rückt unter rotem Himmel auf den Außenposten vor, als Gameplay gekennzeichnet.",
+    "tags": [
+      "sci-fi",
+      "third-person",
+      "shooter",
+      "godot",
+      "claude",
+      "browser",
+      "aliens"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/galactic-overrun/1.webp",
+        "caption": "A Frontliner advances on the outer post under a burning sky",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/samautogear-commits/space-wars-web/blob/main/forge.jpg",
+        "credit": "samautogear-commits / Galactic Overrun; repository forge.jpg"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
+  },
+  {
+    "id": "whiteout",
+    "title": "WHITEOUT",
+    "tagline": "Alone in an Antarctic station with the storm white-outing the world: keep the heat, power and your mind running while something walks outside.",
+    "tagline_de": "Allein in einer Antarktis-Station, während der Sturm die Welt auslöscht: Halte Wärme, Strom und Verstand am Laufen, während draußen etwas geht.",
+    "dimension": "3D",
+    "genre": "Horror/Survival",
+    "runtime": "Desktop Build",
+    "engine": "Godot",
+    "hardware": "Heavy / GPU",
+    "ai_model": "Claude Code (Opus 5.6)",
+    "license": "Free Windows playtest download; source snapshot without a license",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://github.com/AuguX32/WHITEOUT-Playtest/releases/tag/v0.1.0-playtest",
+    "repo_url": "https://github.com/AuguX32/WHITEOUT-Playtest",
+    "controls": "ZQSD/WASD move · Mouse look · E interact/struggle · Shift run · Ctrl/C crouch · A/R lean (Q/R on QWERTY) · F lamp · G flare · Tab/I inventory, J journal · Esc pause · gamepad supported",
+    "controls_de": "ZQSD/WASD laufen · Maus umsehen · E interagieren/sträuben · Shift laufen · Strg/C ducken · A/R lehnen (Q/R auf QWERTZ) · F Lampe · G Leuchtrakete · Tab/I Inventar, J Tagebuch · Esc Pause · Gamepad unterstützt",
+    "notes": "Free Windows playtest download (unsigned exe + .pck, Vulkan GPU required; text and voices in French; source snapshot of the Claude-built project provided for inspection without a license). A first-person psychological survival-horror game in an Antarctic station: six colleagues were expected, nobody is there, the storm forbids evacuation, and something walks outside. Fifteen connected zones, survival meters (body temperature, energy, food, rest, mind), a 12 kW power grid to ration, four weather regimes, radios not to be believed, and a hostile presence that fears heat and remembers your hiding places — 5 endings, 3 deaths, and autumn-length runs of 20–40 minutes. Developed with Claude Code (Opus 5.6) per the README. Author honestly flags the exe as untested on physical Windows hardware at playtest time, so the link is marked verify-build. Screenshots: the repository's own first-person frames with the French objective HUD — the laboratory and the frost-covered machine room, both labeled gameplay.",
+    "notes_de": "Kostenloser Windows-Playtest-Download (unsignierte EXE + .pck, Vulkan-GPU nötig; Text und Stimmen auf Französisch; Source-Snapshot des mit Claude gebauten Projekts zur Einsicht ohne Lizenz). Ein Ego-psychologischer Survival-Horror in einer Antarktis-Station: Sechs Kollegen wurden erwartet, niemand ist da, der Sturm verbietet Evakuierung, und draußen geht etwas. Fünfzehn verbundene Zonen, Überlebensanzeigen (Körpertemperatur, Energie, Nahrung, Ruhe, Psyche), ein 12-kW-Stromnetz zu rationieren, vier Wetterregime, Radios, denen nicht zu trauen ist, und eine feindliche Präsenz, die Hitze fürchtet und sich deine Verstecke merkt — 5 Enden, 3 Tode, Runs von 20–40 Minuten. Entwickelt mit Claude Code (Opus 5.6) laut README. Der Autor weist ehrlich darauf hin, dass die EXE zum Playtest-Zeitpunkt auf echter Windows-Hardware ungetestet war — daher Verify-Build-Link. Screenshots: die eigenen Ego-Frames des Repos mit französischem Ziel-HUD — das Labor und der eisbedeckte Maschinenraum, beide als Gameplay gekennzeichnet.",
+    "tags": [
+      "horror",
+      "survival",
+      "first-person",
+      "antarctica",
+      "godot",
+      "claude",
+      "desktop",
+      "french"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/whiteout/1.webp",
+        "caption": "The laboratory at 17:00, objectives and survival meters on the HUD (French)",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/AuguX32/WHITEOUT-Playtest/blob/main/docs/images/lab.jpg",
+        "credit": "AuguX32 / WHITEOUT; repository docs/images/lab.jpg"
+      },
+      {
+        "src": "assets/screenshots/whiteout/2.webp",
+        "caption": "The frost-covered machine room at −8 °C",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/AuguX32/WHITEOUT-Playtest/blob/main/docs/images/gen.jpg",
+        "credit": "AuguX32 / WHITEOUT; repository docs/images/gen.jpg"
+      }
+    ],
+    "age_rating": "18+",
+    "cost": "Free"
   }
 ]
