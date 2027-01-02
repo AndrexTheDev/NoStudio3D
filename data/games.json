@@ -976,5 +976,224 @@
     ],
     "age_rating": "18+",
     "cost": "Free"
+  },
+  {
+    "id": "dead-siding",
+    "title": "Dead Siding",
+    "tagline": "Path-traced browser raid shooter: loot a rain-soaked rail yard at night and get out within eight minutes.",
+    "dimension": "3D",
+    "genre": "FPS/Shooter",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude",
+    "license": "MIT (code); assets CC0/OFL/MIT",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://dead-siding.35-185-241-146.sslip.io",
+    "repo_url": "https://github.com/web3-ai-game/dead-siding",
+    "controls": "WASD + Mouse · RMB aim · Shift run/steady scope · R reload · Q/1-3 switch weapon · E search · G grenade · F medkit · L flashlight",
+    "notes": "Free to play in desktop Chrome (MIT code; assets CC0/OFL/MIT per docs/ASSETS.md). The README states: 'It was built by Claude, directed by one person who doesn't write code.' No engine or bundler — three.js only, with offline path-traced baked lighting and per-frame wet-floor reflections. Buy a loadout, search crates and bodies, extract through the far gate; dying loses armor, grenades and medkits. Needs WebGPU; guests play without an account. The hosted build is author-documented and not live-tested from the research sandbox, so the build link is marked verify-build.",
+    "tags": [
+      "fps",
+      "raid-shooter",
+      "extraction",
+      "threejs",
+      "claude",
+      "webgpu",
+      "browser"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/dead-siding/1.webp",
+        "caption": "Going in: heavy bolt rifle up, moving down the rails toward the east rail gate",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/web3-ai-game/dead-siding/blob/main/docs/rail-gate.jpg",
+        "credit": "web3-ai-game / Dead Siding (MIT code); repository screenshot"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
+  },
+  {
+    "id": "drowned-shift",
+    "title": "Drowned Shift",
+    "tagline": "Round-based zombie survival in a tidal fish cannery — hold the night shift against the drowned, tide after tide.",
+    "dimension": "3D",
+    "genre": "Horror/Survival",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude Code (AI agents)",
+    "license": "MIT",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://openwebarcade.com",
+    "repo_url": "https://github.com/marginsystems/drowned-shift",
+    "controls": "WASD + Mouse · LMB fire · RMB aim · R reload · E/F use (hold to nail planks) · Q/1-3/wheel switch weapon · Shift run · touch & gamepad supported",
+    "notes": "Free to play in the browser (MIT), listed on Open Web Arcade. The README states the game was built with Three.js and WebGL 2 'by AI agents', and commit history carries 'Generated with Claude Code' trailers. The 1961 tidelost cannery shift climbs back in each tide: board windows with planks during slack water, buy cleavers and the double-barrel Gullscare with scrip, and watch for the Foreman's bell charge. Photosensitivity warning in the README (flashing gunfire/lightning, with a 'Fewer flashes' option). The hosted build is author-documented and not live-tested from the research sandbox, so the build link is marked verify-build.",
+    "tags": [
+      "horror",
+      "zombies",
+      "survival",
+      "round-based",
+      "threejs",
+      "claude-code",
+      "browser"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/drowned-shift/1.webp",
+        "caption": "First person: ten of the drowned close in from the open sea gate, double barrel up",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/marginsystems/drowned-shift/blob/main/cover.jpg",
+        "credit": "marginsystems / Drowned Shift (MIT); repository cover frame"
+      }
+    ],
+    "age_rating": "18+",
+    "cost": "Free"
+  },
+  {
+    "id": "floodline",
+    "title": "Floodline",
+    "tagline": "One-button elevator horror in a flooded house: let the residents in, keep the impostors out.",
+    "dimension": "3D",
+    "genre": "Horror/Survival",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Low-Spec / iGPU",
+    "ai_model": "Claude Code",
+    "license": "MIT (code); assets per ASSETS.md",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://openwebarcade.com/games/floodline",
+    "repo_url": "https://github.com/marginsystems/floodline",
+    "controls": "Space / Enter / click / tap — close the elevator doors · P or Esc pause · M sound on/off",
+    "notes": "Free to play in the browser (MIT code; assets keep their terms in ASSETS.md). Commit history carries 'Generated with Claude Code' trailers. Ride the last elevator down from floor 15 as each floor's visitors walk out of the dark; spot the four signs of an impostor (glowing eyes, red pin, tilted head, wrong or missing reflection) before pressing the button. Cabin, corridor and lobby are lit in Blender Cycles, characters are Rocketbox with motion capture. Contains a jumpscare and flashing lights. The hosted build is author-documented and not live-tested from the research sandbox, so the build link is marked verify-build.",
+    "tags": [
+      "horror",
+      "elevator",
+      "impostor",
+      "one-button",
+      "threejs",
+      "claude-code",
+      "browser"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/floodline/1.webp",
+        "caption": "A resident walks toward the elevator — his wet-floor reflection burns red",
+        "source": "repository",
+        "kind": "scene",
+        "source_url": "https://github.com/marginsystems/floodline/blob/main/docs/cover.jpg",
+        "credit": "marginsystems / Floodline (MIT code); repository cover frame"
+      },
+      {
+        "src": "assets/screenshots/floodline/2.webp",
+        "caption": "Ground-floor lobby at the end of the shift, sea light through the doors",
+        "source": "repository",
+        "kind": "scene",
+        "source_url": "https://github.com/marginsystems/floodline/blob/main/docs/lobby-preview.jpg",
+        "credit": "marginsystems / Floodline (MIT code); repository screenshot"
+      }
+    ],
+    "age_rating": "18+",
+    "cost": "Free"
+  },
+  {
+    "id": "last-rites",
+    "title": "Last Rites",
+    "tagline": "Real-3D browser fighting in a molten-steel foundry, with an open-world lobby and online challenges.",
+    "dimension": "3D",
+    "genre": "Fighting",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude Code",
+    "license": "MIT",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://openwebarcade.com/games/last-rites",
+    "repo_url": "https://github.com/marginsystems/fighting-game",
+    "controls": "WASD/arrows move · J/K/L light/medium/heavy · U special · I super (one bar strong special, three bars super) · O throw · back to block · gamepad & touch supported",
+    "notes": "Free to play in the browser (MIT). An open-source fighting game where fighters, crowd, molten steel and the wet mirrored floor are all real 3D; motion-captured blows with hit-stop, counters and supers (the roster includes a counter-fighter who remembers your blows). Commit history carries 'Generated with Claude Code' trailers; voice/sfx banks were generated with ElevenLabs per the commit notes. Walk the open-world lobby and challenge others with Space, or play private rooms and bots as a guest. The hosted build is author-documented and not live-tested from the research sandbox, so the build link is marked verify-build.",
+    "tags": [
+      "fighting",
+      "versus",
+      "foundry",
+      "threejs",
+      "claude-code",
+      "multiplayer",
+      "browser"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/last-rites/1.webp",
+        "caption": "Bullet-time kick connects in the foundry arena, sparks flying off the blow",
+        "source": "repository",
+        "kind": "scene",
+        "source_url": "https://github.com/marginsystems/fighting-game/blob/main/cover.jpg",
+        "credit": "marginsystems / Last Rites (MIT); repository cover frame"
+      },
+      {
+        "src": "assets/screenshots/last-rites/2.webp",
+        "caption": "Round stance: Sable squares up to the armored Mako before the buyers' crowd",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/marginsystems/fighting-game/blob/main/docs/fight.webp",
+        "credit": "marginsystems / Last Rites (MIT); repository screenshot"
+      }
+    ],
+    "age_rating": "18+",
+    "cost": "Free"
+  },
+  {
+    "id": "demolisher",
+    "title": "Demolisher Shooter",
+    "tagline": "UE5 bodycam co-op shooter in a breached underground base — walls break apart and the robots with them.",
+    "dimension": "3D",
+    "genre": "FPS/Shooter",
+    "runtime": "Desktop Build",
+    "engine": "Unreal Engine",
+    "hardware": "Heavy / GPU",
+    "ai_model": "Claude (with Wolfen325)",
+    "license": "Free download; no open-source license stated",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://github.com/Wol4en325/Demolisher-Shooter/releases",
+    "repo_url": "https://github.com/Wol4en325/Demolisher-Shooter",
+    "controls": "WASD + Mouse · LMB fire · RMB aim · R reload · 1-3/Q/wheel switch weapon · Shift sprint · Ctrl/C crouch · G grenade · H medkit · V knife · F torch · E use/revive",
+    "notes": "Free Windows download from the Releases page (UE 5.9, Lumen/Chaos/Niagara; DirectX 12 GPU required, developed on an RTX 4060 Ti per the README, which also warns the unsigned executable may trigger a SmartScreen prompt). The repository holds the game page and builds rather than the Unreal project — models, rigs, textures and animations were made in Blender for this project. The README credits 'Made by Wolfen325 + Claude'. Bodycam-style co-op for 1–5 players (bots fill empty slots, room-code lobbies): breakable walls and ceilings, robots whose armor and limbs come off, downed-but-not-dead revives. Marked verify-build: the download is author-documented and was not run in the research sandbox.",
+    "tags": [
+      "fps",
+      "shooter",
+      "co-op",
+      "bodycam",
+      "unreal-engine",
+      "robots",
+      "desktop"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/demolisher/1.webp",
+        "caption": "Bunker 03 yard in the rain at night, floodlit crates and sandbags",
+        "source": "repository",
+        "kind": "scene",
+        "source_url": "https://github.com/Wol4en325/Demolisher-Shooter/blob/main/media/shot1.jpg",
+        "credit": "Wolfen325 + Claude / Demolisher Shooter; repository screenshot"
+      },
+      {
+        "src": "assets/screenshots/demolisher/2.webp",
+        "caption": "Combat robots pushing through a breached wall inside the base",
+        "source": "repository",
+        "kind": "scene",
+        "source_url": "https://github.com/Wol4en325/Demolisher-Shooter/blob/main/media/shot2.jpg",
+        "credit": "Wolfen325 + Claude / Demolisher Shooter; repository screenshot"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
   }
 ]

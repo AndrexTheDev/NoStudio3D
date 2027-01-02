@@ -230,3 +230,51 @@ Total bundled screenshots: 24 (plus logo, favicon and social image).
   - Kind: gameplay · Source: repository
   - Credit: marginsystems / Rain Department (MIT code); repository cover.jpg — the author states the cover is a frame from the game
   - Upstream: https://github.com/marginsystems/rain-department/blob/main/cover.jpg
+
+
+## Dead Siding (`dead-siding`)
+
+- `assets/screenshots/dead-siding/1.webp` — Going in: heavy bolt rifle up, moving down the rails toward the east rail gate
+  - Kind: gameplay · Source: repository
+  - Credit: web3-ai-game / Dead Siding (MIT code; assets CC0/OFL/MIT); repository docs/rail-gate.jpg
+  - Upstream: https://github.com/web3-ai-game/dead-siding/blob/main/docs/rail-gate.jpg
+
+## Drowned Shift (`drowned-shift`)
+
+- `assets/screenshots/drowned-shift/1.webp` — First person: ten of the drowned close in from the open sea gate, double barrel up
+  - Kind: gameplay · Source: repository
+  - Credit: marginsystems / Drowned Shift (MIT); repository cover.jpg
+  - Upstream: https://github.com/marginsystems/drowned-shift/blob/main/docs/cover.jpg
+
+## Floodline (`floodline`)
+
+- `assets/screenshots/floodline/1.webp` — A resident walks toward the elevator — his wet-floor reflection burns red
+  - Kind: scene · Source: repository
+  - Credit: marginsystems / Floodline (MIT code); repository docs/cover.jpg
+  - Upstream: https://github.com/marginsystems/floodline/blob/main/docs/cover.jpg
+- `assets/screenshots/floodline/2.webp` — Ground-floor lobby at the end of the shift, sea light through the doors
+  - Kind: scene · Source: repository
+  - Credit: marginsystems / Floodline (MIT code); repository docs/lobby-preview.jpg
+  - Upstream: https://github.com/marginsystems/floodline/blob/main/docs/lobby-preview.jpg
+
+## Last Rites (`last-rites`)
+
+- `assets/screenshots/last-rites/1.webp` — Bullet-time kick connects in the foundry arena, sparks flying off the blow
+  - Kind: scene · Source: repository
+  - Credit: marginsystems / Last Rites (MIT); repository cover.jpg
+  - Upstream: https://github.com/marginsystems/fighting-game/blob/main/cover.jpg
+- `assets/screenshots/last-rites/2.webp` — Round stance: Sable squares up to the armored Mako before the buyers' crowd
+  - Kind: gameplay · Source: repository
+  - Credit: marginsystems / Last Rites (MIT); repository docs/fight.webp (first frame of the animated WebP)
+  - Upstream: https://github.com/marginsystems/fighting-game/blob/main/docs/fight.webp
+
+## Demolisher Shooter (`demolisher`)
+
+- `assets/screenshots/demolisher/1.webp` — Bunker 03 yard in the rain at night, floodlit crates and sandbags
+  - Kind: scene · Source: repository
+  - Credit: Wolfen325 + Claude / Demolisher Shooter; repository media/shot1.jpg
+  - Upstream: https://github.com/Wol4en325/Demolisher-Shooter/blob/main/media/shot1.jpg
+- `assets/screenshots/demolisher/2.webp` — Combat robots pushing through a breached wall inside the base
+  - Kind: scene · Source: repository
+  - Credit: Wolfen325 + Claude / Demolisher Shooter; repository media/shot2.jpg
+  - Upstream: https://github.com/Wol4en325/Demolisher-Shooter/blob/main/media/shot2.jpg

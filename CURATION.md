@@ -717,3 +717,68 @@ provenance read in READMEs and commit trailers; Málaga Z clone
 served locally (menu/intro only — labeled honestly in the entry);
 hosted builds remain unreachable from the research sandbox and are
 labeled Verify Build Link, never as played.
+
+
+## Round 9 (2027-01-02) — freshest repos first
+
+Discovery: GitHub API searches for repositories created in the
+last week (`fps three.js`, `shooter three.js`, `horror three.js`,
+`zombie game`, all created ≥2026-12-25, sorted by updated; plus
+`bodycam fps` created ≥2026-06-01) — 277 unique hits after
+excluding catalog entries and already-screened repos — plus
+owner listings (marginsystems ~200 repos fetched, lookme2012).
+22 candidates probed in primary sources (README AI-provenance
+lines + 15-commit trailer scan each); frames viewed for every
+provenance pass. Five entries added (28 total, 42 WebPs):
+
+- **Dead Siding** — README: "It was built by Claude, directed by
+  one person who doesn't write code." Path-traced baked lighting,
+  no engine/bundler, raid-and-extract loop. Rail-gate frame
+  viewed: photoreal rain-soaked yard. Store frame is a menu and
+  was not used.
+- **Drowned Shift** (marginsystems) — README: built 'by AI
+  agents'; commits carry 'Generated with Claude Code'. Cover
+  frame (cannery shotgun horde) viewed. The tide/combo pictures
+  are comparison sheets and were not used.
+- **Floodline** (marginsystems) — Claude Code trailers;
+  one-button elevator impostor horror. Cover and lobby-preview
+  frames viewed, labeled kind `scene` (no HUD in frame).
+- **Last Rites** (marginsystems/fighting-game) — Claude Code
+  trailers; real-3D foundry fighting. Cover and fight frames
+  viewed (fight.webp is an animated WebP — first frame bundled).
+- **Demolisher Shooter** — UE5.9 bodycam co-op; README credits
+  'Made by Wolfen325 + Claude'. Repository holds page + builds
+  (Windows download), not the Unreal project → verify-build.
+  Shot1/shot2 viewed, labeled kind `scene`.
+
+**Rejected on visuals (provenance was fine):**
+
+- **Sector 09** — Claude Opus 5.5 co-author trailer, but the
+  README screenshot is a flat tan blockout street → visual fail.
+- **Black Umbra** — 'Generated with Freebuff' trailers, but the
+  repo frames are a main menu and an AI key-art hero with
+  gibberish lettering; no gameplay frame → out.
+- **Coastline** (marginsystems) — Claude trailers, but the og
+  frame is flat pastel low-poly Malibu and the game is
+  driving-first → out.
+
+**Rejected on provenance (no AI-build evidence in README or
+15-commit trailer scan):** Nacht Zero, Hyderabad Strike,
+Nightwatch: Precinct 13, Campus Siege, Zerox Shooter (also no
+README), REC Blackout, Mayday MS Aurelia, Bodycam WASM,
+Dead Trail, Shutter 09, Grey-Zone, After the Fall, and
+bodycam-blackout (confirms the Round 7 call).
+
+**Deferred:** PostWorkCulture/Blackout — a GEMINI.md agent
+reference and an `AI/Claude/Projects` path in it are strong
+circumstantial evidence, but the repo ships no screenshots and
+its CDN importmap cannot load in the sandbox; revisit with
+frames. Vincenzo's Nightfall — repo contains only character/
+weapon concept art, no screenshots; build not attempted.
+Graveyard Shift, Rift Rush and Greytrace unchanged from
+Round 8 (harness/renderer blockers; never judge from key art).
+
+**Verification for round 9:** provenance read in README text
+and commit bodies (trailer strings quoted in entries); all
+eight bundled frames viewed; hosted builds remain unreachable
+from the research sandbox and are labeled Verify Build Link.
