@@ -1195,5 +1195,148 @@
     ],
     "age_rating": "16+",
     "cost": "Free"
+  },
+  {
+    "id": "untitled-ranch-game",
+    "title": "Untitled Ranch Game",
+    "tagline": "First-person survival horror on an abandoned ranch: search by day, board up by night — the creature cannot be killed.",
+    "dimension": "3D",
+    "genre": "Horror/Survival",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude Opus 5.6",
+    "license": "Free to play; no license stated",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://ferrarogage.github.io/untitled-ranch-game/",
+    "repo_url": "https://github.com/FerraroGage/untitled-ranch-game",
+    "controls": "WASD + Mouse · Shift run · Ctrl/C crouch · LMB shoot · RMB aim · R reload · Q change gun · G mark · Z quick-wheel (heal/eat/light/throw) · gamepad & touch supported",
+    "notes": "Free to play in the browser (also Windows/Android builds from Releases; the unsigned Windows exe may trigger a SmartScreen prompt per the README). Solo or 1–8 players: eight-minute days looting a derelict Rockies ranch, then board up before the night creature climbs out of the well — it cannot be killed, only driven off with gunfire, flares and rattle cans, while a bunker trader sells gear by day. Commit history carries 'Co-Authored-By: Claude Opus 5.6' trailers on nearly every commit. The hosted build is author-documented and not live-tested from the research sandbox, so the build link is marked verify-build.",
+    "tags": [
+      "horror",
+      "survival",
+      "co-op",
+      "creature",
+      "flashlight",
+      "threejs",
+      "claude",
+      "browser"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/untitled-ranch-game/1.webp",
+        "caption": "Day shift: searching the ranch yard in the rain, flashlight in hand",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/FerraroGage/untitled-ranch-game/blob/main/docs/day.jpg",
+        "credit": "FerraroGage / Untitled Ranch Game; repository screenshot"
+      },
+      {
+        "src": "assets/screenshots/untitled-ranch-game/2.webp",
+        "caption": "Night: the creature caught in the flashlight beam in the tall grass",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/FerraroGage/untitled-ranch-game/blob/main/docs/night.jpg",
+        "credit": "FerraroGage / Untitled Ranch Game; repository screenshot"
+      }
+    ],
+    "age_rating": "18+",
+    "cost": "Free"
+  },
+  {
+    "id": "felt-and-brass",
+    "title": "Felt & Brass",
+    "tagline": "Cycles-baked photoreal billiards roguelike in a rainy Victorian parlor — eight racks, brass relics, one cue ball.",
+    "dimension": "3D",
+    "genre": "Simulation",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude Code",
+    "license": "MIT",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://felt-and-brass.openwebarcade.com",
+    "repo_url": "https://github.com/marginsystems/felt-and-brass",
+    "controls": "Mouse/touch aim (drag sideways or A/D, Shift fine aim) · pull down & release or hold Space to strike · W/S follow/draw, Q/E side spin, C center · V overhead view · P/Esc pause · R restart · M mute",
+    "notes": "Free to play on desktop and touchscreens (MIT). A deterministic 240 Hz billiards simulation — cloth slip, spin transfer and cushion friction included — wrapped in a roguelike run of eight racks: collect brass relics between racks, bank for multipliers, break glass, and chase the rotating golden pocket, plus shot-school drills and a race against the ghost. The room is lit from three Cycles atlases with local probes and live shadows; commit history carries 'Generated with Claude Code' trailers. The hosted Open Web Arcade build is author-documented and not live-tested from the research sandbox, so the build link is marked verify-build.",
+    "tags": [
+      "simulation",
+      "billiards",
+      "roguelike",
+      "pool",
+      "threejs",
+      "claude-code",
+      "browser",
+      "victorian"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/felt-and-brass/1.webp",
+        "caption": "Ante III in play: brass bumper combo lands, five shots left in the rack",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/marginsystems/felt-and-brass/blob/main/docs/action-shot.jpg",
+        "credit": "marginsystems / Felt & Brass (MIT); repository screenshot"
+      },
+      {
+        "src": "assets/screenshots/felt-and-brass/2.webp",
+        "caption": "The parlor at midnight: rain on the window, rack set under the green lamps",
+        "source": "repository",
+        "kind": "scene",
+        "source_url": "https://github.com/marginsystems/felt-and-brass/blob/main/docs/cover.jpg",
+        "credit": "marginsystems / Felt & Brass (MIT); repository cover frame"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
+  },
+  {
+    "id": "iron-legacy",
+    "title": "Iron Legacy",
+    "tagline": "UE5 3D fighter with three duelists and 67 moves — counters, throws, parries and ultimates in shrine arenas.",
+    "dimension": "3D",
+    "genre": "Fighting",
+    "runtime": "Browser Instant",
+    "engine": "Unreal Engine",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude Opus 5.6",
+    "license": "Free to play; source-available, no reuse license",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://tdevanshu1-cell.github.io/iron-legacy/",
+    "repo_url": "https://github.com/tdevanshu1-cell/iron-legacy",
+    "controls": "P1: A/D/W/S move · J/K punches · U/I kicks · L special · O ultimate · Space block · double-tap dash — P2 on arrows/,/./;/'/[/] · gamepad supported",
+    "notes": "Free to play in the browser and as a macOS download from Releases (no Windows build yet, keyboard or controller required). Quick fight, arcade ladder, two-player on one computer and practice; 67 moves with combos, counters, throws, parries and full-energy ultimates such as Heaven's Judgment. Commit history carries 'Co-Authored-By: Claude Opus 5.6' trailers; the README states the code is published for reading with no licence to reuse it (ask first). The hosted build is author-documented and was not run in the research sandbox, so the build link is marked verify-build.",
+    "tags": [
+      "fighting",
+      "versus",
+      "unreal-engine",
+      "martial-arts",
+      "claude",
+      "browser",
+      "arcade"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/iron-legacy/1.webp",
+        "caption": "Three-hit string into a roundhouse kick — 192 damage and counting",
+        "source": "repository",
+        "kind": "gameplay",
+        "source_url": "https://github.com/tdevanshu1-cell/iron-legacy/blob/main/site/img/kick.jpg",
+        "credit": "tdevanshu1-cell / Iron Legacy; repository screenshot"
+      },
+      {
+        "src": "assets/screenshots/iron-legacy/2.webp",
+        "caption": "Face-off under the cherry trees before the bout",
+        "source": "repository",
+        "kind": "scene",
+        "source_url": "https://github.com/tdevanshu1-cell/iron-legacy/blob/main/site/img/hero.jpg",
+        "credit": "tdevanshu1-cell / Iron Legacy; repository screenshot"
+      }
+    ],
+    "age_rating": "18+",
+    "cost": "Free"
   }
 ]

@@ -782,3 +782,59 @@ Round 8 (harness/renderer blockers; never judge from key art).
 and commit bodies (trailer strings quoted in entries); all
 eight bundled frames viewed; hosted builds remain unreachable
 from the research sandbox and are labeled Verify Build Link.
+
+
+## Round 10 (2027-01-02) — all categories, freshest repos again
+
+Discovery: eight GitHub searches for repos created ≥2026-12-30
+(fps three.js 39, horror game 296, shooter 803, open world 801,
+third person shooter 16, rpg three.js 18, fighting game 271,
+zombie survival 98; sorted by updated) — 465 unique, 391 fresh
+after excluding catalog/seen/screened repos — plus owner
+listings: marginsystems sorted by pushed (new names:
+mech-uprising, felt-and-brass, wizard-game, whistleblower),
+web3-ai-game (kilnheart, lanternhold-game) and Talito (no new
+games). 26 candidates probed in primary sources (README lines +
+15-commit trailer scan, bodies verified for trailer hits).
+Three entries added (31 total, 48 WebPs):
+
+- **Untitled Ranch Game** — 'Co-Authored-By: Claude Opus 5.6'
+  on 14/15 recent commits. Day/night frames viewed: photoreal
+  first-person ranch horror; the creature cannot be killed.
+- **Felt & Brass** (marginsystems) — Claude Code trailers;
+  Cycles-atlas billiards roguelike. Action-shot and cover
+  frames viewed: photoreal parlor. First Simulation-genre entry.
+- **Iron Legacy** — Claude Opus 5.6 co-author trailers; UE5
+  fighter with a tested browser build. Kick/hero frames viewed.
+
+**Rejected on visuals:** The Lost Storm (isometric stylized
+ARPG), Loft Whoop (toy-like flat room despite Cycles claim),
+Last Defense (flat pastel mobile look), Nullstorm (neon abstract
+geometry), ZombiePanic (2D sprite remake on a rendered backdrop —
+not a 3D game).
+
+**Rejected on provenance (no AI-build evidence found):**
+Blackout Zero, Steel Ops, Zombie Rush, Ludio Zombie Survival,
+Global Insurgency, Resurrection of the Undead, The Last Descent,
+Aether Isles, Deadzone FPS, Deadfall, BlackHorizon, Last Corner:
+Bleed Out.
+
+**Deferred:** Fear the Sea — strongest paper trail of the round
+(README: 'AI-generated game', GPT-6.2 architecture table) and it
+builds locally, but the repo's only image is a sky-comparison
+sheet and the headless renderer dies on load twice (SwiftShader)
+→ no verifiable frame yet. Kilnheart (web3-ai-game) — mech
+frames viewed and decent, but code provenance unverified (only
+xAI-generated portraits credited); same author's Dead Siding
+claim does not transfer. OpenVal — Claude Opus 5.6 trailers but
+zero repo images and a Windows-only build that cannot run here
+(plus deliberate Valorant-clone IP risk). Diabwow — Claude
+trailers, but an isometric Diablo/WoW-class fan clone → out.
+Ironwake is a 30-second cinematic (its playable mode, Mech
+Uprising, is an empty repo) → non-game, out. Bone China is a
+1 KB stub. Lanternhold (snowbound neighbour town) not probed —
+expected peaceful, would fail the strict open-world policy.
+
+**Verification for round 10:** provenance quoted from README
+text and verified commit bodies; all six bundled frames viewed;
+hosted builds author-documented and labeled Verify Build Link.

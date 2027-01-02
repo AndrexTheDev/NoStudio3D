@@ -278,3 +278,37 @@ Total bundled screenshots: 24 (plus logo, favicon and social image).
   - Kind: scene · Source: repository
   - Credit: Wolfen325 + Claude / Demolisher Shooter; repository media/shot2.jpg
   - Upstream: https://github.com/Wol4en325/Demolisher-Shooter/blob/main/media/shot2.jpg
+
+
+## Untitled Ranch Game (`untitled-ranch-game`)
+
+- `assets/screenshots/untitled-ranch-game/1.webp` — Day shift: searching the ranch yard in the rain, flashlight in hand
+  - Kind: gameplay · Source: repository
+  - Credit: FerraroGage / Untitled Ranch Game; repository docs/day.jpg
+  - Upstream: https://github.com/FerraroGage/untitled-ranch-game/blob/main/docs/day.jpg
+- `assets/screenshots/untitled-ranch-game/2.webp` — Night: the creature caught in the flashlight beam in the tall grass
+  - Kind: gameplay · Source: repository
+  - Credit: FerraroGage / Untitled Ranch Game; repository docs/night.jpg
+  - Upstream: https://github.com/FerraroGage/untitled-ranch-game/blob/main/docs/night.jpg
+
+## Felt & Brass (`felt-and-brass`)
+
+- `assets/screenshots/felt-and-brass/1.webp` — Ante III in play: brass bumper combo lands, five shots left in the rack
+  - Kind: gameplay · Source: repository
+  - Credit: marginsystems / Felt & Brass (MIT); repository docs/action-shot.jpg
+  - Upstream: https://github.com/marginsystems/felt-and-brass/blob/main/docs/action-shot.jpg
+- `assets/screenshots/felt-and-brass/2.webp` — The parlor at midnight: rain on the window, rack set under the green lamps
+  - Kind: scene · Source: repository
+  - Credit: marginsystems / Felt & Brass (MIT); repository docs/cover.jpg
+  - Upstream: https://github.com/marginsystems/felt-and-brass/blob/main/docs/cover.jpg
+
+## Iron Legacy (`iron-legacy`)
+
+- `assets/screenshots/iron-legacy/1.webp` — Three-hit string into a roundhouse kick — 192 damage and counting
+  - Kind: gameplay · Source: repository
+  - Credit: tdevanshu1-cell / Iron Legacy; repository site/img/kick.jpg
+  - Upstream: https://github.com/tdevanshu1-cell/iron-legacy/blob/main/site/img/kick.jpg
+- `assets/screenshots/iron-legacy/2.webp` — Face-off under the cherry trees before the bout
+  - Kind: scene · Source: repository
+  - Credit: tdevanshu1-cell / Iron Legacy; repository site/img/hero.jpg
+  - Upstream: https://github.com/tdevanshu1-cell/iron-legacy/blob/main/site/img/hero.jpg
