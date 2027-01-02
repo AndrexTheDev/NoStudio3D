@@ -544,5 +544,83 @@
     ],
     "age_rating": "16+",
     "cost": "Free"
+  },
+  {
+    "id": "dead-headway",
+    "title": "Dead Headway",
+    "tagline": "One-life flooded-subway raid at 2:14 AM: restore power, pull the recorder off the 9 train and walk out.",
+    "dimension": "3D",
+    "genre": "FPS/Shooter",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude Fable 5.2 (maker account via Foundplay)",
+    "license": "Free to play (official Vercel build; assets CC BY/CC0 per game credits, no code licence published)",
+    "status": "verify-build",
+    "added_date": "2027-01-01",
+    "play_url": "https://dead-headway.vercel.app/",
+    "repo_url": "",
+    "controls": "WASD move · Mouse look · Click shoot · Q/RMB zoom · R reload · E use · F flashlight · Shift sprint · C crouch · Space jump/climb · G grenade · 1–2/wheel weapons",
+    "notes": "Free realistic first-person raid shooter in a flooded subway station: island platform, north service wing, track tunnels, the stalled 9 train and the fare-gate mezzanine. Restore traction power, take the event recorder from the cab and leave by the street stairs; there are no waves and you have one life. Guards patrol until they see or hear you; every bullet is a projectile with drop, drag and ricochet, and nine guns (six long guns, three sidearms) are available, plus a stricter Realism mode without radar. Credits per the game page: CC0 props/surfaces (Poly Haven, ambientCG), CC BY gun view models, CC BY SWAT guard model with CC0 animation clips; walls, posters and graffiti generated for the game. Built with Claude Fable 5.2 (maker account). The hosted build was not reachable from the research sandbox; the screenshot is a press frame.",
+    "tags": [
+      "fps",
+      "shooter",
+      "subway",
+      "raid",
+      "browser",
+      "threejs",
+      "stealth"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/dead-headway/1.webp",
+        "caption": "Halvern Square platform in the flooded station, rifle up, objective to restore traction power",
+        "source": "press screenshot",
+        "kind": "gameplay",
+        "source_url": "https://tamamogram.com/p/dead-headway",
+        "credit": "Gus Castillo / Dead Headway; press screenshot via tamamogram"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
+  },
+  {
+    "id": "swordart",
+    "title": "SwordArt",
+    "tagline": "First-person physics sword duels — guard, parry, sidestep and swing, with bleeding limb damage and no health bars.",
+    "dimension": "3D",
+    "genre": "Fighting",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude Code (code) + Tripo/Meshy (3D models); design and physics tuning by the developer",
+    "license": "Free to play (needs a free PlayerTwo account; optional cosmetics)",
+    "status": "verify-build",
+    "added_date": "2027-01-01",
+    "play_url": "https://playertwo.plus/game/swordart",
+    "repo_url": "",
+    "controls": "First person: mouse aim · swing, guard, parry and sidestep per in-game tutorial · bots at four difficulties, same-screen or online duels",
+    "notes": "Free browser sword-fighting game on PlayerTwo by Dude Games: 1v1 duels where clashes are physics-simulated (weapon length, weight and edge matter) instead of canned animations. There are no health bars; damage shows on the fighters and a warrior can lose an arm and keep fighting while bleeding. The roster spans history — a knight of 1415, a samurai, a hoplite, a berserker and more — in arenas from a stormy castle courtyard to the Hot Gates at Thermopylae, with bot, same-screen and online bouts. Developer submission credits Claude Code for the code and Tripo/Meshy for the 3D models, with design, physics tuning and feel done by hand. Playing needs a free PlayerTwo account. The hosted build was not reachable from the research sandbox; the screenshot is a PlayerTwo store still.",
+    "tags": [
+      "fighting",
+      "melee",
+      "swords",
+      "browser",
+      "threejs",
+      "physics",
+      "duel"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/swordart/1.webp",
+        "caption": "First-person duel at sunset: shield raised against a knight in full plate",
+        "source": "press screenshot",
+        "kind": "gameplay",
+        "source_url": "https://playertwo.plus/game/swordart",
+        "credit": "Dude Games / SwordArt; PlayerTwo store still"
+      }
+    ],
+    "age_rating": "18+",
+    "cost": "Free"
   }
 ]

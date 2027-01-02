@@ -106,7 +106,7 @@ repository link on the game card for project media.
   - Credit: Julián Núñez / Bogotown (MIT); capture by NoStudio3D
   - Upstream: https://github.com/juliannunezbarrero/bogotown
 
-Total bundled screenshots: 19 (plus logo, favicon and social image).
+Total bundled screenshots: 21 (plus logo, favicon and social image).
 
 ## Saltline (`saltline`)
 
@@ -139,3 +139,17 @@ Total bundled screenshots: 19 (plus logo, favicon and social image).
   - Kind: gameplay · Source: repository
   - Credit: alesha-pro / bench-portal (FOGLINE); screenshot via the VibeFin list
   - Upstream: https://github.com/VibeFin/awesome-opus-5.5-games (screenshots/221-fogline-game.jpg)
+
+## Dead Headway (`dead-headway`)
+
+- `assets/screenshots/dead-headway/1.webp` — Halvern Square platform in the flooded station, rifle up, objective to restore traction power
+  - Kind: gameplay · Source: press screenshot
+  - Credit: Gus Castillo / Dead Headway; press screenshot via tamamogram
+  - Upstream: https://tamamogram.com/p/dead-headway
+
+## SwordArt (`swordart`)
+
+- `assets/screenshots/swordart/1.webp` — First-person duel at sunset: shield raised against a knight in full plate
+  - Kind: gameplay · Source: press screenshot
+  - Credit: Dude Games / SwordArt; PlayerTwo store still
+  - Upstream: https://playertwo.plus/game/swordart

@@ -475,3 +475,83 @@ no-build, gated and GTA-mod cases. Hosted-only builds
 (sebland.com, redneck.hertzmc.com, spawn.co, pages.dev) are not
 reachable from the research sandbox (ERR_CONNECTION_CLOSED) and
 are labeled Verify Build Link with press/repository frames.
+
+## Round 6 — Completing the AIGamer catalog + Foundplay sweep (2027-01-01)
+
+Sources: AIGamer catalog chunks 2–6 read (the catalog is now
+scanned in full, chunks 0–6); Foundplay's "games made with
+Claude" list; targeted AIGamer detail pages (Frozen Silent
+Night, Reelbound, SwordArt, Invayyders, Sine Deis); gameplay
+frames viewed via image search for every borderline candidate.
+Age of Dragon re-checked: still no public playable build
+(vibegamer, Nov 2026) — remains the top revisit candidate.
+Result: **2 added** (catalog now 15 entries, 21 WebPs); a
+Fighting genre option was added to the filter bar.
+
+**Added:**
+
+- **Dead Headway** (FPS/Shooter) — Gus Castillo's free one-life
+  flooded-subway raid (Claude Fable 5.2 via maker account;
+  Three.js). Press frames viewed: tiled Halvern Square platform,
+  graffiti, the stalled 9 train and a detailed rifle view model
+  pass the realistic bar; ballistics with drop/drag/ricochet,
+  nine guns, no waves. Hosted build unreachable from the sandbox
+  (egress), so Verify Build Link with a press frame.
+- **SwordArt** (Fighting, 18+) — Dude Games' free first-person
+  physics sword duels on PlayerTwo (Claude Code + Tripo/Meshy,
+  design/physics hand-tuned). PlayerTwo still viewed: plate-arm
+  knight opponent, shield/spear first-person view, canyon arena
+  at sunset — genuinely realistic. No health bars; fighters can
+  lose arms and keep bleeding, hence 18+. Needs a free PlayerTwo
+  account (noted in the entry).
+
+**Screened but not added (frames inspected):**
+
+- **Frozen Silent Night** (Meshy browser FPS) — polished night
+  street fight, but flat low-poly buildings and mannequin-like
+  zombie corpses → stylized, visuals fail.
+- **Reelbound** (UE5.9 browser action RPG) — moody UE square,
+  but stylized anime-portrait UI and a cartoon squirrel
+  sidekick; also a ~972 MB browser download → visuals/practical
+  fail.
+- **TAKE ZERO** (UE extraction shooter) — deliberate black-and-
+  white halftone ink shader → stylized by design.
+- **GREY FLIGHT** (UE5.8 jet/drone strike) — faceted low-poly
+  jet over saturated cartoon terrain → visuals fail.
+- **Serpent's Sun** (Spawn open-world RPG) — frame viewed:
+  flat-shaded low-poly characters on the select screen →
+  visuals fail.
+- **Mist-Locked Gate** (Fable 5.2 browser action) — title and
+  combat frames viewed: painterly top-down arena presentation →
+  visuals fail.
+- **Invayyders** (free XCOM layer + Doom-style missions) — the
+  FPS missions are sprite-based (3D models baked to 2D sprite
+  sheets, retro 1990s style) → 2D/retro fail.
+- **Sine Deis: The Godless March** (UE5.9 boss survival, free
+  on itch.io) — no verifiable gameplay frame located (image
+  search returns the unrelated Sineus Arena Survivors); the
+  build leans on Epic mannequins/Paragon stock animation. Not
+  listed without visual verification; revisit if clear frames
+  appear.
+- **SKEIN** (Spawn micro-MMO) — image searches return only
+  unrelated games (Havenhold, WoW, ModDB's Skein); no verifiable
+  frame → out.
+- **Rest of AIGamer chunks 2–6:** paid titles (Shelf-Made
+  Tycoon, PSYCHOBYL, Zombies Aren't Real, Dungeon Stage, Deck
+  Breaker, Gutter Scrap, Cell Hell, Sunday Fighter Pilot,
+  Colony Battle Arena, Ironfields, Black Hole Simulator,
+  Murciavania), pixel/2D/retro (Dead Trail, Hollowcore,
+  VOIDLIGHT DEPTHS, Captive 3000, Pop Survivors PLUS, Thane's
+  Quest typing shell, LEST Commodore 64), and excluded classes
+  (racing incl. Saltfire's combat boats and PS1-style Outpost
+  Racer, idle/sports/toy titles, text and UI-driven games such
+  as Beyond the Dice, Questner, AI Dungeon and the live-chat
+  Flirt Simulator).
+
+**Verification for round 6:** gameplay frames viewed for Frozen
+Silent Night, Reelbound, TAKE ZERO, GREY FLIGHT, Serpent's Sun,
+Mist-Locked Gate, Dead Headway and SwordArt; AIGamer detail
+pages read for provenance, price and controls; Foundplay maker
+credits checked for Dead Headway. Hosted builds (vercel.app,
+playertwo.plus) remain unreachable from the research sandbox
+and are labeled Verify Build Link with press frames.
