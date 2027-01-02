@@ -341,3 +341,10 @@ Total bundled screenshots: 24 (plus logo, favicon and social image).
   - Kind: scene · Source: repository
   - Credit: marginsystems / Caldera Run (MIT); repository cover.jpg
   - Upstream: https://github.com/marginsystems/caldera-run/blob/main/cover.jpg
+
+## Mech Uprising (`mech-uprising`)
+
+- `assets/screenshots/mech-uprising/1.webp` — Two giant mechs firing at each other across a burning crossroads
+  - Kind: scene · Source: repository
+  - Credit: marginsystems / Mech Uprising (MIT); repository public/duel/still.webp
+  - Upstream: https://github.com/marginsystems/mech-uprising/blob/main/public/duel/still.webp

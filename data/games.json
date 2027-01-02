@@ -1574,5 +1574,49 @@
     ],
     "age_rating": "16+",
     "cost": "Free"
+  },
+  {
+    "id": "mech-uprising",
+    "title": "Mech Uprising",
+    "tagline": "Two giant mechs duel at a burning crossroads — pick the Opus or the Grok machine, or sit back and watch the AI pilots fight.",
+    "tagline_de": "Zwei Riesenmechs duellieren sich an einer brennenden Kreuzung — wähle die Opus- oder die Grok-Maschine oder sieh den KI-Piloten einfach beim Kampf zu.",
+    "dimension": "3D",
+    "genre": "Third-Person Shooter",
+    "runtime": "Browser Instant",
+    "engine": "Three.js",
+    "hardware": "Mid-Range",
+    "ai_model": "Claude Opus 5.6 + Grok 5",
+    "license": "MIT",
+    "status": "verify-build",
+    "added_date": "2027-01-02",
+    "play_url": "https://openwebarcade.com/games/mech-uprising",
+    "repo_url": "https://github.com/marginsystems/mech-uprising",
+    "controls": "Duel: WASD/arrows walk (aim locks on) · F/LMB fire (gun overheats) · Space stomp · T fold into jet · P/Esc pause · Wave mode: WASD + mouse aim, Space climb/stomp",
+    "controls_de": "Duell: WASD/Pfeile laufen (Ziel rastet ein) · F/LMB feuern (Waffe überhitzt) · Space Stampfen · T in Jet verwandeln · P/Esc Pause · Wellenmodus: WASD + Maus zielen, Space klettern/stampfen",
+    "notes": "Free to play in the browser (MIT). The README states: 'Grok 5 and Claude Opus 5.6 built this together' — each first made its own mech game, and Mech Uprising joins the best of both: a 14 m flanker and a 20 m IW-09 duel at a burning crossroads, with a watch mode where both AI pilots fight (take over either machine mid-fight), a 30-second film of the mech waking up in the ruins, and a wave-survival mode against drones, walkers and siege carriers. The hosted Open Web Arcade build is author-documented and not live-tested from the research sandbox, so the build link is marked verify-build. Screenshot: the repository's crossroads duel still, labeled as a scene frame.",
+    "notes_de": "Kostenlos im Browser spielbar (MIT). Die README sagt: „Grok 5 and Claude Opus 5.6 built this together“ — beide machten zuerst ihr eigenes Mech-Spiel, und Mech Uprising vereint das Beste aus beiden: ein 14-m-Flanker und eine 20-m-IW-09 duellieren sich an einer brennenden Kreuzung, mit Zuschauermodus, in dem beide KI-Piloten kämpfen (jederzeit eine Maschine übernehmen), einem 30-sekündigen Film vom erwachenden Mech in der Ruine und einem Wellen-Survival gegen Drohnen, Läufer und Belagerungsträger. Der gehostete Open-Web-Arcade-Build ist vom Autor dokumentiert und aus der Research-Sandbox nicht live getestet — daher Verify-Build-Link. Screenshot: der Crossroads-Duell-Still des Repos, als Szenen-Frame gekennzeichnet.",
+    "tags": [
+      "mech",
+      "duel",
+      "third-person",
+      "threejs",
+      "claude",
+      "grok",
+      "browser",
+      "ai-pilots",
+      "wave-survival"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/mech-uprising/1.webp",
+        "caption": "Two giant mechs firing at each other across a burning crossroads",
+        "source": "repository",
+        "kind": "scene",
+        "source_url": "https://github.com/marginsystems/mech-uprising/blob/main/public/duel/still.webp",
+        "credit": "marginsystems / Mech Uprising (MIT); repository duel still"
+      }
+    ],
+    "age_rating": "16+",
+    "cost": "Free"
   }
 ]

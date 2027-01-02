@@ -898,3 +898,55 @@ text and verified commit bodies; all five bundled frames viewed;
 hosted builds author-documented and labeled Verify Build Link;
 EN default + DE switch + modal + mobile QA'd in headless
 Chromium (no JS errors after the loader-retry guard).
+
+## Round 12 (2027-01-02) — systematic sweep, one survivor
+
+Ten fresh searches (repos created ≥2027-01-02; racing/simulation/
+FPS-browser variants ≥2027-01-01) returned 534 items; merged
+against the catalog plus the Round 9/10/11 seen-set (1,030 repos)
+→ 154 fresh. Owner sweeps: marginsystems (100 repos), darkstic
+(9), web3-ai-game (3). 16 candidates probed (README provenance +
+15-commit trailer scan, bodies verified); strong hits cloned and
+every bundled frame viewed.
+
+**Added (1):**
+
+- Mech Uprising (marginsystems, MIT) — the README states: "Grok 5
+  and Claude Opus 5.6 built this together." Closed in Round 10 as
+  an empty repo; it has since been filled out (131 MB), so the
+  revisit is justified by new evidence. Third-person mech duel
+  (watch both AI pilots, or take over either machine) plus a
+  wave-survival mode on Open Web Arcade → verify-build, 16+. The
+  repository still `public/duel/still.webp` was viewed and passes
+  as a scene frame (no HUD — not labeled gameplay);
+  `public/play/foe-masks.webp` is a texture atlas and was rejected
+  as an image.
+
+**Deferred (retry failed):** The Toll — LFS frames retried via
+the contents API (still returns the 131-byte pointer) and via a
+git-lfs binary download (302 redirect host unreachable from the
+sandbox). No honestly obtainable frame yet; stays deferred.
+
+**Closed on provenance (no AI-build evidence in README or
+trailers):** Last Island, Sunset Coast 3D, Queue Simulator
+(comedy tone besides), Drone Shooter, Bloodrush, Agent Droyd
+(TTS meme voices only — the Kilnheart precedent), Keepfall
+(0 trailers in 30 commits), Vector Protocol, Crimson Manor 3D
+(no README), Ashen Trial (empty repository), RIFTLINE.
+
+**Closed on frames/policy:** NEOLOCK and Neon Rain (AI claims in
+the repo description only, zero bundled images → no verifiable
+frames), the Dropstone city (santosharron/open-world-game —
+README credits the Dropstone agent, but the repo bundles no
+screenshots and its police/delivery systems come without any
+combat option, so it fails the strict open-world policy),
+Pulau Senja (GLM-5.4 initial code per README; peaceful
+flower-picking quest → strict policy). Skipped without probing:
+Spider-Man/Pokémon fan-IP repos (IP risk), Hercules (cel-shaded),
+Voxel Musou (voxel), Honolulu Open City (anime).
+
+**Verification for round 12:** provenance quoted from README
+text and verified commit bodies; the one bundled frame viewed;
+hosted build author-documented and labeled Verify Build Link.
+The fresh pool was thinner than Round 11's — most same-day repos
+carry no provenance or no frames. Small and honest holds.
